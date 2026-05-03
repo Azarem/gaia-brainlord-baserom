@@ -1,0 +1,37 @@
+{
+    "ini_cmd": {
+      "delimiter": 255,
+      "types": ["Byte", "Byte"]
+    },
+    "unk1": {
+      "types": [ "@Binary", "Byte" ]
+    },
+    "unk1_list": {
+      "types": [ "Byte", "unk1" ]
+    },
+    "unk2": {
+      "delimiter": 65535,
+      "types": [ "Word", "Word" ]
+    },
+    "unk3": {
+      "types": [ "Word", "Word" ]
+    },
+    "str_jump": {
+      "types": [ "@String", "Byte" ]
+    },
+    "unk4": {
+      "types": [ "Word", "Byte", "Byte", "@String" ]
+    },
+    "unk5": {
+      "types": [ "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "@String" ]
+    },
+    "unk6": {
+      "types": [ "@String", "@String", "Word", "Byte", "Byte", "@String" ]
+    },
+    "unk7": {
+      "types": [ "@String", "@String", "Word", "Word" ]
+    },
+    "unk8": {
+      "types": [ "Byte", "Byte", "Word", "Word", "Word", "Byte", "Byte" ]
+    }
+  }

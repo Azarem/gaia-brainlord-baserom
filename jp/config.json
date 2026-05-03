@@ -1,0 +1,19 @@
+{
+  "compression": null,
+  "sfxLocation": 327680,
+  "sfxCount": 60,
+  "sfxType": "Striped",
+  "sfxPack": "Individual",
+  "defaultBank": 0,
+  "uncompress": false,
+  "memoryMode": "Hi",
+  "cpuMode": "Fast",
+  "chipset": 2,
+  "ramSize": 3,
+  "countryCode": 0,
+  "developerId": 180,
+  "gameTitle": "BRAIN LORD",
+  "gameVersion": 0,
+  "nativeIrq": "native_irq_00F74A",
+  "emulationReset": "emulation_reset_00F7FA"
+}

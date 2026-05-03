@@ -1,0 +1,82 @@
+{
+  "String": {
+    "delimiter": "`",
+    "terminator": 256,
+    "layers": [
+      {
+        "map": [
+          "0", "1", "2", "3", "4", "5", "6", "7", "8", "9", "H", "P", "M", " ", "G", "L",
+          ")", null, null, null, null, null, null, ".", "►", "/", null, null, "▲", "V", "E", " ",
+          "A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P",
+          "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z", "a", "b", "c", "d", "e", "f",
+          "g", "h", "i", "j", "k", "l", "m", "n", "o", "p", "q", "r", "s", "t", "u", "v",
+          "w", "x", "y", "z", null, null, "?", "1", "2", "3", ":", ";", null, null, null, null,
+          null, null, null, null, null, null, "'", "\"", "-", ",", "·", null, null, null,
+          null, null, null, null, null, null, null, null, null, null, null, null, null, null,
+          null, null, null, null, null, "!", null, null, null, null, null, null, null, null
+        ]
+      }
+    ],
+    "commands": {
+      "NXT": { "id": 0, "types": [ "Address" ] },
+      "82": { "id": 130, "types": [] },
+      "NAM": {"id": 136, "types": [] },
+      "N": { "id": 249, "types": [] },
+      "F5": { "id": 245, "types": [ "Byte" ] },
+      "F6": { "id": 246, "types": [ "Byte" ] },
+      "END": { "id": 247, "types": [ ], "halt": true },
+      "WAI": { "id": 250, "types": [] },
+      "FB": { "id": 251, "types": [ "Byte" ] },
+      "FC": { "id": 252, "types": [ "Byte" ] },
+      "FD": { "id": 253, "types": [ "Byte", "Byte" ] },
+      "FE": { "id": 254, "types": [ "Word" ] },
+      "JMP": { "id": 255, "types": [ "Address" ] }
+    },
+    "dictionaries": {
+      "macros": {
+        "base": 201,
+        "entries": [
+          "  ",
+          "th",
+          "ou",
+          "a ",
+          "ar",
+          "an",
+          "be",
+          "re",
+          "n't ",
+          "de",
+          "me",
+          "is",
+          "er",
+          "ll",
+          "se",
+          "es",
+          "Kashi",
+          "'s ",
+          "The ",
+          "it",
+          "Rein",
+          "to ",
+          "...",
+          "we",
+          "Drago",
+          "I'm ",
+          "have",
+          "in",
+          "nd",
+          "oo",
+          "st",
+          "ed",
+          "on",
+          "y ",
+          "d ",
+          "n ",
+          "e ",
+          "[82] ",
+          " [82]"
+        ]
+      }
+    }
+  }
+}

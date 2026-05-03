@@ -1,0 +1,184 @@
+{
+    "system": {
+        "chunk_000000": {
+            "parts": {
+                "binary_000000": { "start": 0, "end": 266, "type": "Binary" },
+                "code_00010A": { "start": 266, "end": 32768, "type": "Code" }
+            }
+        },
+        "chunk_008000": {
+            "parts": {
+                "code_008000": { "start": 32768, "end": 33077, "type": "Code" },
+                "binary_008135": { "start": 33077, "end": 33093, "type": "Binary" },
+                "binary_008145": { "start": 33093, "end": 33237, "type": "Binary" },
+                "code_0081D5": { "start": 33237, "end": 38579, "type": "Code" },
+                "binary_0096B3": { "start": 38579, "end": 38734, "type": "Binary" },
+                "binary_00974E": { "start": 38734, "end": 38750, "type": "Binary" },
+                "binary_00975E": { "start": 38750, "end": 39018, "type": "Binary" },
+                "binary_00986A": { "start": 39018, "end": 39099, "type": "Binary" },
+                "binary_0098BB": { "start": 39099, "end": 39115, "type": "Binary" },
+                "addr_0098CB": { "start": 39115, "end": 39187, "type": "Address" },
+                "addr_009913": { "start": 39187, "end": 39199, "type": "Address" },
+                "addr_00991F": { "start": 39199, "end": 39211, "type": "Address" },
+                "addr_00992B": { "start": 39211, "end": 39223, "type": "Address" },
+                "addr_009937": { "start": 39223, "end": 39235, "type": "Address" },
+                "addr_009943": { "start": 39235, "end": 39247, "type": "Address" },
+                "addr_00994F": { "start": 39247, "end": 39259, "type": "Address" },
+                "addr_00995B": { "start": 39259, "end": 39271, "type": "Address" },
+                "addr_009967": { "start": 39271, "end": 39283, "type": "Address" },
+                "addr_009973": { "start": 39283, "end": 39295, "type": "Address" },
+                "addr_00997F": { "start": 39295, "end": 39307, "type": "Address" },
+                "addr_00998B": { "start": 39307, "end": 39319, "type": "Address" },
+                "addr_009997": { "start": 39319, "end": 39331, "type": "Address" },
+                "addr_0099A3": { "start": 39331, "end": 39343, "type": "Address" },
+                "addr_0099AF": { "start": 39343, "end": 39355, "type": "Address" },
+                "addr_0099BB": { "start": 39355, "end": 39367, "type": "Address" },
+                "addr_0099C7": { "start": 39367, "end": 39379, "type": "Address" },
+                "addr_0099D3": { "start": 39379, "end": 39403, "type": "Address" },
+                "addr_0099EB": { "start": 39403, "end": 39427, "type": "Address" },
+                "addr_009A03": { "start": 39427, "end": 39451, "type": "Address" },
+                "addr_009A1B": { "start": 39451, "end": 39463, "type": "Address" },
+                "addr_009A27": { "start": 39463, "end": 39475, "type": "Address" },
+                "addr_009A33": { "start": 39475, "end": 39487, "type": "Address" },
+                "addr_009A3F": { "start": 39487, "end": 39499, "type": "Address" },
+                "addr_009A4B": { "start": 39499, "end": 39511, "type": "Address" },
+                "addr_009A57": { "start": 39511, "end": 39523, "type": "Address" },
+                "addr_009A63": { "start": 39523, "end": 39535, "type": "Address" },
+                "addr_009A6F": { "start": 39535, "end": 39547, "type": "Address" },
+                "addr_009A7B": { "start": 39547, "end": 39559, "type": "Address" },
+                "addr_009A87": { "start": 39559, "end": 39571, "type": "Address" },
+                "addr_009A93": { "start": 39571, "end": 39583, "type": "Address" },
+                "addr_009A9F": { "start": 39583, "end": 39595, "type": "Address" },
+                "addr_009AAB": { "start": 39595, "end": 39607, "type": "Address" },
+                "addr_009AB7": { "start": 39607, "end": 39619, "type": "Address" },
+                "addr_009AC3": { "start": 39619, "end": 39631, "type": "Address" },
+                "addr_009ACF": { "start": 39631, "end": 39643, "type": "Address" },
+                "addr_009ADB": { "start": 39643, "end": 39745, "type": "Address" },
+                "binary_list_009B41": { "start": 39745, "end": 39753, "type": "&Binary" },
+                "addr_009B49": { "start": 39753, "end": 39761, "type": "&Binary" },
+                "addr_009B51": { "start": 39761, "end": 39769, "type": "&Binary" },
+                "addr_009B59": { "start": 39769, "end": 39777, "type": "&Binary" },
+                "addr_009B61": { "start": 39777, "end": 39785, "type": "&Binary" },
+                "address_list_009B69": { "start": 39785, "end": 39887, "type": "@Binary" },
+                "binary_list_009BCF": { "start": 39887, "end": 39899, "type": "@Binary" },
+                "address_list_009BDB": { "start": 39899, "end": 39983, "type": "@Address" },
+                "binary_009C2F": { "start": 39983, "end": 40159, "type": "Binary" },
+                "code_009CDF": { "start": 40159, "end": 41622, "type": "Code" },
+                "code_00A296": { "start": 41622, "end": 43619, "type": "Code" },
+                "binary_00AA63": { "start": 43619, "end": 43800, "type": "Binary" },
+                "unk1_list_00AB18": { "start": 43800, "end": 43881, "type": "unk1_list", "order": 43618 },
+                "binary_00AB69": { "start": 43881, "end": 43925, "type": "Binary" },
+                "unk1_list_00AB95": { "start": 43925, "end": 43942, "type": "unk1_list", "order": 43880 },
+                "binary_00ABA6": { "start": 43942, "end": 44217, "type": "Binary" },
+                "unk1_list_00ACB9": { "start": 44217, "end": 44474, "type": "unk1_list", "order": 43941 },
+                "binary_00ADBA": { "start": 44474, "end": 45342, "type": "Binary" },
+                "unk1_list_00B11E": { "start": 45342, "end": 45487, "type": "unk1_list", "order": 44473 },
+                "code_00B1AF": { "start": 45487, "end": 45517, "type": "Code" },
+                "code_00B1CD": { "start": 45517, "end": 45601, "type": "Code" },
+                "code_00B221": { "start": 45601, "end": 45685, "type": "Code" },
+                "code_00B275": { "start": 45685, "end": 46879, "type": "Code" },
+                "unk2_00B71F": { "start": 46879, "end": 46919, "type": "unk2" },
+                "code_00B747": { "start": 46919, "end": 51004, "type": "Code" }
+            }
+        },
+        "chunk_00F700": {
+            "parts": {
+                "null_stub_00F700": { "start": 63232, "end": 63233, "type": "Code" },
+                "unknown_entry_00F701": { "start": 63233, "end": 63306, "type": "Code" },
+                "native_irq_00F74A": { "start": 63306, "end": 63482, "type": "Code" },
+                "emulation_reset_00F7FA": { "start": 63482, "end": 65166, "type": "Code" },
+                "ini_cmd_00FE8E": { "start": 65166, "end": 65291, "type": "ini_cmd" },
+                "ini_cmd_00FF0B": { "start": 65291, "end": 65320, "type": "ini_cmd" }
+            }
+        },
+        "chunk_010000": {
+            "parts": {
+                "unk5_016F45": { "start": 94021, "end": 94291, "type": "unk5" },
+                "unk4_01720C": { "start": 94732, "end": 94844, "type": "unk4" },
+                "unk8_01727C": { "start": 94844, "end": 95654, "type": "unk8" },
+                "unk6_018A02": { "start": 100866, "end": 101399, "type": "unk6" },
+                "unk7_018C17": { "start": 101399, "end": 102039, "type": "unk7" },
+                "unk6_018E97": { "start": 102039, "end": 102559, "type": "unk6" },
+                "unk7_01909F": { "start": 102559, "end": 102872, "type": "unk7" }
+            }
+        },
+        "chunk_020000": {
+            "parts": {
+                "code_020000": { "start": 131072, "end": 132299, "type": "Code" },
+                "binary_0204CB": { "start": 132299, "end": 132731, "type": "Binary" },
+                "binary_02067B": { "start": 132731, "end": 132747, "type": "Binary" },
+                "addr_02068B": { "start": 132747, "end": 132759, "type": "@unk1_list" },
+                "unk3_020697": { "start": 132759, "end": 132775, "type": "unk3" },
+                "binary_0206A7": { "start": 132775, "end": 132799, "type": "Binary" },
+                "unk1_list_0206BF": { "start": 132799, "end": 132816, "type": "unk1_list", "order": 132774 },
+                "address_list_0206D0": { "start": 132816, "end": 132834, "type": "@Binary" },
+                "address_list_0206E2": { "start": 132834, "end": 132882, "type": "@Binary" },
+                "binary_020712": { "start": 132882, "end": 132910, "type": "Binary" },
+                "address_list_02072E": { "start": 132910, "end": 132986, "type": "@Binary" },
+                "unk3_02077A": { "start": 132986, "end": 133002, "type": "unk3" },
+                "code_02078A": { "start": 133002, "end": 133678, "type": "Code" },
+                "binary_020A2E": { "start": 133678, "end": 133694, "type": "Binary" },
+                "binary_020A3E": { "start": 133694, "end": 133722, "type": "Binary" },
+                "code_020A5A": { "start": 133722, "end": 136911, "type": "Code" },
+                "unk3_0216CF": { "start": 136911, "end": 136943, "type": "unk3" },
+                "code_0216EF": { "start": 136943, "end": 140067, "type": "Code" },
+                "binary_022323": { "start": 140067, "end": 140083, "type": "Binary" },
+                "address_list_022333": { "start": 140083, "end": 140095, "type": "@Code" },
+                "code_02233F": { "start": 140095, "end": 140321, "type": "Code" },
+                "address_list_022421": { "start": 140321, "end": 143233, "type": "@Code" },
+                "address_list_022F81": { "start": 143233, "end": 151679, "type": "@Code" },
+                "binary_02507F": { "start": 151679, "end": 151759, "type": "Binary(16)" },
+                "binary_0250CF": { "start": 151759, "end": 151763, "type": "Binary" },
+                "binary_0250D3": { "start": 151763, "end": 151778, "type": "@String" }
+            }
+        },
+        "chunk_0250E2": {
+            "parts": {
+                "code_0250E2": { "start": 151778, "end": 171074, "type": "Code" }
+            }
+        },
+        "chunk_02A0E1": {
+            "parts": {
+                "code_02A0E1": { "start": 172257, "end": 196068, "type": "Code" }
+            }
+        },
+        "chunk_030000": {
+            "parts": {
+                "code_030000": { "start": 196608, "end": 217935, "type": "Code" }
+            }
+        },
+        "chunk_03534F": {
+            "parts": {
+                "code_03534F": { "start": 217935, "end": 237199, "type": "Code" }
+            }
+        },
+        "chunk_039E8F": {
+            "parts": {
+                "code_039E8F": { "start": 237199, "end": 257596, "type": "Code" }
+            }
+        },
+        "chunk_050000": {
+            "parts": {
+                "code_050000": { "start": 327680, "end": 327696, "type": "Binary" },
+                "addr_050010": { "start": 327696, "end": 328326, "type": "@String" }
+            }
+        },
+        "chunk_170000": {
+            "parts": {
+                "addr_170000": { "start": 1507328, "end": 1507337, "type": "@Binary" },
+                "addr_170009": { "start": 1507337, "end": 1507364, "type": "@Address" },
+                "addr_170024": { "start": 1507364, "end": 1507415, "type": "Address" },
+                "addr_170057": { "start": 1507415, "end": 1507460, "type": "Address" },
+                "addr_170084": { "start": 1507460, "end": 1507703, "type": "Address" },
+                "addr_170177": { "start": 1507703, "end": 1507826, "type": "Address" },
+                "addr_1701F2": { "start": 1507826, "end": 1507856, "type": "Address" },
+                "addr_170210": { "start": 1507856, "end": 1508444, "type": "Address" },
+                "addr_17045C": { "start": 1508444, "end": 1508780, "type": "@String" },
+                "addr_1705AC": { "start": 1508780, "end": 1508936, "type": "Address" },
+                "binary_170648": { "start": 1508936, "end": 1508952, "type": "Binary" },
+                "addr_170658": { "start": 1508952, "end": 1509024, "type": "@String" },
+                "string_1706A0": { "start": 1509024, "end": 1570101, "type": "String" }
+            }
+        }
+    }
+}
