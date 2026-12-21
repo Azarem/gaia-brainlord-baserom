@@ -597,9 +597,14 @@
                 "binary_00FE8E": { "start": 65166, "end": 65456, "type": "Binary" }
             }
         },
-        "chunk_010000": {
+        "data_012000": {
             "parts": {
-                "binary_010000": { "start": 65536, "end": 93696, "type": "Binary" },
+                "binary_012000": { "start": 73728, "end": 74752, "type": "Binary" }
+            }
+        },
+        "chunk_014400": {
+            "parts": {
+                "binary_014400": { "start": 82944, "end": 93696, "type": "Binary" },
                 "code_016E00": { "start": 93696, "end": 93697, "type": "Code" },
                 "binary_016E01": { "start": 93697, "end": 98304, "type": "Binary" }
             }
@@ -2529,84 +2534,14 @@
                 "binary_150000": { "start": 1376256, "end": 1376512, "type": "Binary" }
             }
         },
-        "data_152EC4": {
+        "data_15D61A": {
             "parts": {
-                "binary_152EC4": { "start": 1388228, "end": 1390366, "type": "Binary" }
-            }
-        },
-        "data_155AF2": {
-            "parts": {
-                "binary_155AF2": { "start": 1399538, "end": 1403967, "type": "Binary" }
-            }
-        },
-        "data_15845F": {
-            "parts": {
-                "binary_15845F": { "start": 1410143, "end": 1412471, "type": "Binary" }
-            }
-        },
-        "data_159229": {
-            "parts": {
-                "binary_159229": { "start": 1413673, "end": 1414963, "type": "Binary" }
-            }
-        },
-        "data_15BF85": {
-            "parts": {
-                "binary_15BF85": { "start": 1425285, "end": 1426984, "type": "Binary" }
-            }
-        },
-        "data_15C934": {
-            "parts": {
-                "binary_15C934": { "start": 1427764, "end": 1428580, "type": "Binary" }
-            }
-        },
-        "data_15D1B2": {
-            "parts": {
-                "binary_15D1B2": { "start": 1429938, "end": 1435162, "type": "Binary" }
-            }
-        },
-        "data_15E98A": {
-            "parts": {
-                "binary_15E98A": { "start": 1436042, "end": 1436993, "type": "Binary" }
+                "binary_15D61A": { "start": 1431066, "end": 1435162, "type": "Binary" }
             }
         },
         "data_15F64B": {
             "parts": {
                 "binary_15F64B": { "start": 1439307, "end": 1441792, "type": "Binary" }
-            }
-        },
-        "data_160A2A": {
-            "parts": {
-                "binary_160A2A": { "start": 1444394, "end": 1447613, "type": "Binary" }
-            }
-        },
-        "data_164C85": {
-            "parts": {
-                "binary_164C85": { "start": 1461381, "end": 1463433, "type": "Binary" }
-            }
-        },
-        "data_167A41": {
-            "parts": {
-                "binary_167A41": { "start": 1473089, "end": 1474560, "type": "Binary" }
-            }
-        },
-        "data_168000": {
-            "parts": {
-                "binary_168000": { "start": 1474560, "end": 1474837, "type": "Binary" }
-            }
-        },
-        "data_168465": {
-            "parts": {
-                "binary_168465": { "start": 1475685, "end": 1479275, "type": "Binary" }
-            }
-        },
-        "data_16C36B": {
-            "parts": {
-                "binary_16C36B": { "start": 1491819, "end": 1493495, "type": "Binary" }
-            }
-        },
-        "data_16D1D3": {
-            "parts": {
-                "binary_16D1D3": { "start": 1495507, "end": 1500091, "type": "Binary" }
             }
         },
         "data_16F881": {

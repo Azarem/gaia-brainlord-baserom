@@ -62,5 +62,17 @@
     "RoomMap": {
         "extension": "rmap",
         "type": "Binary"
+    },
+    "Metatiles": {
+        "extension": "mtl",
+        "type": "Binary"
+    },
+    "CellTiles": {
+        "extension": "ctl",
+        "type": "Binary"
+    },
+    "CellProps": {
+        "extension": "cpr",
+        "type": "Binary"
     }
 }
