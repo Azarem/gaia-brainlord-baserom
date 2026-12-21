@@ -1,37 +1,179 @@
 {
     "ini_cmd": {
-      "delimiter": 255,
-      "types": ["Byte", "Byte"]
+        "delimiter": 255,
+        "types": [
+            "Byte",
+            "Byte"
+        ]
     },
     "unk1": {
-      "types": [ "@Binary", "Byte" ]
+        "types": [
+            "@Binary",
+            "Byte"
+        ]
     },
     "unk1_list": {
-      "types": [ "Byte", "unk1" ]
+        "types": [
+            "Byte",
+            "unk1"
+        ]
     },
     "unk2": {
-      "delimiter": 65535,
-      "types": [ "Word", "Word" ]
+        "delimiter": 65535,
+        "types": [
+            "Word",
+            "Word"
+        ]
     },
     "unk3": {
-      "types": [ "Word", "Word" ]
+        "types": [
+            "Word",
+            "Word"
+        ]
     },
     "str_jump": {
-      "types": [ "@String", "Byte" ]
+        "types": [
+            "@String",
+            "Byte"
+        ]
     },
     "unk4": {
-      "types": [ "Word", "Byte", "Byte", "@String" ]
+        "types": [
+            "Word",
+            "Byte",
+            "Byte",
+            "@String"
+        ]
     },
     "unk5": {
-      "types": [ "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "Byte", "@String" ]
+        "types": [
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "@String"
+        ]
     },
     "unk6": {
-      "types": [ "@String", "@String", "Word", "Byte", "Byte", "@String" ]
+        "types": [
+            "@String",
+            "@String",
+            "Word",
+            "Byte",
+            "Byte",
+            "@String"
+        ]
     },
     "unk7": {
-      "types": [ "@String", "@String", "Word", "Word" ]
+        "types": [
+            "@String",
+            "@String",
+            "Word",
+            "Word"
+        ]
     },
     "unk8": {
-      "types": [ "Byte", "Byte", "Word", "Word", "Word", "Byte", "Byte" ]
+        "types": [
+            "Byte",
+            "Byte",
+            "Word",
+            "Word",
+            "Word",
+            "Byte",
+            "Byte"
+        ]
+    },
+    "map_entry": {
+        "types": [
+            "Byte",
+            "Word",
+            "Word",
+            "@map_entry",
+            "@room_header",
+            "@list018e",
+            "@trigger_list",
+            "@event_list",
+            "Byte",
+            "Word"
+        ]
+    },
+    "room_header": {
+        "types": [
+            "@Binary",
+            "@Binary",
+            "@Binary",
+            "@Binary",
+            "@Binary",
+            "@Binary",
+            "@Binary",
+            "@Binary",
+            "@Binary",
+            "@Binary",
+            "@Binary",
+            "@palette_list",
+            "@Code",
+            "Word",
+            "Byte",
+            "Word",
+            "Byte",
+            "@Code",
+            "Word",
+            "Byte",
+            "Byte",
+            "@Binary"
+        ]
+    },
+    "palette_list": {
+        "types": [
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte"
+        ]
+    },
+    "list018e": {
+        "delimiter": 65535,
+        "types": [
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Word"
+        ]
+    },
+    "trigger_list": {
+        "delimiter": 65535,
+        "types": [
+            "Word",
+            "Byte",
+            "Byte",
+            "Word",
+            "Byte"
+        ]
+    },
+    "event_list": {
+        "delimiter": 65535,
+        "types": [
+            "Word",
+            "Byte",
+            "Byte",
+            "Word",
+            "Byte"
+        ]
     }
-  }
+}
