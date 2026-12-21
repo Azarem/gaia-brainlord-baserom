@@ -1,0 +1,21 @@
+---
+description: Notes, comments, names and blocks.json are changed only with npm run merge, npm run names and npm run blocks. Never write ad-hoc scripts for them.
+alwaysApply: true
+---
+
+# No Ad-hoc Scripts for Notes, Comments or Names
+
+Only these package scripts change notes, comments, names and the block structure in the Brain Lord baserom (`gaia-brainlord-baserom`):
+
+| Change | Command | Doc |
+|--------|---------|-----|
+| Block structure of `us/blocks.json`: merge blocks, move a part, rename a block, set `scene`/`group`/`order`/`movable` (also moves block-note keys and block-name mentions) | `npm run blocks -- <spec.json> [--dry-run]` | `gaia-core/docs/notes-and-comments.md` §"Blocks Merge" |
+| Read-only coverage and cross-file reference report (writes nothing except `--json`) | `npm run audit [-- --blocks, --block=<name>, --matrix, --json=<path>]` | `gaia-core/docs/notes-and-comments.md` §"Audit Report" |
+| Block notes, part notes, inline comments (`notes/{blockNotes,partNotes,comments}/bankNN.json`) | `npm run merge -- <spec.json> [--dry-run]` | `gaia-core/docs/notes-and-comments.md` §"Notes Merge" |
+| Names (`us/names/bankNN.json`): add, rename, move references | `npm run names -- <spec.json> [--dry-run]` | `gaia-core/docs/notes-and-comments.md` §"Names Merge" |
+
+**Never create** a throwaway `.py` / `.mjs` / `.js` / `.sh` / PowerShell script (in `temp/`, `/tmp`, or anywhere) to edit names, notes, comments, `blocks.json`/`files.json` references or docs in bulk, to rename a label, or to move a part-note key. If `merge`, `names` or `blocks` cannot do what is needed, **extend the tool in `src/`, document it, and tell the user**; do not work around it.
+
+Name spec: JSON array of `{ "address": <integer: the `; {n}` line-tracking number of the part's first instruction>, "old": "<label the extracted .asm prints now>", "new": "<new label>", "row": "<ledger id>" }`. Take `address` and `old` from the `extract:lt` asm files, never from `blocks.json` / `files.json`; no hex addresses. Dry-run, apply, then `npm run extract:lt` and `npm run rebuild`. `npm run names -- --check` validates the names files.
+
+Brain Lord is HiROM; the rebuilt ROM can have different data locations: use `rebuilt/layout.json` for rebuilt locations, and never compare original and rebuilt ROM bytes or locations.

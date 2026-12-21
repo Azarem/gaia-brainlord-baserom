@@ -3,17 +3,22 @@
         "chunk_050000": {
             "parts": {
                 "binary_050000": { "start": 327680, "end": 327696, "type": "Binary" },
-                "addr_050010": { "start": 327696, "end": 328326, "type": "@String" }
+                "addr_050010": { "start": 327696, "end": 328326, "type": "Binary" }
             }
         },
         "chunk_120000": {
             "parts": {
-                "string_120000": { "start": 1179648, "end": 1181869, "type": "String" }
+                "string_120000": { "start": 1179648, "end": 1181869, "type": "Binary" }
             }
         },
         "chunk_170000": {
             "parts": {
-                "string_170000": { "start": 1507328, "end": 1571530, "type": "String" }
+                "string_170000": { "start": 1507328, "end": 1540096, "type": "Binary" }
+            }
+        },
+        "chunk_178000": {
+            "parts": {
+                "string_178000": { "start": 1540096, "end": 1571530, "type": "Binary" }
             }
         }
     }

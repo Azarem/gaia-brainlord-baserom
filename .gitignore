@@ -3,5 +3,7 @@ dist
 extracted
 extracted-jp
 rebuilt
+rebuilt-jp
+artifacts
 package-lock.json
 .env
