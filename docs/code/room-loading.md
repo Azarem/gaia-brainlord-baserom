@@ -56,7 +56,19 @@ A scene change is requested by writing a 24-bit pointer to a **map entry record*
 | `room_header` | `$C6`, 64 records | 11 `@Binary` (maps, tile sets, graphics, cell properties), `@palette_list`, `@Code` init, two raw optional pointers (+39, +42), `@Code` slot handler, 3 zero bytes, Byte flags, `@Binary` (+52) |
 | `palette_list` | `$C6` | 8 palette ID bytes |
 | `list018e` | `$C5` | 6-byte records (Byte, Byte, Byte, Byte, Word), end word `$FFFF`; copied to `$018E` and read by `code_02186B` |
-| `trigger_list`, `event_list` | `$C5` | 7-byte records (Word tile position, Byte type, 4 argument bytes), end word `$FFFF` |
+| `trigger_list`, `event_list` | `$C5` | 7-byte records: Word tile position, then a body (`trigger_body` / `event_body`) whose first byte is the type; end word `$FFFF` |
+
+Record type byte → handler: tile triggers through the table at `$C5:1287`, load events through `$C5:11C4` (3-byte long pointers; `$C5:11C3` is the shared empty handler). The body is a discriminated struct, typed per type where the argument is a pointer:
+
+| Type | List | Body after the type byte | Evidence |
+|---|---|---|---|
+| `03` `trigger_scene_change` | trigger | Byte, `@map_entry` | handler `code_027F4B` installs `code_027F84` in slot `$0F00`, which copies body +4 (the long) to `$03A8` and sets `$03AC`: the scene change of the first section. 514 records |
+| `04` `05` `0B` `19` `21` `23` `25` `2D` `33` | trigger | Byte, `@map_entry` | every argument is a map entry start (handlers not read yet) |
+| `02` | trigger | Byte, `@Binary` | 125 records, all pointing into the `$D7` text bank |
+| `05` `0B` `19` `23` `33` | event | Byte, `@map_entry` | every argument is a map entry start |
+| `1D` `29` `38` | event | Byte, `@Binary` | `$D7` (text bank) or `$C5`/`$C6` data |
+
+Other types keep five raw bytes (`trigger_body`, `event_body`); types `0E` and `18` hold a `$D7` pointer in some records and zero in others. Trigger type `2C` (20 records) has the empty handler in the trigger table.
 
 What the `$018E` list holds is not known yet; its record is only split into fields. Entry +5 usually points at the entry itself.
 

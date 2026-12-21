@@ -160,20 +160,188 @@
         "delimiter": 65535,
         "types": [
             "Word",
-            "Byte",
-            "Byte",
-            "Word",
-            "Byte"
+            "trigger_body"
         ]
     },
     "event_list": {
         "delimiter": 65535,
         "types": [
             "Word",
+            "event_body"
+        ]
+    },
+    "trigger_body": {
+        "discriminator": 0,
+        "null": 65535,
+        "types": [
             "Byte",
             "Byte",
-            "Word",
+            "Byte",
+            "Byte",
             "Byte"
+        ]
+    },
+    "event_body": {
+        "discriminator": 0,
+        "null": 65535,
+        "types": [
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte"
+        ]
+    },
+    "trigger_04": {
+        "parent": "trigger_body",
+        "discriminator": 4,
+        "types": [
+            "Byte",
+            "@map_entry"
+        ]
+    },
+    "trigger_05": {
+        "parent": "trigger_body",
+        "discriminator": 5,
+        "types": [
+            "Byte",
+            "@map_entry"
+        ]
+    },
+    "trigger_0B": {
+        "parent": "trigger_body",
+        "discriminator": 11,
+        "types": [
+            "Byte",
+            "@map_entry"
+        ]
+    },
+    "trigger_19": {
+        "parent": "trigger_body",
+        "discriminator": 25,
+        "types": [
+            "Byte",
+            "@map_entry"
+        ]
+    },
+    "trigger_21": {
+        "parent": "trigger_body",
+        "discriminator": 33,
+        "types": [
+            "Byte",
+            "@map_entry"
+        ]
+    },
+    "trigger_23": {
+        "parent": "trigger_body",
+        "discriminator": 35,
+        "types": [
+            "Byte",
+            "@map_entry"
+        ]
+    },
+    "trigger_25": {
+        "parent": "trigger_body",
+        "discriminator": 37,
+        "types": [
+            "Byte",
+            "@map_entry"
+        ]
+    },
+    "trigger_2D": {
+        "parent": "trigger_body",
+        "discriminator": 45,
+        "types": [
+            "Byte",
+            "@map_entry"
+        ]
+    },
+    "trigger_33": {
+        "parent": "trigger_body",
+        "discriminator": 51,
+        "types": [
+            "Byte",
+            "@map_entry"
+        ]
+    },
+    "trigger_02": {
+        "parent": "trigger_body",
+        "discriminator": 2,
+        "types": [
+            "Byte",
+            "@Binary"
+        ]
+    },
+    "event_05": {
+        "parent": "event_body",
+        "discriminator": 5,
+        "types": [
+            "Byte",
+            "@map_entry"
+        ]
+    },
+    "event_0B": {
+        "parent": "event_body",
+        "discriminator": 11,
+        "types": [
+            "Byte",
+            "@map_entry"
+        ]
+    },
+    "event_19": {
+        "parent": "event_body",
+        "discriminator": 25,
+        "types": [
+            "Byte",
+            "@map_entry"
+        ]
+    },
+    "event_23": {
+        "parent": "event_body",
+        "discriminator": 35,
+        "types": [
+            "Byte",
+            "@map_entry"
+        ]
+    },
+    "event_33": {
+        "parent": "event_body",
+        "discriminator": 51,
+        "types": [
+            "Byte",
+            "@map_entry"
+        ]
+    },
+    "event_1D": {
+        "parent": "event_body",
+        "discriminator": 29,
+        "types": [
+            "Byte",
+            "@Binary"
+        ]
+    },
+    "event_29": {
+        "parent": "event_body",
+        "discriminator": 41,
+        "types": [
+            "Byte",
+            "@Binary"
+        ]
+    },
+    "event_38": {
+        "parent": "event_body",
+        "discriminator": 56,
+        "types": [
+            "Byte",
+            "@Binary"
+        ]
+    },
+    "trigger_scene_change": {
+        "parent": "trigger_body",
+        "discriminator": 3,
+        "types": [
+            "Byte",
+            "@map_entry"
         ]
     }
 }
