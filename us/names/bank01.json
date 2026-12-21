@@ -1,0 +1,7 @@
+{
+    "115747": "DmaCgramBuffer",
+    "120649": "RunVramDmaQueue",
+    "120679": "CommitVramDmaQueue",
+    "120741": "DmaVramQueueEntry",
+    "120802": "ClearVramDmaQueue"
+}
