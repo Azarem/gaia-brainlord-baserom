@@ -44,7 +44,7 @@ import stringsJP from '../jp/stringTypes.json' with { type: 'json' };
 import structsJP from '../jp/structs.json' with { type: 'json' };
 import transformsJP from '../jp/transforms.json' with { type: 'json' };
 import fileTypesJP from '../jp/fileTypes.json' with { type: 'json' };
-import namesJP from '../jp/names.json' with { type: 'json' };
+import { namesJP } from './names-jp.ts';
 
 function loadNotesDir(subdir: string): Record<string, string> {
     const dir = join(__pkgRoot, 'notes', subdir);
