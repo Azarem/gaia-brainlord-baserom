@@ -84,7 +84,7 @@
     "FireBallObject": "Object spawned by FireBall.",
     "FireBallStep1": "Handler step; set by FireBallObject.",
     "FireBallStep2": "Handler step; set by code_034CC0.",
-    "FireBallStep3": "Handler step; set by code_034D74.",
+    "FireBallStep3": "Handler step; set by FireBallParentWait.",
     "GhostWarriorObject": "Object spawned by GhostWarrior.",
     "GiantBeetleObject": "Object spawned by GiantBeetle.",
     "GiantBeetleSpriteUpload": "On a new frame lowers sheets_queued, otherwise uploads the sprite.",

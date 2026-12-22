@@ -52,6 +52,7 @@
     "578879": "TileSwapAt",
     "579009": "CellTimersStart2",
     "579192": "CellTimersStart2Object",
+    "579495": "TileSwapSpawnNow",
     "579520": "TileSwapSpawn",
     "579659": "RoomLoadSub3",
     "580680": "TileAnimStart",

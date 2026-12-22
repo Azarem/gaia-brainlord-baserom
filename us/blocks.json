@@ -1644,7 +1644,7 @@
                 "box_14CC05": { "start": 1362949, "end": 1362957, "type": "box" },
                 "words_14CC0D": { "start": 1362957, "end": 1362959, "type": "Word" },
                 "words_14CC0F": { "start": 1362959, "end": 1362973, "type": "Word" },
-                "code_14CC1D": { "start": 1362973, "end": 1363523, "type": "Code" }
+                "BossPlatinumShrineRun": { "start": 1362973, "end": 1363523, "type": "Code" }
             }
         }
     },

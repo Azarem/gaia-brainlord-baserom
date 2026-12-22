@@ -38,7 +38,7 @@
     "BossPlatinumShrineStep13": "Handler step; set by BossPlatinumShrineStep12.",
     "BossPlatinumShrineStep14": "Handler step; set by BossPlatinumShrineStep13, BossPlatinumShrineStep16.",
     "BossPlatinumShrineStep15": "Handler step; set by code_14BC9C.",
-    "BossPlatinumShrineStep16": "Handler step; set by code_14BCF3.",
+    "BossPlatinumShrineStep16": "Handler step; set by BossPlatinumShrineRandomSpeed.",
     "BossPlatinumShrineStep17": "Handler step; set by code_14BD75.",
     "BossPlatinumShrineStep18": "Handler step; set by code_14C307.",
     "BossPlatinumShrineStep19": "Handler step; set by BossPlatinumShrineStep18.",
