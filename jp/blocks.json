@@ -962,7 +962,7 @@
                 "words_0216DF": { "start": 136927, "end": 136943, "type": "Word" },
                 "ObjectIsNear": { "start": 136943, "end": 137169, "type": "Code" },
                 "words_0217D1": { "start": 137169, "end": 137185, "type": "Word" },
-                "code_0217E1": { "start": 137185, "end": 137301, "type": "Code" },
+                "BehindTouchesObject": { "start": 137185, "end": 137301, "type": "Code" },
                 "words_021855": { "start": 137301, "end": 137317, "type": "Word" }
             }
         },
@@ -998,7 +998,7 @@
                 "words_032DB3": { "start": 208307, "end": 208819, "type": "Word" },
                 "SineTimes": { "start": 208819, "end": 209976, "type": "Code" },
                 "code_table_033438": { "start": 209976, "end": 210080, "type": "code_slot" },
-                "code_0334A0": { "start": 210080, "end": 210596, "type": "Code" }
+                "ObjectField62Is257": { "start": 210080, "end": 210596, "type": "Code" }
             }
         },
         "enemy_common": {

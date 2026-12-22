@@ -207,6 +207,7 @@
   "108857": "TitleScreenStep4",
   "108906": "TitleScreenStep5",
   "108955": "TitleScreenStep6",
+  "108974": "TitleScreenObjectDraw",
   "109163": "Event3D",
   "109201": "Event3DObject",
   "109362": "Event3DStep1",
@@ -216,6 +217,7 @@
   "109608": "Event3CObject",
   "109682": "Event3CStep1",
   "109996": "Event3CStep2",
+  "110375": "Event3CTilesFill",
   "110673": "VramFillColumn",
   "110719": "VramFillX",
   "111042": "VramFillY",
@@ -326,11 +328,13 @@
   "125484": "DebugMenuSoundStep",
   "125541": "DebugMusicPlay",
   "125580": "DebugSoundPlay",
+  "125806": "DebugMenuSoundsDraw",
   "125981": "DebugMenuLevel",
   "126043": "DebugMenuCloseBack4",
   "126061": "DebugMenuCloseLeave4_4",
   "126079": "DebugMenuCloseLeave2_4",
   "126097": "DebugMenuLevelStep",
+  "126557": "DebugMenuRecordsDraw",
   "126778": "DebugMenuTask",
   "127007": "DebugMenuCloseBack5",
   "127025": "DebugMenuStep1",
@@ -341,5 +345,6 @@
   "128047": "DebugMenuMemory",
   "128231": "DebugMenuMemoryStep",
   "128368": "DebugMenuCloseBack6",
-  "128386": "DebugMenuStep2"
+  "128386": "DebugMenuStep2",
+  "128610": "DebugMenuHexDigits"
 }

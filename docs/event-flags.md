@@ -169,7 +169,7 @@ Made by `scripts/analysis/event-flags.mjs`; 183 numbers. Numbers that the code c
 | 101 (`$065`) | `text_176E78` | `text_176F56`, `text_177052` | `text_176ED7`, `text_176FA8` |
 | 102 (`$066`) | `event_list_0548F7` | – | `text_170C0E`, `text_174B79` |
 | 103 (`$067`) | `text_176B35` | – | `text_176AAF` |
-| 104 (`$068`) | `code_14CA2E` | – | `event_list_054244`, `SpawnBossPlatinumShrine` |
+| 104 (`$068`) | `BossPlatinumShrineSpawnPair` | – | `event_list_054244`, `SpawnBossPlatinumShrine` |
 | 105 (`$069`) | `text_17F0AD` | – | `event_list_0548F7` |
 | 106 (`$06A`) | `text_178D85` | – | `event_list_0548F7` |
 | 107 (`$06B`) | `text_17CA0E` | – | `text_17C9B9` |

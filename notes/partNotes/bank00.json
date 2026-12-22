@@ -286,6 +286,7 @@
     "TitleSequenceStep7": "Handler step; set by code_00069C.",
     "TitleSequenceStep8": "Handler step; set by code_0006D1.",
     "TitleSequenceStep9": "Handler step; set by code_000CE5.",
+    "TitleStartPressed": "Carry set when $0393 is not 0 and Start is held.",
     "UploadWeaponGraphics": "Graphics of the equipped weapon.",
     "VBlankQueuePush": "Queues a routine ($82) with its arguments ($85, $88, $72-$78) for the vertical blank.",
     "VBlankQueueReset": "Empties the queue of routines for the vertical blank.",
