@@ -465,6 +465,7 @@
         "player_frames": {
             "movable": true,
             "index": 2176,
+            "indexY": 3840,
             "parts": {
                 "frame_def_003307": { "start": 13063, "end": 13069, "type": "frame_def" },
                 "anim_def_00330D": { "start": 13069, "end": 13074, "type": "anim_def" },
@@ -521,6 +522,7 @@
         "player_actions": {
             "movable": true,
             "index": 2176,
+            "indexY": 3840,
             "parts": {
                 "frame_def_00598E": { "start": 22926, "end": 23135, "type": "frame_def" },
                 "anim_def_005A5F": { "start": 23135, "end": 23180, "type": "anim_def" },
@@ -533,6 +535,7 @@
         "player_magic": {
             "movable": true,
             "index": 2176,
+            "indexY": 3840,
             "parts": {
                 "PlayerMagicRelease": { "start": 27327, "end": 27615, "type": "Code" },
                 "spell_table_006BDF": { "start": 27615, "end": 27678, "type": "@Code" },
@@ -544,6 +547,7 @@
         "player_weapons": {
             "movable": true,
             "index": 2176,
+            "indexY": 3840,
             "parts": {
                 "code_006F1F": { "start": 28447, "end": 29124, "type": "Code" },
                 "weapon_attack_table_0071C4": { "start": 29124, "end": 29241, "type": "@Code" },
@@ -552,18 +556,21 @@
         },
         "player_helpers": {
             "index": 2176,
+            "indexY": 3840,
             "parts": {
                 "PlayerAttackPower": { "start": 31991, "end": 32474, "type": "Code" }
             }
         },
         "player_collision": {
             "index": 2176,
+            "indexY": 3840,
             "parts": {
                 "code_007EDA": { "start": 32474, "end": 32768, "type": "Code" }
             }
         },
         "player_collision_008000": {
             "index": 2176,
+            "indexY": 3840,
             "parts": {
                 "code_008000": { "start": 32768, "end": 33077, "type": "Code" },
                 "bytes_008135": { "start": 33077, "end": 33093, "type": "Byte" },
@@ -674,6 +681,7 @@
         "player_hit_boxes": {
             "movable": true,
             "index": 2176,
+            "indexY": 3840,
             "parts": {
                 "PlayerBodyBoxSet": { "start": 47696, "end": 47848, "type": "Code" }
             }

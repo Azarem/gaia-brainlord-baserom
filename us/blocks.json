@@ -459,6 +459,7 @@
         "player_frames": {
             "movable": true,
             "index": 2176,
+            "indexY": 3840,
             "parts": {
                 "frame_def_00342E": { "start": 13358, "end": 13364, "type": "frame_def" },
                 "anim_def_003434": { "start": 13364, "end": 13369, "type": "anim_def" },
@@ -515,6 +516,7 @@
         "player_actions": {
             "movable": true,
             "index": 2176,
+            "indexY": 3840,
             "parts": {
                 "frame_def_005AB5": { "start": 23221, "end": 23430, "type": "frame_def" },
                 "anim_def_005B86": { "start": 23430, "end": 23475, "type": "anim_def" },
@@ -527,6 +529,7 @@
         "player_magic": {
             "movable": true,
             "index": 2176,
+            "indexY": 3840,
             "parts": {
                 "PlayerMagicRelease": { "start": 27622, "end": 27910, "type": "Code" },
                 "spell_table_006D06": { "start": 27910, "end": 27973, "type": "@Code" },
@@ -538,6 +541,7 @@
         "player_weapons": {
             "movable": true,
             "index": 2176,
+            "indexY": 3840,
             "parts": {
                 "code_007046": { "start": 28742, "end": 29419, "type": "Code" },
                 "weapon_attack_table_0072EB": { "start": 29419, "end": 29536, "type": "@Code" },
@@ -546,6 +550,7 @@
         },
         "player_helpers": {
             "index": 2176,
+            "indexY": 3840,
             "parts": {
                 "PlayerAttackPower": { "start": 32286, "end": 32767, "type": "Code" },
                 "binary_007FFF": { "start": 32767, "end": 32768, "type": "Binary" }
@@ -553,6 +558,7 @@
         },
         "player_collision": {
             "index": 2176,
+            "indexY": 3840,
             "parts": {
                 "binary_008000": { "start": 32768, "end": 32769, "type": "Binary" },
                 "code_008001": { "start": 32769, "end": 33372, "type": "Code" },
@@ -664,6 +670,7 @@
         "player_hit_boxes": {
             "movable": true,
             "index": 2176,
+            "indexY": 3840,
             "parts": {
                 "PlayerBodyBoxSet": { "start": 47991, "end": 48143, "type": "Code" }
             }
