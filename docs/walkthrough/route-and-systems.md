@@ -1,6 +1,6 @@
 # Brain Lord: route, bosses, shops and systems (walkthrough notes)
 
-Plan item 11.0. Facts from third-party guides, written in our own words, each with its source. These are claims to check against the ROM and Mesen2, not ground truth. Where a fact has been confirmed in the ROM or emulator, the line says so.
+Plan item 11.0. Facts from third-party guides, written in our own words, each with its source. These are claims, not ground truth; what the ROM says is in `places.md`, `item-locations.md` and the last section of `walkthrough.md`. Where a fact has been confirmed in the ROM or emulator, the line says so.
 
 Sources read so far (2026-12-21):
 - [PG] https://pixelguides.org/brain-lord/ and its pages `overview`, `town-of-arcs`, `tower-of-light`, `abell-ruins`, `town-of-toronto`, `ice-castle`, `droog-volcano`, `invaded-toronto-insect-tunnels`, `platinum-shrine`, `bosses`, `controls-and-systems`, `items`.

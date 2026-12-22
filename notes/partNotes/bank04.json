@@ -1,0 +1,16 @@
+{
+    "sound_call_table_048031": "Functions of SoundCall.",
+    "SoundCall": "Entry of the upload code, function number in A.",
+    "SoundCallEnd": "Takes the registers back.",
+    "SoundDriverSend": "Sends the driver with the protocol of the sound chip's boot ROM.",
+    "SoundPackageFind": "The six section pointers of the package.",
+    "SoundSendBlock": "$68 bytes from $64 to the sound chip, 2 bytes per step; goes on in the next bank half.",
+    "SoundSendEffects": "Sends the effects of the set, a pointer table first.",
+    "SoundSendInstruments": "Sends the instruments of the set and notes the samples they use.",
+    "SoundSendSamples": "Sends the sample directory, then each sample the instruments use once.",
+    "SoundSendSongs": "Sends the songs of the set, a pointer table first.",
+    "SoundSendWait": "Waits for the sound chip, then sends a command.",
+    "SoundSetRead": "Pointers and counts of the three lists of set $1A.",
+    "SoundSetSend": "Sends set $1A: instruments, samples, effects, songs and their number tables.",
+    "SoundSongSetFind": "Song A: carry clear = the loaded set has it or none has; carry set = set $1A has it and must be sent."
+}

@@ -6,7 +6,7 @@ Sources:
 - [GF] R0CKv1LLAN, "Brainlord FAQ v2.0" (2001), GameFAQs. Local copy: `sources/R0CKv1LLAN.txt` (line numbers given as `GF:NNN`).
 - [PG] pixelguides.org/brain-lord chapter pages (see `route-and-systems.md` for the list).
 
-Naming: [GF] spells the companions Kashian, Ferris, Barness, Rein; [PG] has Kasian and Farris in places. The in-game spelling is not checked yet. [GF] calls the Abell Ruins the "Ancient Ruins".
+Naming: [GF] spells the companions Kashian, Ferris, Barness, Rein; [PG] has Kasian and Farris in places. The game spells them as [GF] does. [GF] calls the Abell Ruins the "Ancient Ruins".
 
 Controls used below: A jumps (also used at the Droog statue, GF:492); X at a door prompt (GF:446); hold the weapon button until the blue bar fills, then release, to cast the equipped magic; L/R switch magic (GF:919).
 
@@ -228,3 +228,22 @@ Boss notes [GF:705–708]: hit the tail from range with the Morning Star (the ta
 Items [GF] lists that [PG] does not: Wind Shoes (avoid traps), Barrier Capsule (double defence for a while), Speed Capsule (double speed for a while), Spike Shoes (no slipping on ice; [PG] "Spike Boots"), Arena shield. [GF] also lists unnamed armour (defence 20, and 10 with speed) and three unnamed helmets (14, 16, 17), which may be unused items in the ROM's tables: worth checking in Phase 6.
 
 Status [GF:908–913]: Poison (bubbles, HP drains; Antidote Herb; scorpions). Numbness (blue flashes, slows movement; Cape Herb; the large flying brains).
+
+## What the ROM says
+
+Checked against [places.md](places.md), [item-locations.md](item-locations.md) and the texts of the US ROM:
+
+| Topic | ROM |
+|---|---|
+| Names | the companions are Kashian, Ferris, Barness and Rein. Ramus calls himself the owner of the Ice Castle. The texts use both "Demon King" and "Bellstorm" (a very strong Dragon) for the last enemy. "Big Bug", "Gravity Machine", "Giant Cockroach", "Gran Slam" and "Ghost Trio" were not found in the texts |
+| Magic Missile | chest 24 on the third floor of the Tower of Light: both step-by-step routes are right, the magic list of [GF] is not |
+| Stop | no chest holds it; it is given by the text of persons 192 and 193 in `castle_2`, the scene with Rein and Vanessa |
+| Ice | no chest holds it; Ferris gives it in a text that names Droog as the place to use it |
+| Phaser | no chest holds it; Barness gives it on `platinum_4` |
+| Battle Ax, second bow | "Battle Ax" is sold by the first weapon list (`[F6:15]`); the bow with attack 6 is the "Heavy Bow" |
+| Dragon Scale | Marlon first speaks of 10,000 G, then pays 2,000 G |
+| Reviving Mirrors | 8 chests: Tower 2 and 4, Ruins 2 and 4, Castle 2 (two), Platinum 1 and 2. Exactly the list of [PG] |
+| Spike Shoes | the item is called "Spike Boots", chest 111 on `castle_2` |
+| Buckler, Scrap of Paper | chests 35 and 34 in `arcs_interiors_b`, the place with the mice |
+
+The "Wind Shoes", "Speed Capsule" and the helmets with 14 to 17 defense of [GF] are in no chest and no shop list.

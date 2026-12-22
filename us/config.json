@@ -1,6 +1,7 @@
 {
   "compression": null,
   "pinnedLayout": true,
+  "bankMirror": "C0",
   "uncompress": true,
   "memoryMode": "Hi",
   "cpuMode": "Fast",

@@ -1,0 +1,7 @@
+{
+    "jade_react_table_101898": "What a jade does near an enemy, by jade id.",
+    "JadeMoveStep": "Movement of a jade around the player.",
+    "JadePathStep": "Next step of its path.",
+    "JadeReact": "Calls the reaction of the jade by its number.",
+    "JadeResetPosition": "Puts the jade on the player."
+}

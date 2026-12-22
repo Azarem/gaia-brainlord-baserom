@@ -35,6 +35,10 @@
         "header": -2,
         "type": "Sound"
     },
+    "DemoInput": {
+        "extension": "input",
+        "type": "Binary"
+    },
     "Unknown": {
         "extension": "unk",
         "type": "Binary"
@@ -59,8 +63,30 @@
         "type": "Meta17",
         "compressed": true
     },
+    "Sample": {
+        "extension": "brr",
+        "type": "Binary"
+    },
+    "Song": {
+        "extension": "song",
+        "type": "Binary"
+    },
+    "SoundDriver": {
+        "extension": "spc.bin",
+        "type": "Binary"
+    },
+    "SoundData": {
+        "extension": "snd",
+        "type": "Binary"
+    },
     "RoomMap": {
         "extension": "rmap",
+        "type": "Binary",
+        "compressed": true,
+        "compression": "WordRLE"
+    },
+    "Mode7Map": {
+        "extension": "m7map",
         "type": "Binary"
     },
     "Metatiles": {

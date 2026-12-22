@@ -1,0 +1,16 @@
+{
+    "294912": "SoundCall",
+    "294954": "SoundCallEnd",
+    "294961": "sound_call_table_048031",
+    "295268": "SoundSongSetFind",
+    "295384": "SoundSendBlock",
+    "295569": "SoundSetSend",
+    "295609": "SoundPackageFind",
+    "295688": "SoundSetRead",
+    "295958": "SoundDriverSend",
+    "296166": "SoundSendWait",
+    "296213": "SoundSendInstruments",
+    "296473": "SoundSendSamples",
+    "296710": "SoundSendEffects",
+    "296969": "SoundSendSongs"
+}

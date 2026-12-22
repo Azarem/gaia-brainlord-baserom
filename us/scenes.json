@@ -1,3 +1,386 @@
 [
-  
+    {
+        "group": "system",
+        "index": 1,
+        "name": "start",
+        "description": "room header $C6:49F3"
+    },
+    {
+        "group": "system",
+        "index": 59,
+        "name": "cutscene_065",
+        "description": "room header $C6:57AA"
+    },
+    {
+        "group": "system",
+        "index": 63,
+        "name": "cutscene_house",
+        "description": "room header $C6:6563"
+    },
+    {
+        "group": "system",
+        "index": 64,
+        "name": "restaurant",
+        "description": "room header $C6:65C1; the game calls it Restaurant"
+    },
+    {
+        "group": "arcs",
+        "index": 51,
+        "name": "arcs",
+        "description": "room header $C6:5578"
+    },
+    {
+        "group": "arcs",
+        "index": 53,
+        "name": "arcs_interiors",
+        "description": "room header $C6:55FE; the game calls it Arcs, Fairy, Weapon 1"
+    },
+    {
+        "group": "arcs",
+        "index": 54,
+        "name": "arcs_interiors_b",
+        "description": "room header $C6:5635"
+    },
+    {
+        "group": "fields",
+        "index": 44,
+        "name": "house_field",
+        "description": "room header $C6:53CF; the game calls it House"
+    },
+    {
+        "group": "fields",
+        "index": 55,
+        "name": "house_interior",
+        "description": "room header $C6:566C"
+    },
+    {
+        "group": "fields",
+        "index": 45,
+        "name": "field_2",
+        "description": "room header $C6:5406; the game calls it Field 2"
+    },
+    {
+        "group": "fields",
+        "index": 46,
+        "name": "field_2_b",
+        "description": "room header $C6:543D"
+    },
+    {
+        "group": "fields",
+        "index": 47,
+        "name": "field_3",
+        "description": "room header $C6:547C; the game calls it Field 3"
+    },
+    {
+        "group": "fields",
+        "index": 48,
+        "name": "desert",
+        "description": "room header $C6:54BB; the game calls it Desert"
+    },
+    {
+        "group": "fields",
+        "index": 49,
+        "name": "field_5",
+        "description": "room header $C6:54FA; the game calls it Field 5"
+    },
+    {
+        "group": "tower",
+        "index": 2,
+        "name": "tower_1",
+        "description": "room header $C6:4A32; the game calls it Tower1"
+    },
+    {
+        "group": "tower",
+        "index": 3,
+        "name": "tower_2",
+        "description": "room header $C6:4A69; the game calls it Tower2"
+    },
+    {
+        "group": "tower",
+        "index": 4,
+        "name": "tower_3",
+        "description": "room header $C6:4AA0; the game calls it Tower3"
+    },
+    {
+        "group": "tower",
+        "index": 5,
+        "name": "tower_3_b",
+        "description": "room header $C6:4AD7"
+    },
+    {
+        "group": "tower",
+        "index": 6,
+        "name": "tower_4",
+        "description": "room header $C6:4B0E; the game calls it Tower4"
+    },
+    {
+        "group": "tower",
+        "index": 60,
+        "name": "tower_boss",
+        "description": "room header $C6:62A8; the game calls it Boss 1"
+    },
+    {
+        "group": "ruins",
+        "index": 7,
+        "name": "ruins_1",
+        "description": "room header $C6:4B5D; the game calls it Ruins1"
+    },
+    {
+        "group": "ruins",
+        "index": 8,
+        "name": "ruins_1_b",
+        "description": "room header $C6:4B94"
+    },
+    {
+        "group": "ruins",
+        "index": 9,
+        "name": "ruins_2",
+        "description": "room header $C6:4BCB; the game calls it Ruins2"
+    },
+    {
+        "group": "ruins",
+        "index": 10,
+        "name": "ruins_2_b",
+        "description": "room header $C6:4C02"
+    },
+    {
+        "group": "ruins",
+        "index": 12,
+        "name": "ruins_3",
+        "description": "room header $C6:4C70; the game calls it Ruins3"
+    },
+    {
+        "group": "ruins",
+        "index": 11,
+        "name": "ruins_3_b",
+        "description": "room header $C6:4C39"
+    },
+    {
+        "group": "ruins",
+        "index": 13,
+        "name": "ruins_3_c",
+        "description": "room header $C6:4CA7"
+    },
+    {
+        "group": "ruins",
+        "index": 14,
+        "name": "ruins_4",
+        "description": "room header $C6:4CDE; the game calls it Ruins4"
+    },
+    {
+        "group": "ruins",
+        "index": 61,
+        "name": "ruins_boss",
+        "description": "room header $C6:62E7; the game calls it Boss 2"
+    },
+    {
+        "group": "toronto",
+        "index": 52,
+        "name": "toronto",
+        "description": "room header $C6:55B7"
+    },
+    {
+        "group": "toronto",
+        "index": 56,
+        "name": "toronto_interiors",
+        "description": "room header $C6:56AB; the game calls it Toronto"
+    },
+    {
+        "group": "toronto",
+        "index": 57,
+        "name": "weapon_shop",
+        "description": "room header $C6:56E2; the game calls it Weapon 2"
+    },
+    {
+        "group": "toronto",
+        "index": 58,
+        "name": "arena",
+        "description": "room header $C6:5719; the game calls it Arena"
+    },
+    {
+        "group": "castle",
+        "index": 15,
+        "name": "castle_1",
+        "description": "room header $C6:4D1D; the game calls it Castle1"
+    },
+    {
+        "group": "castle",
+        "index": 16,
+        "name": "castle_1_b",
+        "description": "room header $C6:4D54"
+    },
+    {
+        "group": "castle",
+        "index": 17,
+        "name": "castle_1_c",
+        "description": "room header $C6:4D8B"
+    },
+    {
+        "group": "castle",
+        "index": 18,
+        "name": "castle_2",
+        "description": "room header $C6:4DC2; the game calls it Castle2"
+    },
+    {
+        "group": "castle",
+        "index": 19,
+        "name": "castle_2_b",
+        "description": "room header $C6:4DF9"
+    },
+    {
+        "group": "castle",
+        "index": 20,
+        "name": "castle_2_c",
+        "description": "room header $C6:4E30"
+    },
+    {
+        "group": "castle",
+        "index": 21,
+        "name": "castle_2_d",
+        "description": "room header $C6:4E67"
+    },
+    {
+        "group": "castle",
+        "index": 22,
+        "name": "castle_3",
+        "description": "room header $C6:4E9E; the game calls it Castle3"
+    },
+    {
+        "group": "castle",
+        "index": 23,
+        "name": "castle_3_b",
+        "description": "room header $C6:4ED5"
+    },
+    {
+        "group": "castle",
+        "index": 24,
+        "name": "castle_3_c",
+        "description": "room header $C6:4F0C"
+    },
+    {
+        "group": "castle",
+        "index": 25,
+        "name": "castle_4",
+        "description": "room header $C6:4F4B; the game calls it Castle4"
+    },
+    {
+        "group": "castle",
+        "index": 26,
+        "name": "castle_4_b",
+        "description": "room header $C6:4FB9"
+    },
+    {
+        "group": "castle",
+        "index": 27,
+        "name": "castle_5",
+        "description": "room header $C6:4FF0"
+    },
+    {
+        "group": "castle",
+        "index": 28,
+        "name": "castle_6",
+        "description": "room header $C6:5027"
+    },
+    {
+        "group": "castle",
+        "index": 29,
+        "name": "castle_boss",
+        "description": "room header $C6:505E; the game calls it Boss 3"
+    },
+    {
+        "group": "droog",
+        "index": 32,
+        "name": "droog_1",
+        "description": "room header $C6:510B; the game calls it Droog1"
+    },
+    {
+        "group": "droog",
+        "index": 33,
+        "name": "droog_1_b",
+        "description": "room header $C6:5142"
+    },
+    {
+        "group": "droog",
+        "index": 30,
+        "name": "droog_2",
+        "description": "room header $C6:509D; the game calls it Droog2"
+    },
+    {
+        "group": "droog",
+        "index": 31,
+        "name": "droog_2_b",
+        "description": "room header $C6:50D4"
+    },
+    {
+        "group": "droog",
+        "index": 34,
+        "name": "droog_3",
+        "description": "room header $C6:5179; the game calls it Droog3"
+    },
+    {
+        "group": "droog",
+        "index": 35,
+        "name": "droog_3_b",
+        "description": "room header $C6:51B0"
+    },
+    {
+        "group": "droog",
+        "index": 36,
+        "name": "droog_4",
+        "description": "room header $C6:51E7; the game calls it Droog4"
+    },
+    {
+        "group": "droog",
+        "index": 37,
+        "name": "dragon",
+        "description": "room header $C6:521E; the game calls it Dragon, Dragon"
+    },
+    {
+        "group": "worm",
+        "index": 50,
+        "name": "worm",
+        "description": "room header $C6:5539; the game calls it Worm"
+    },
+    {
+        "group": "platinum",
+        "index": 38,
+        "name": "platinum_1",
+        "description": "room header $C6:526D; the game calls it Platinum1"
+    },
+    {
+        "group": "platinum",
+        "index": 39,
+        "name": "platinum_1_b",
+        "description": "room header $C6:52A4"
+    },
+    {
+        "group": "platinum",
+        "index": 40,
+        "name": "platinum_2",
+        "description": "room header $C6:52DB; the game calls it Platinum2"
+    },
+    {
+        "group": "platinum",
+        "index": 41,
+        "name": "platinum_3",
+        "description": "room header $C6:5312; the game calls it Platinum3"
+    },
+    {
+        "group": "platinum",
+        "index": 42,
+        "name": "platinum_3_b",
+        "description": "room header $C6:5349"
+    },
+    {
+        "group": "platinum",
+        "index": 43,
+        "name": "platinum_4",
+        "description": "room header $C6:5380; the game calls it Platinum4"
+    },
+    {
+        "group": "platinum",
+        "index": 62,
+        "name": "platinum_boss",
+        "description": "room header $C6:6326; the game calls it Boss 5"
+    }
 ]

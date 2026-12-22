@@ -1,6 +1,8 @@
 {
   "compression": null,
-  "uncompress": false,
+  "pinnedLayout": true,
+  "bankMirror": "C0",
+  "uncompress": true,
   "memoryMode": "Hi",
   "cpuMode": "Fast",
   "chipset": 2,
@@ -10,7 +12,6 @@
   "gameTitle": "BRAIN LORD",
   "gameVersion": 0,
   "sfxCount": 0,
-  "defaultBank": 0,
   "nativeCop": "native_cop_00F700",
   "nativeBrk": "native_cop_00F700",
   "nativeAbort": 63232,

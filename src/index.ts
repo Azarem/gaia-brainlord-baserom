@@ -44,6 +44,7 @@ import stringsJP from '../jp/stringTypes.json' with { type: 'json' };
 import structsJP from '../jp/structs.json' with { type: 'json' };
 import transformsJP from '../jp/transforms.json' with { type: 'json' };
 import fileTypesJP from '../jp/fileTypes.json' with { type: 'json' };
+import namesJP from '../jp/names.json' with { type: 'json' };
 
 function loadNotesDir(subdir: string): Record<string, string> {
     const dir = join(__pkgRoot, 'notes', subdir);
@@ -87,22 +88,25 @@ export const db : DbGameRomModule = {
     partNotes: localNotes.partNotes
 };
 
+// What both versions share comes from us/ (same WRAM, structs, file types, groups); jp/ holds what differs.
+// jp/blocks.json, files, names, labels, overrides and rewrites are written by scripts/analysis/regenerate-jp.sh.
 export const jp : DbGameRomModule = {
-    mnemonics: { ...snes.vectors, ...mnemonicsJP },
+    mnemonics: { ...snes.vectors, ...mnemonics, ...mnemonicsJP },
     overrides: overridesJP as unknown as Record<string, Record<string, number>>,
     rewrites: rewritesJP,
     blocks: blocksJP as unknown as Record<string, Record<string, Partial<DbBlock>>>,
     copdef: copdefJP as unknown as Record<string, Partial<CopDef>>,
     files: filesJP as unknown as Record<string, Record<string, Record<string, Partial<DbFile>>>>,
-    groups: groupsJP as unknown as Record<string, Partial<DbGroup>>,
+    groups: { ...groups, ...groupsJP } as unknown as Record<string, Partial<DbGroup>>,
     labels: labelsJP,
-    strings: stringsJP as unknown as Record<string, Partial<DbStringType>>,
+    strings: { ...strings, ...stringsJP } as unknown as Record<string, Partial<DbStringType>>,
     structs: { ...structs, ...structsJP } as unknown as Record<string, DbStruct>,
     transforms: transformsJP,
     config: configJP as unknown as DbConfig,
-    fileTypes: fileTypesJP as unknown as Record<string, Partial<DbFileType>>,
+    fileTypes: { ...fileTypes, ...fileTypesJP } as unknown as Record<string, Partial<DbFileType>>,
     addrModes: snes.addressingModes as unknown as Record<string, Partial<DbAddressingMode>>,
-    headers: snes.headers
+    headers: snes.headers,
+    names: namesJP
 };
 
 export async function extract(romPath: string, outPath: string, options?: string[]) {
@@ -119,13 +123,16 @@ export async function extract(romPath: string, outPath: string, options?: string
     await extractWithSweep(outPath, tagged ? 'tagged' : 'plain', () => DbRootUtils.extractAllContent(dbRoot, romPath, outPath));
 }
 
-export async function extractJP(romPath: string, outPath: string) {
+export async function extractJP(romPath: string, outPath: string, options?: string[]) {
     if (!romPath) romPath = process.env.ROM_PATH_JP ?? './rebuilt/Brain Lord (Japan).sfc';
     if (!outPath) outPath = './extracted-jp';
 
     const dbRoot = DbRootUtils.fromGameModule(jp);
 
-    await extractWithSweep(outPath, 'plain', () => DbRootUtils.extractAllContent(dbRoot, romPath, outPath));
+    const tagged = options?.includes('linetracking') ?? false;
+    if (tagged) dbRoot.config.emitLineTracking = true;
+
+    await extractWithSweep(outPath, tagged ? 'tagged' : 'plain', () => DbRootUtils.extractAllContent(dbRoot, romPath, outPath));
 }
 
 export async function rebuild(inPath: string, outPath: string, baseRomPath: string) {
@@ -210,7 +217,7 @@ if (isMainModule) {
                     console.log('Starting ROM extraction...');
                     console.log('ROM Path:', args[0]);
                     console.log('Output Path:', args[1] || './extracted-jp');
-                    await extractJP(args[0], args[1]);
+                    await extractJP(args[0], args[1], flags);
                     console.log('ROM extraction completed successfully!');
                     break;
                 case 'rebuild':
