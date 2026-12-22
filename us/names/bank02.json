@@ -576,6 +576,8 @@
     "193534": "EnemyDropsStep2",
     "193710": "EnemyDropsStep3",
     "194003": "DropHeart",
+    "194062": "EnemyGoldAdd",
+    "194089": "EnemyDropsGold",
     "194350": "EnemyDropsStep4",
     "194412": "EnemyDropsJadeAdd50",
     "194772": "EnemyDropsStep5",

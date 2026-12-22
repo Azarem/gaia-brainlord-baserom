@@ -86,6 +86,7 @@
     "206552": "IsInBox",
     "206637": "ObjectSetSpeed4",
     "206646": "ObjectSetSpeed8",
+    "206652": "ObjectSetSpeedAt",
     "206709": "ObjectDespawnFar",
     "206750": "ObjectScreenTestWide",
     "206830": "EnemyDraw",

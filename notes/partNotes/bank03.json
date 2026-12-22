@@ -271,6 +271,7 @@
     "ObjectSetFromSpawn": "Object Y from the spawn record being read: tile X/Y ($7E/$7F) -> +$21/+$24, argument and flags -> +$5C, WRAM record pointer -> +$16.",
     "ObjectSetSpeed4": "Speed for direction A (0-3) from the speed table +$7A, halved or zero by the status bits +$38.",
     "ObjectSetSpeed8": "Speed for direction A (0-7) from the speed table +$7A.",
+    "ObjectSetSpeedAt": "Speed from the speed table +$7A at the offset A (4 bytes an entry), halved or zero by the status bits +$38.",
     "ObjectsWithinRange": "Carry set when |x| and |y| distance of objects X and Y (+$21, +$24) are within $72.",
     "ObjectToScreen": "Position minus camera (camera_x, camera_y) -> +$10, +$12, +$14.",
     "PigDrummer2AnimByDirection": "Starts the animation of table $82 for the direction $60.",
