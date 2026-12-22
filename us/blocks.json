@@ -2,6 +2,7 @@
     "system": {
         "title_sequence": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_000000": { "start": 0, "end": 344, "type": "frame_def" },
                 "anim_def_000158": { "start": 344, "end": 349, "type": "anim_def" },
@@ -19,6 +20,7 @@
         },
         "game_scene": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "GameSceneLoad": { "start": 3454, "end": 3927, "type": "Code" },
                 "object_handlers_000F57": { "start": 3927, "end": 3948, "type": "@Code" },
@@ -35,11 +37,13 @@
         },
         "object_lists": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "FadeInBegin": { "start": 49424, "end": 51299, "type": "Code" }
             }
         },
         "interrupts_and_main_loop": {
+            "index": 3840,
             "parts": {
                 "native_cop_00F700": { "start": 63232, "end": 63233, "type": "Code" },
                 "native_irq_00F701": { "start": 63233, "end": 63306, "type": "Code" },
@@ -52,6 +56,7 @@
         },
         "title_screen": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "TileAnimPause": { "start": 106496, "end": 106504, "type": "Code" },
                 "frame_def_01A008": { "start": 106504, "end": 108122, "type": "frame_def" },
@@ -65,6 +70,7 @@
         "event_3d": {
             "scene": "start",
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_01A9C4": { "start": 108996, "end": 109153, "type": "frame_def" },
                 "anim_def_01AA61": { "start": 109153, "end": 109158, "type": "anim_def" },
@@ -75,6 +81,7 @@
         "event_3c": {
             "scene": "restaurant",
             "movable": true,
+            "index": 3840,
             "parts": {
                 "Event3C": { "start": 109547, "end": 109723, "type": "Code" },
                 "upload_steps_01AC9B": { "start": 109723, "end": 109993, "type": "upload_step" },
@@ -92,6 +99,7 @@
         "event_3a_objects": {
             "scene": "cutscene_house",
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_01B9E5": { "start": 113125, "end": 113567, "type": "frame_def" },
                 "anim_def_01BB9F": { "start": 113567, "end": 113572, "type": "anim_def" },
@@ -112,6 +120,7 @@
             }
         },
         "sprite_animation": {
+            "index": 3840,
             "parts": {
                 "PaletteSlotsReset": { "start": 115795, "end": 115879, "type": "Code" },
                 "bytes_01C4A7": { "start": 115879, "end": 115887, "type": "Byte" },
@@ -146,6 +155,7 @@
         },
         "status_display": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "ArenaMatchStartSub2": { "start": 170031, "end": 171132, "type": "Code" },
                 "bytes_029C7C": { "start": 171132, "end": 171214, "type": "Byte" },
@@ -154,6 +164,7 @@
         },
         "windows": {
             "movable": true,
+            "index": 1152,
             "parts": {
                 "tiles_02A07F": { "start": 172159, "end": 172223, "type": "Word" },
                 "GoldDrawStatus": { "start": 172223, "end": 172825, "type": "Code" },
@@ -167,6 +178,7 @@
             }
         },
         "text_engine": {
+            "index": 1152,
             "parts": {
                 "text_routines_02C49B": { "start": 181403, "end": 181823, "type": "@Code" },
                 "TextFnNothing": { "start": 181823, "end": 182571, "type": "Code" },
@@ -227,12 +239,14 @@
         },
         "scene_loading": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "RoomLoad": { "start": 573440, "end": 575581, "type": "Code" }
             }
         },
         "map_scroll": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "code_08C85D": { "start": 575581, "end": 576441, "type": "Code" },
                 "words_08CBB9": { "start": 576441, "end": 576481, "type": "Word" },
@@ -245,6 +259,7 @@
         },
         "map_tile_effects": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "CellTimersStart1": { "start": 578348, "end": 579944, "type": "Code" },
                 "sprite_bits_08D968": { "start": 579944, "end": 580216, "type": "Word" },
@@ -260,6 +275,7 @@
         },
         "save_data": {
             "movable": true,
+            "index": 1152,
             "parts": {
                 "bytes_140000": { "start": 1310720, "end": 1310728, "type": "Byte" },
                 "code_140008": { "start": 1310728, "end": 1311532, "type": "Code" },
@@ -276,6 +292,7 @@
         },
         "return_points": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "SaveGame": { "start": 1315605, "end": 1316148, "type": "Code" }
             }
@@ -284,6 +301,7 @@
     "menus": {
         "menu_main": {
             "movable": true,
+            "index": 1152,
             "parts": {
                 "code_000FEF": { "start": 4079, "end": 5703, "type": "Code" },
                 "menu_001647": { "start": 5703, "end": 5722, "type": "menu_5" },
@@ -312,6 +330,7 @@
         },
         "menu_status": {
             "movable": true,
+            "index": 1152,
             "parts": {
                 "code_001ED3": { "start": 7891, "end": 8137, "type": "Code" },
                 "code_table_001FC9": { "start": 8137, "end": 8140, "type": "@Code" },
@@ -323,6 +342,7 @@
         },
         "menu_items": {
             "movable": true,
+            "index": 1152,
             "parts": {
                 "MenuItemsWindow": { "start": 8962, "end": 9734, "type": "Code" },
                 "code_table_002606": { "start": 9734, "end": 9737, "type": "@Code" },
@@ -337,6 +357,7 @@
         },
         "debug_menu": {
             "movable": true,
+            "index": 1152,
             "parts": {
                 "code_01DC40": { "start": 121920, "end": 122081, "type": "Code" },
                 "bytes_01DCE1": { "start": 122081, "end": 122085, "type": "Byte" },
@@ -373,6 +394,7 @@
         },
         "name_entry": {
             "movable": true,
+            "index": 1152,
             "parts": {
                 "NameEntryTextStart": { "start": 150606, "end": 151819, "type": "Code" },
                 "words_02510B": { "start": 151819, "end": 151899, "type": "Word" },
@@ -381,6 +403,7 @@
         },
         "menu_windows": {
             "movable": true,
+            "index": 1152,
             "parts": {
                 "MenuStatusWindowSub": { "start": 177941, "end": 179189, "type": "Code" },
                 "window_copies_02BBF5": { "start": 179189, "end": 179259, "type": "window_copy" },
@@ -395,6 +418,7 @@
         },
         "save_menu": {
             "movable": true,
+            "index": 1152,
             "parts": {
                 "SaveMenuStart": { "start": 1312430, "end": 1312789, "type": "Code" },
                 "windows_140815": { "start": 1312789, "end": 1312839, "type": "window" },
@@ -433,6 +457,7 @@
     "player": {
         "player_frames": {
             "movable": true,
+            "index": 2176,
             "parts": {
                 "frame_def_00342E": { "start": 13358, "end": 13364, "type": "frame_def" },
                 "anim_def_003434": { "start": 13364, "end": 13369, "type": "anim_def" },
@@ -488,6 +513,7 @@
         },
         "player_actions": {
             "movable": true,
+            "index": 2176,
             "parts": {
                 "frame_def_005AB5": { "start": 23221, "end": 23430, "type": "frame_def" },
                 "anim_def_005B86": { "start": 23430, "end": 23475, "type": "anim_def" },
@@ -499,6 +525,7 @@
         },
         "player_magic": {
             "movable": true,
+            "index": 2176,
             "parts": {
                 "PlayerMagicRelease": { "start": 27622, "end": 27910, "type": "Code" },
                 "spell_table_006D06": { "start": 27910, "end": 27973, "type": "@Code" },
@@ -509,6 +536,7 @@
         },
         "player_weapons": {
             "movable": true,
+            "index": 2176,
             "parts": {
                 "code_007046": { "start": 28742, "end": 29419, "type": "Code" },
                 "weapon_attack_table_0072EB": { "start": 29419, "end": 29536, "type": "@Code" },
@@ -516,12 +544,14 @@
             }
         },
         "player_helpers": {
+            "index": 2176,
             "parts": {
                 "PlayerAttackPower": { "start": 32286, "end": 32767, "type": "Code" },
                 "binary_007FFF": { "start": 32767, "end": 32768, "type": "Binary" }
             }
         },
         "player_collision": {
+            "index": 2176,
             "parts": {
                 "binary_008000": { "start": 32768, "end": 32769, "type": "Binary" },
                 "code_008001": { "start": 32769, "end": 33372, "type": "Code" },
@@ -591,6 +621,7 @@
         },
         "item_use": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "pointer_table_009BF6": { "start": 39926, "end": 39938, "type": "data_pointer" },
                 "box_table_009C02": { "start": 39938, "end": 40040, "type": "data_pointer" },
@@ -607,6 +638,7 @@
         },
         "item_effects": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "ItemWarpGate": { "start": 42056, "end": 42322, "type": "Code" },
                 "code_table_00A552": { "start": 42322, "end": 42325, "type": "@Code" },
@@ -629,6 +661,7 @@
             }
         },
         "player_shots": {
+            "index": 3840,
             "parts": {
                 "frame_def_02050B": { "start": 132363, "end": 132369, "type": "frame_def" },
                 "anim_def_020511": { "start": 132369, "end": 132374, "type": "anim_def" },
@@ -658,6 +691,7 @@
             }
         },
         "jade_objects": {
+            "index": 3840,
             "parts": {
                 "frame_def_030000": { "start": 196608, "end": 196632, "type": "frame_def" },
                 "anim_def_030018": { "start": 196632, "end": 196649, "type": "anim_def" },
@@ -705,6 +739,7 @@
             }
         },
         "spells": {
+            "index": 3840,
             "parts": {
                 "frame_def_03C851": { "start": 247889, "end": 248063, "type": "frame_def" },
                 "anim_def_03C8FF": { "start": 248063, "end": 248131, "type": "anim_def" },
@@ -806,6 +841,7 @@
             }
         },
         "jade_frames": {
+            "index": 3840,
             "parts": {
                 "frame_def_10085B": { "start": 1050715, "end": 1050895, "type": "frame_def" },
                 "anim_def_10090F": { "start": 1050895, "end": 1051047, "type": "anim_def" },
@@ -828,6 +864,7 @@
             }
         },
         "jade_movement": {
+            "index": 3840,
             "parts": {
                 "JadePathStep": { "start": 1053608, "end": 1054868, "type": "Code" },
                 "jade_react_table_101894": { "start": 1054868, "end": 1054940, "type": "code_slot" },
@@ -859,6 +896,7 @@
         },
         "weapon_object_14f72c": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "code_14F72C": { "start": 1373996, "end": 1374164, "type": "Code" },
                 "words_14F7D4": { "start": 1374164, "end": 1374180, "type": "Word" },
@@ -870,24 +908,28 @@
     "functions": {
         "hit_checks": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "PlayerBodyBoxSet": { "start": 47991, "end": 48367, "type": "Code" }
             }
         },
         "object_records": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "PlayerStepsRun": { "start": 133780, "end": 134191, "type": "Code" }
             }
         },
         "item_functions": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "ObjectSetFromRecord": { "start": 134191, "end": 136706, "type": "Code" }
             }
         },
         "object_searches": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "code_021602": { "start": 136706, "end": 136917, "type": "Code" },
                 "words_0216D5": { "start": 136917, "end": 136933, "type": "Word" },
@@ -900,12 +942,14 @@
         },
         "spawn_lists": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "SpawnListLoad": { "start": 137323, "end": 138202, "type": "Code" }
             }
         },
         "object_helpers": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "EnemyLoadStats": { "start": 203613, "end": 203764, "type": "Code" },
                 "tile_box_031BF4": { "start": 203764, "end": 203780, "type": "tile_box" },
@@ -933,6 +977,7 @@
         },
         "enemy_common": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "EnemyInit": { "start": 210596, "end": 210782, "type": "Code" },
                 "enemy_graphics_03375E": { "start": 210782, "end": 210998, "type": "@Binary" },
@@ -1471,6 +1516,7 @@
         },
         "move_paths": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "move_table_142274": { "start": 1319540, "end": 1319564, "type": "data_pointer" },
                 "move_paths_14228C": { "start": 1319564, "end": 1319756, "type": "@path" },
@@ -1496,6 +1542,7 @@
         "falling_objects": {
             "scene": "platinum_4",
             "movable": true,
+            "index": 3840,
             "parts": {
                 "SpawnType5ATileChange": { "start": 111922, "end": 112034, "type": "Code" },
                 "frame_def_01B5A2": { "start": 112034, "end": 112268, "type": "frame_def" },
@@ -1510,12 +1557,14 @@
         "event_3b": {
             "scene": "platinum_4",
             "movable": true,
+            "index": 3840,
             "parts": {
                 "Event3B": { "start": 164952, "end": 165008, "type": "Code" }
             }
         },
         "magnet_sphere": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_147CB7": { "start": 1342647, "end": 1342699, "type": "frame_def" },
                 "anim_def_147CEB": { "start": 1342699, "end": 1342704, "type": "anim_def" },
@@ -1528,6 +1577,7 @@
         "boss_platinum_shrine": {
             "scene": "platinum_boss",
             "movable": true,
+            "index": 3840,
             "parts": {
                 "code_14A832": { "start": 1353778, "end": 1354276, "type": "Code" },
                 "frame_def_14AA24": { "start": 1354276, "end": 1355313, "type": "frame_def" },
@@ -1586,12 +1636,14 @@
     "events": {
         "inns_and_saving": {
             "movable": true,
+            "index": 1152,
             "parts": {
                 "TextFn01Pause": { "start": 138202, "end": 139421, "type": "Code" }
             }
         },
         "shop_buy_trade_sell": {
             "movable": true,
+            "index": 1152,
             "parts": {
                 "ShopListBuild": { "start": 139421, "end": 140073, "type": "Code" },
                 "menu_022329": { "start": 140073, "end": 140089, "type": "menu_4" },
@@ -1607,6 +1659,7 @@
         },
         "shop_buy_sell": {
             "movable": true,
+            "index": 1152,
             "parts": {
                 "TextFn1FShopItems1": { "start": 144260, "end": 144695, "type": "Code" },
                 "menu_023537": { "start": 144695, "end": 144708, "type": "menu_3" },
@@ -1620,6 +1673,7 @@
         },
         "shop_buy": {
             "movable": true,
+            "index": 1152,
             "parts": {
                 "ShopListBuildMagic": { "start": 146609, "end": 147159, "type": "Code" },
                 "menu_023ED7": { "start": 147159, "end": 147169, "type": "menu_2" },
@@ -1631,6 +1685,7 @@
         },
         "shop_jades": {
             "movable": true,
+            "index": 1152,
             "parts": {
                 "ShopListBuildJades": { "start": 148067, "end": 148621, "type": "Code" },
                 "menu_02448D": { "start": 148621, "end": 148634, "type": "menu_3" },
@@ -1644,6 +1699,7 @@
         },
         "text_events": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_0261D3": { "start": 156115, "end": 156591, "type": "frame_def" },
                 "anim_def_0263AF": { "start": 156591, "end": 156848, "type": "anim_def" },
@@ -1665,6 +1721,7 @@
             }
         },
         "triggers": {
+            "index": 3840,
             "parts": {
                 "TriggerFindAt": { "start": 161683, "end": 162116, "type": "Code" },
                 "frame_def_027944": { "start": 162116, "end": 162319, "type": "frame_def" },
@@ -1677,42 +1734,49 @@
         },
         "events_0a_0b_22_23": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "Event0A": { "start": 165008, "end": 166222, "type": "Code" }
             }
         },
         "event_0c": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "Event0C": { "start": 166222, "end": 166669, "type": "Code" }
             }
         },
         "events_0d_0f_1a": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "Event0D": { "start": 166669, "end": 167226, "type": "Code" }
             }
         },
         "events_18_33": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "Event18": { "start": 167226, "end": 168002, "type": "Code" }
             }
         },
         "event_26": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "Event26": { "start": 168002, "end": 168194, "type": "Code" }
             }
         },
         "event_29": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "Event29": { "start": 168314, "end": 168546, "type": "Code" }
             }
         },
         "events_2b_34": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "Event2B": { "start": 168953, "end": 169232, "type": "Code" },
                 "words_029510": { "start": 169232, "end": 169296, "type": "Word" },
@@ -1722,12 +1786,14 @@
         },
         "events_24_to_3e": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "Event24": { "start": 169794, "end": 170031, "type": "Code" }
             }
         },
         "events_07_31": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "Events0731Vanish": { "start": 1325034, "end": 1325072, "type": "Code" },
                 "frame_def_143810": { "start": 1325072, "end": 1325113, "type": "frame_def" },
@@ -1752,6 +1818,7 @@
         },
         "event_08": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_143CF9": { "start": 1326329, "end": 1326391, "type": "frame_def" },
                 "anim_def_143D37": { "start": 1326391, "end": 1326408, "type": "anim_def" },
@@ -1764,6 +1831,7 @@
         },
         "event_10": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "Event10": { "start": 1327188, "end": 1327981, "type": "Code" },
                 "words_14436D": { "start": 1327981, "end": 1327997, "type": "Word" },
@@ -1772,6 +1840,7 @@
         },
         "event_11": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "Event11": { "start": 1328013, "end": 1328921, "type": "Code" },
                 "words_144719": { "start": 1328921, "end": 1328937, "type": "Word" },
@@ -1781,6 +1850,7 @@
         },
         "events_09_20": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_144749": { "start": 1328969, "end": 1328990, "type": "frame_def" },
                 "anim_def_14475E": { "start": 1328990, "end": 1328995, "type": "anim_def" },
@@ -1789,6 +1859,7 @@
         },
         "event_1f": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_144C16": { "start": 1330198, "end": 1330240, "type": "frame_def" },
                 "anim_def_144C40": { "start": 1330240, "end": 1330249, "type": "anim_def" },
@@ -1802,6 +1873,7 @@
         },
         "chests": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_145E31": { "start": 1334833, "end": 1334875, "type": "frame_def" },
                 "anim_def_145E5B": { "start": 1334875, "end": 1334880, "type": "anim_def" },
@@ -1811,6 +1883,7 @@
         },
         "event_0e": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_1461C3": { "start": 1335747, "end": 1335840, "type": "frame_def" },
                 "anim_def_146220": { "start": 1335840, "end": 1335853, "type": "anim_def" },
@@ -1820,6 +1893,7 @@
         },
         "event_1d": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "Event1D": { "start": 1337082, "end": 1337197, "type": "Code" },
                 "bytes_14676D": { "start": 1337197, "end": 1337201, "type": "Byte" },
@@ -1831,6 +1905,7 @@
         "arena_betting": {
             "scene": "arena",
             "movable": true,
+            "index": 1152,
             "parts": {
                 "TextFn31ArenaBetResult": { "start": 151918, "end": 153140, "type": "Code" },
                 "menu_025634": { "start": 153140, "end": 153153, "type": "menu_3" },
@@ -1842,6 +1917,7 @@
         },
         "arena_fighters": {
             "scene": "arena",
+            "index": 3840,
             "parts": {
                 "SpawnArenaPigDrummerA": { "start": 1368458, "end": 1369064, "type": "Code" },
                 "tile_box_14E3E8": { "start": 1369064, "end": 1369080, "type": "tile_box" },
@@ -1893,6 +1969,7 @@
     "castle": {
         "event_13": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "Event13": { "start": 164060, "end": 164952, "type": "Code" }
             }
@@ -1900,12 +1977,14 @@
         "trigger_2d": {
             "scene": "castle_2",
             "movable": true,
+            "index": 3840,
             "parts": {
                 "Trigger2D": { "start": 169572, "end": 169794, "type": "Code" }
             }
         },
         "giant_skeleton": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_03537F": { "start": 217983, "end": 219045, "type": "frame_def" },
                 "anim_def_0357A5": { "start": 219045, "end": 219201, "type": "anim_def" },
@@ -1920,6 +1999,7 @@
             }
         },
         "pig_drummer_2": {
+            "index": 3840,
             "parts": {
                 "SpawnPigDrummer2": { "start": 236675, "end": 237199, "type": "Code" },
                 "tile_box_039E8F": { "start": 237199, "end": 237215, "type": "tile_box" },
@@ -1933,6 +2013,7 @@
         },
         "event_14": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "Event14": { "start": 1331145, "end": 1331832, "type": "Code" },
                 "words_145278": { "start": 1331832, "end": 1331848, "type": "Word" },
@@ -1942,6 +2023,7 @@
         "event_15": {
             "scene": "castle_2",
             "movable": true,
+            "index": 3840,
             "parts": {
                 "Event15": { "start": 1331864, "end": 1332899, "type": "Code" },
                 "words_1456A3": { "start": 1332899, "end": 1332907, "type": "Word" },
@@ -1955,6 +2037,7 @@
         "event_12": {
             "scene": "castle_1",
             "movable": true,
+            "index": 3840,
             "parts": {
                 "Event12": { "start": 1332995, "end": 1333588, "type": "Code" },
                 "words_145954": { "start": 1333588, "end": 1333604, "type": "Word" },
@@ -1964,6 +2047,7 @@
         },
         "events_1b_1c": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "Event1B": { "start": 1333624, "end": 1333715, "type": "Code" },
                 "frame_def_1459D3": { "start": 1333715, "end": 1333808, "type": "frame_def" },
@@ -1975,6 +2059,7 @@
         "boss_child_2c": {
             "scene": "castle_boss",
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_14871E": { "start": 1345310, "end": 1345485, "type": "frame_def" },
                 "anim_def_1487CD": { "start": 1345485, "end": 1345511, "type": "anim_def" },
@@ -1983,6 +2068,7 @@
             }
         },
         "pig_drummer_3": {
+            "index": 3840,
             "parts": {
                 "SpawnPigDrummer3": { "start": 1345730, "end": 1346212, "type": "Code" },
                 "tile_box_148AA4": { "start": 1346212, "end": 1346228, "type": "tile_box" },
@@ -1995,6 +2081,7 @@
         },
         "boss_ice_castle": {
             "scene": "castle_boss",
+            "index": 3840,
             "parts": {
                 "frame_def_1495A5": { "start": 1349029, "end": 1349169, "type": "frame_def" },
                 "anim_def_149631": { "start": 1349169, "end": 1349190, "type": "anim_def" },
@@ -2024,6 +2111,7 @@
         },
         "enemy_54": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_14F496": { "start": 1373334, "end": 1373464, "type": "frame_def" },
                 "anim_def_14F518": { "start": 1373464, "end": 1373481, "type": "anim_def" },
@@ -2038,12 +2126,14 @@
     "droog": {
         "event_28": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "Event28": { "start": 168194, "end": 168314, "type": "Code" }
             }
         },
         "event_2a": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "Event2A": { "start": 168546, "end": 168885, "type": "Code" },
                 "words_0293B5": { "start": 168885, "end": 168953, "type": "Word" }
@@ -2051,6 +2141,7 @@
         },
         "stone_head": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_03B828": { "start": 243752, "end": 243920, "type": "frame_def" },
                 "anim_def_03B8D0": { "start": 243920, "end": 243960, "type": "anim_def" },
@@ -2065,6 +2156,7 @@
         },
         "bomb_skull": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_03BB9E": { "start": 244638, "end": 245295, "type": "frame_def" },
                 "anim_def_03BE2F": { "start": 245295, "end": 245352, "type": "anim_def" },
@@ -2081,6 +2173,7 @@
         },
         "event_27": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_145B2B": { "start": 1334059, "end": 1334065, "type": "frame_def" },
                 "anim_def_145B31": { "start": 1334065, "end": 1334070, "type": "anim_def" },
@@ -2095,6 +2188,7 @@
         "dragon": {
             "scene": "dragon",
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_14CE43": { "start": 1363523, "end": 1366009, "type": "frame_def" },
                 "anim_def_14D7F9": { "start": 1366009, "end": 1366014, "type": "anim_def" },
@@ -2113,6 +2207,7 @@
     "actors": {
         "enemy_drops": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "drops_02E78D": { "start": 190349, "end": 191015, "type": "drop" },
                 "frame_def_02EA27": { "start": 191015, "end": 191066, "type": "frame_def" },
@@ -2157,6 +2252,7 @@
         },
         "enemy_01": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_033998": { "start": 211352, "end": 211684, "type": "frame_def" },
                 "anim_def_033AE4": { "start": 211684, "end": 211754, "type": "anim_def" },
@@ -2170,6 +2266,7 @@
         },
         "mouse": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_033CE4": { "start": 212196, "end": 212268, "type": "frame_def" },
                 "anim_def_033D2C": { "start": 212268, "end": 212340, "type": "anim_def" },
@@ -2182,6 +2279,7 @@
         },
         "blue_bat": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_034712": { "start": 214802, "end": 215320, "type": "frame_def" },
                 "anim_def_034918": { "start": 215320, "end": 215516, "type": "anim_def" },
@@ -2192,6 +2290,7 @@
             }
         },
         "fire_ball": {
+            "index": 3840,
             "parts": {
                 "frame_def_034AE1": { "start": 215777, "end": 215882, "type": "frame_def" },
                 "anim_def_034B4A": { "start": 215882, "end": 215915, "type": "anim_def" },
@@ -2209,6 +2308,7 @@
             }
         },
         "pig_drummer": {
+            "index": 3840,
             "parts": {
                 "frame_def_036180": { "start": 221568, "end": 222738, "type": "frame_def" },
                 "anim_def_036612": { "start": 222738, "end": 223026, "type": "anim_def" },
@@ -2224,6 +2324,7 @@
             }
         },
         "woodnor": {
+            "index": 3840,
             "parts": {
                 "frame_def_036A30": { "start": 223792, "end": 224873, "type": "frame_def" },
                 "anim_def_036E69": { "start": 224873, "end": 225061, "type": "anim_def" },
@@ -2244,6 +2345,7 @@
             }
         },
         "armored_giant": {
+            "index": 3840,
             "parts": {
                 "frame_def_037370": { "start": 226160, "end": 226999, "type": "frame_def" },
                 "anim_def_0376B7": { "start": 226999, "end": 227143, "type": "anim_def" },
@@ -2260,6 +2362,7 @@
         },
         "enemy_1a": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_037ADD": { "start": 228061, "end": 228508, "type": "frame_def" },
                 "anim_def_037C9C": { "start": 228508, "end": 228628, "type": "anim_def" },
@@ -2273,6 +2376,7 @@
             }
         },
         "enemy_1f": {
+            "index": 3840,
             "parts": {
                 "frame_def_038CF3": { "start": 232691, "end": 232967, "type": "frame_def" },
                 "anim_def_038E07": { "start": 232967, "end": 233087, "type": "anim_def" },
@@ -2286,6 +2390,7 @@
             }
         },
         "hunchback": {
+            "index": 3840,
             "parts": {
                 "frame_def_0390E3": { "start": 233699, "end": 234343, "type": "frame_def" },
                 "anim_def_039367": { "start": 234343, "end": 234483, "type": "anim_def" },
@@ -2302,6 +2407,7 @@
             }
         },
         "ghost_warrior": {
+            "index": 3840,
             "parts": {
                 "frame_def_039737": { "start": 235319, "end": 235923, "type": "frame_def" },
                 "anim_def_039993": { "start": 235923, "end": 236063, "type": "anim_def" },
@@ -2316,6 +2422,7 @@
         },
         "skeleton": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_039EE7": { "start": 237287, "end": 238022, "type": "frame_def" },
                 "anim_def_03A1C6": { "start": 238022, "end": 238142, "type": "anim_def" },
@@ -2332,6 +2439,7 @@
             }
         },
         "mace_swinger": {
+            "index": 3840,
             "parts": {
                 "frame_def_03A68E": { "start": 239246, "end": 240715, "type": "frame_def" },
                 "anim_def_03AC4B": { "start": 240715, "end": 240983, "type": "anim_def" },
@@ -2349,6 +2457,7 @@
         },
         "stone_statue": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_03B404": { "start": 242692, "end": 242736, "type": "frame_def" },
                 "anim_def_03B430": { "start": 242736, "end": 242741, "type": "anim_def" },
@@ -2364,6 +2473,7 @@
         },
         "persons": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "PersonSpawn": { "start": 1337313, "end": 1338574, "type": "Code" },
                 "words_146CCE": { "start": 1338574, "end": 1338590, "type": "Word" },
@@ -2374,6 +2484,7 @@
         },
         "scorpion": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_1476AF": { "start": 1341103, "end": 1341557, "type": "frame_def" },
                 "anim_def_147875": { "start": 1341557, "end": 1341697, "type": "anim_def" },
@@ -2396,6 +2507,7 @@
         "eye": {
             "scene": "tower_2",
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_033F58": { "start": 212824, "end": 212952, "type": "frame_def" },
                 "anim_def_033FD8": { "start": 212952, "end": 213013, "type": "anim_def" },
@@ -2417,6 +2529,7 @@
         "skull": {
             "scene": "tower_1",
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_0344EB": { "start": 214251, "end": 214285, "type": "frame_def" },
                 "anim_def_03450D": { "start": 214285, "end": 214294, "type": "anim_def" },
@@ -2430,6 +2543,7 @@
         "boss_tower_of_light": {
             "scene": "tower_boss",
             "movable": true,
+            "index": 3840,
             "parts": {
                 "SpawnBossTowerOfLight": { "start": 246086, "end": 246557, "type": "Code" },
                 "bytes_03C31D": { "start": 246557, "end": 246559, "type": "Byte" },
@@ -2452,6 +2566,7 @@
         "event_17": {
             "scene": "tower_3",
             "movable": true,
+            "index": 3840,
             "parts": {
                 "Event17": { "start": 1336346, "end": 1336432, "type": "Code" },
                 "box_146470": { "start": 1336432, "end": 1336440, "type": "box" },
@@ -2465,6 +2580,7 @@
     "worm": {
         "giant_beetle": {
             "scene": "worm",
+            "index": 3840,
             "parts": {
                 "SpawnGiantBeetle": { "start": 217347, "end": 217935, "type": "Code" },
                 "tile_box_03534F": { "start": 217935, "end": 217951, "type": "tile_box" },
@@ -2478,6 +2594,7 @@
     "ruins": {
         "drag_queen": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_035B92": { "start": 220050, "end": 220243, "type": "frame_def" },
                 "anim_def_035C53": { "start": 220243, "end": 220279, "type": "anim_def" },
@@ -2494,6 +2611,7 @@
             }
         },
         "tetsujin": {
+            "index": 3840,
             "parts": {
                 "frame_def_038281": { "start": 230017, "end": 230457, "type": "frame_def" },
                 "anim_def_038439": { "start": 230457, "end": 230577, "type": "anim_def" },
@@ -2515,6 +2633,7 @@
         },
         "mimic_chest": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_0388D9": { "start": 231641, "end": 231736, "type": "frame_def" },
                 "anim_def_038938": { "start": 231736, "end": 231741, "type": "anim_def" },
@@ -2532,6 +2651,7 @@
         },
         "round_spinner": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_03B0C6": { "start": 241862, "end": 241946, "type": "frame_def" },
                 "anim_def_03B11A": { "start": 241946, "end": 241963, "type": "anim_def" },
@@ -2546,6 +2666,7 @@
         "event_1e": {
             "scene": "ruins_1",
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_1449D4": { "start": 1329620, "end": 1329662, "type": "frame_def" },
                 "anim_def_1449FE": { "start": 1329662, "end": 1329671, "type": "anim_def" },
@@ -2557,6 +2678,7 @@
         },
         "laser_turret": {
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_1482B0": { "start": 1344176, "end": 1344218, "type": "frame_def" },
                 "anim_def_1482DA": { "start": 1344218, "end": 1344228, "type": "anim_def" },
@@ -2575,6 +2697,7 @@
         "boss_abell_ruins": {
             "scene": "ruins_boss",
             "movable": true,
+            "index": 3840,
             "parts": {
                 "tile_frames_148AF4": { "start": 1346292, "end": 1346397, "type": "tile_frames" },
                 "tile_frames_148B5D": { "start": 1346397, "end": 1346424, "type": "tile_frames" },
@@ -2599,6 +2722,7 @@
     "fields": {
         "harpy": {
             "scene": "field_5",
+            "index": 3840,
             "parts": {
                 "frame_def_037F30": { "start": 229168, "end": 229298, "type": "frame_def" },
                 "anim_def_037FB2": { "start": 229298, "end": 229319, "type": "anim_def" },
@@ -2608,6 +2732,7 @@
         },
         "harpy_b": {
             "scene": "field_5",
+            "index": 3840,
             "parts": {
                 "jsl_target_038000": { "start": 229376, "end": 229379, "type": "@Code" },
                 "code_038003": { "start": 229379, "end": 229977, "type": "Code" },
@@ -2620,6 +2745,7 @@
         "sand_worm": {
             "scene": "desert",
             "movable": true,
+            "index": 3840,
             "parts": {
                 "frame_def_14702E": { "start": 1339438, "end": 1339814, "type": "frame_def" },
                 "anim_def_1471A6": { "start": 1339814, "end": 1339955, "type": "anim_def" },
@@ -2640,6 +2766,7 @@
         },
         "tornado": {
             "scene": "desert",
+            "index": 3840,
             "parts": {
                 "frame_def_147EEF": { "start": 1343215, "end": 1343299, "type": "frame_def" },
                 "anim_def_147F43": { "start": 1343299, "end": 1343316, "type": "anim_def" },
@@ -2648,6 +2775,7 @@
         },
         "tornado_b": {
             "scene": "desert",
+            "index": 3840,
             "parts": {
                 "code_148000": { "start": 1343488, "end": 1343623, "type": "Code" },
                 "box_148087": { "start": 1343623, "end": 1343631, "type": "box" },

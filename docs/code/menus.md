@@ -13,6 +13,8 @@ A menu is not in the object lists. It runs in one of the eight fixed slots from 
 | +`$3A` | lines, 3 bytes |
 | +`$3D` | handlers of the lines, 3 bytes |
 
+In the listing these fields have the names of the first menu slot, `$0480` (`$D_menu_answer, X` is +`$33`).
+
 ## Life of a menu
 
 1. The handler loads the window (`$82`), the lines (`$85`) and the handlers (`$88`) and calls `MenuInit`.

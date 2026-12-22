@@ -1,6 +1,3 @@
-| `$0130` | `sprite_sheet_users` | 1 | 6 places of 5 bytes: number of users, then the pointer to the graphics | `SpriteSheetShare`, `SpriteSheetFree` |
-| `$0121` | `sprite_palette_users` | 1 |  | `SpritePaletteAlloc`, `SpritePaletteFree` |
-| `$0120` | `sprite_palette_ids` | 1 | 6 places of 2 bytes: palette id, then its number of users | `SpritePaletteAlloc` |
 # WRAM memory map
 
 Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–`$3F`). `us/mnemonics.json` is made from the rows that have a name: `node scripts/analysis/make-mnemonics.mjs`. A name is given only where the code that writes and reads the address shows what it is; the last column names that code.
@@ -11,17 +8,21 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 |---|---|---|---|
 | `$72`–`$7F` | | arguments and scratch values | everywhere |
 | `$82`–`$8D` | 3 each | long pointers for arguments (`$82`, `$85`, `$88`, `$8B`) | everywhere |
-| `$A5` | 1 | bit 0: set by the NMI, the main loop waits for it | `native_nmi_00F74A`, `MainLoop` |
-| `$A9` | 2 | what the player's action does (number of an entry in a routine table) | [room-loading.md](code/room-loading.md) |
-| `$AC`, `$AD` | 1 each | text speed and its countdown | `TextStep` |
-| `$B3` | 3 | cell properties of the room | `PlayerPushCell` |
-| `$BC` | 3 | bank `$7F` buffer (cell map; also the stack of the flood fill) | `emulation_reset_00F7FA`, `ShowConnectedFill` |
-| `$C5` | 2 | slot of the object that is running | `MainLoopObjects` |
 
 ## Named addresses
 
 | Address | Name | Size | Use | Seen in |
 |---|---|---|---|---|
+| `$00A5` | `nmi_flag` | 1 | bit 0: set by the NMI, the main loop waits for it | `native_nmi_00F74A`, `MainLoop` |
+| `$00A9` | `player_action` | 2 | what the player's action does (number of an entry in a routine table) | [room-loading.md](code/room-loading.md) |
+| `$00AC` | `text_speed` | 1 | text speed | `TextStep` |
+| `$00AD` | `text_speed_count` | 1 | countdown of the text speed | `TextStep` |
+| `$00B3` | `cell_props_ptr` | 3 | cell properties of the room | `PlayerPushCell` |
+| `$00BC` | `buffer_7f_ptr` | 3 | bank `$7F` buffer (cell map; also the stack of the flood fill) | `emulation_reset_00F7FA`, `ShowConnectedFill` |
+| `$00C5` | `object_running` | 2 | slot of the object that is running | `MainLoopObjects` |
+| `$0120` | `sprite_palette_ids` | 1 | 6 places of 2 bytes: palette id, then its number of users | `SpritePaletteAlloc` |
+| `$0121` | `sprite_palette_users` | 1 |  | `SpritePaletteAlloc`, `SpritePaletteFree` |
+| `$0130` | `sprite_sheet_users` | 1 | 6 places of 5 bytes: number of users, then the pointer to the graphics | `SpriteSheetShare`, `SpriteSheetFree` |
 | `$0150` | `room_width` | 2 | always `$0800` | `RoomLoad` |
 | `$0152` | `camera_x` | 2 | left edge of the screen in the room | `PlayerCameraFollow`, `ObjectToScreen` |
 | `$0154` | `camera_x_prev` | 2 | last value, to see when a new column is needed | `CameraScrollX` |
@@ -159,6 +160,11 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$046A` | `camera_lock` | 2 | not 0: the camera does not follow the player | `PlayerCameraFollow` |
 | `$0474` | `player_step_x` | 2 | added once to the position of the player | `code_005CB8` |
 | `$0476` | `player_step_y` | 2 |  | `code_005CB8` |
+| `$0480` | `menu_handler` | 3 | menu slot +`$00` (first menu slot; `$nn, X` in menu code is named here): handler | [menus.md](code/menus.md) |
+| `$04B0` | `menu_window` | 3 | menu slot +`$30`: window record | `MenuInit` |
+| `$04B3` | `menu_answer` | 1 | menu slot +`$33`: answer of the menu opened from here: 0 = went back, 2 = this menu ends too, 4 = as set by `MenuLeave4` | `MenuBack`, `MenuLeave2`, `MenuLeave4` |
+| `$04BA` | `menu_lines` | 3 | menu slot +`$3A`: lines | `MenuInit` |
+| `$04BD` | `menu_line_handlers` | 3 | menu slot +`$3D`: handlers of the lines | `MenuInit` |
 | `$088F` | `player_hit_timer` | 1 | field +`$0F`: time during which the player cannot be hit | `HitPlayer` |
 | `$0890` | `player_screen_x` | 2 | field +`$10`: position on the screen | `ObjectToScreen` |
 | `$0892` | `player_sort_y` | 2 | field +`$12`: the line that decides what is in front | `ObjectToScreen` |
@@ -185,6 +191,46 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$08F2` | `tile_anim_pause` | 1 | not 0: the animated background tiles stand still | `TileAnimRun` |
 | `$0900` | `jade_1` | 1 | number of the jade in slot `$0A00`, 0 = none | `JadeSlot1Start` |
 | `$0901` | `jade_2` | 1 | number of the jade in slot `$0A80`, 0 = none | `JadeSlot2Start` |
+| `$0F00` | `obj_handler` | 3 | object slot +`$00` (first slot of the list; `$nn, X` in object code is named here): handler | [actor-system.md](code/actor-system.md) |
+| `$0F03` | `obj_priority` | 1 | object +`$03`: priority | `ObjectSpawn` |
+| `$0F04` | `obj_prev` | 2 | object +`$04`: previous slot in the list | `ObjectUnlink` |
+| `$0F06` | `obj_next` | 2 | object +`$06`: next slot in the list | `ObjectUnlink` |
+| `$0F08` | `obj_anim` | 3 | object +`$08`: animation | `sprite_animation` |
+| `$0F0B` | `obj_anim_steps` | 1 | object +`$0B`: step count of the animation | `sprite_animation` |
+| `$0F0C` | `obj_anim_step` | 1 | object +`$0C`: step of the animation | `sprite_animation` |
+| `$0F0D` | `obj_anim_time` | 1 | object +`$0D`: time left of the step | `sprite_animation` |
+| `$0F0F` | `obj_hit_timer` | 1 | object +`$0F`: time during which it cannot be hit | `HitPlayer` |
+| `$0F10` | `obj_screen_x` | 2 | object +`$10`: position on the screen | `ObjectToScreen` |
+| `$0F12` | `obj_sort_y` | 2 | object +`$12`: the line that decides what is in front | `ObjectToScreen` |
+| `$0F14` | `obj_screen_y` | 2 | object +`$14` | `ObjectToScreen` |
+| `$0F16` | `obj_spawn_record` | 2 | object +`$16`: its record in the copy of the spawn list, 0 = none | `spawn_lists` |
+| `$0F18` | `obj_stats` | 2 | object +`$18`: enemy stats record | `EnemyLoadStats` |
+| `$0F1A` | `obj_gfx` | 3 | object +`$1A`: graphics | `SpriteSheetShare` |
+| `$0F1D` | `obj_vram_slot` | 1 | object +`$1D`: VRAM slot | `SpriteSheetShare` |
+| `$0F1E` | `obj_palette_slot` | 1 | object +`$1E`: palette slot | `SpritePaletteAlloc` |
+| `$0F1F` | `obj_palette_id` | 1 | object +`$1F`: palette id | `SpritePaletteAlloc` |
+| `$0F20` | `obj_x_frac` | 1 | object +`$20`: X in 1/256 pixel | `ObjectMoveCollide` |
+| `$0F21` | `obj_x` | 2 | object +`$21`: X in whole pixels | `ObjectMoveCollide` |
+| `$0F23` | `obj_y_frac` | 1 | object +`$23`: Y in 1/256 pixel | `ObjectMoveCollide` |
+| `$0F24` | `obj_y` | 2 | object +`$24`: Y in whole pixels | `ObjectMoveCollide` |
+| `$0F26` | `obj_speed_x` | 2 | object +`$26`: speed X, 1/256 pixel per frame | `ObjectSetSpeed4` |
+| `$0F28` | `obj_speed_y` | 2 | object +`$28`: speed Y | `ObjectSetSpeed4` |
+| `$0F2A` | `obj_move_script` | 3 | object +`$2A`: movement script | `MoveScriptStart` |
+| `$0F2D` | `obj_path_pos` | 1 | object +`$2D`: position in the path | `MoveScriptStep` |
+| `$0F2E` | `obj_step_set` | 1 | object +`$2E`: step set | `MoveScriptStep` |
+| `$0F2F` | `obj_move_dir` | 1 | object +`$2F`: direction and repeat count | `MoveScriptStep` |
+| `$0F34` | `obj_enemy_id` | 1 | object +`$34`: enemy id | `EnemyInit` |
+| `$0F38` | `obj_status` | 1 | object +`$38`: status: bit 1 half speed, bit 2 stopped | `enemy_common` |
+| `$0F3E` | `obj_sounds` | 1 | object +`$3E`: sounds: high nibble hit, low nibble death | `EnemyLoadStats` |
+| `$0F42` | `obj_hp` | 2 | object +`$42`: hit points | `EnemyLoadStats` |
+| `$0F44` | `obj_hp_max` | 2 | object +`$44`: most hit points | `EnemyLoadStats` |
+| `$0F48` | `obj_attack` | 2 | object +`$48`: attack | `EnemyLoadStats` |
+| `$0F5C` | `obj_direction` | 1 | object +`$5C`: direction | `ObjectSetSpeed4` |
+| `$0F6E` | `obj_flags` | 2 | object +`$6E`: `$4000` = enemy (cleared at death), `$8000` = its turn of this frame is still to come | `MainLoopObjects` |
+| `$0F70` | `obj_cell_props` | 1 | object +`$70`: properties of the cell it stands on | `ObjectMoveCollide` |
+| `$0F71` | `obj_cell_stop` | 1 | object +`$71`: which cell properties stop it | `ObjectMoveCollide` |
+| `$0F7A` | `obj_speed_table` | 3 | object +`$7A`: speed table, bank `$D4` | `ObjectSetSpeed4` |
+| `$0F7D` | `obj_tile_box` | 3 | object +`$7D`: tile box | `ObjectMoveCollide` |
 
 ## Objects and items
 
