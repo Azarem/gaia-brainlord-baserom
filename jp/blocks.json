@@ -228,7 +228,7 @@
             "movable": true,
             "parts": {
                 "words_02FCA9": { "start": 195753, "end": 195845, "type": "Word" },
-                "emulation_reset_00F7FASub": { "start": 195845, "end": 196068, "type": "Code" }
+                "SoundInit": { "start": 195845, "end": 196068, "type": "Code" }
             }
         },
         "sound_upload": {
@@ -243,9 +243,9 @@
         },
         "sound_manager": {
             "parts": {
-                "code_08B800": { "start": 571392, "end": 571464, "type": "Code" },
+                "SoundDriverInit": { "start": 571392, "end": 571464, "type": "Code" },
                 "binary_08B848": { "start": 571464, "end": 571494, "type": "Binary" },
-                "code_08B866": { "start": 571494, "end": 571881, "type": "Code" },
+                "SoundDriverReset": { "start": 571494, "end": 571881, "type": "Code" },
                 "binary_08B9E9": { "start": 571881, "end": 572011, "type": "Binary" },
                 "code_08BA6B": { "start": 572011, "end": 572012, "type": "Code" },
                 "binary_08BA6C": { "start": 572012, "end": 573440, "type": "Binary" }
@@ -262,7 +262,7 @@
             "movable": true,
             "index": 3840,
             "parts": {
-                "code_08C85D": { "start": 575581, "end": 576441, "type": "Code" },
+                "MapEdgeLeftDraw": { "start": 575581, "end": 576441, "type": "Code" },
                 "words_08CBB9": { "start": 576441, "end": 576481, "type": "Word" },
                 "words_08CBE1": { "start": 576481, "end": 576521, "type": "Word" },
                 "words_08CC09": { "start": 576521, "end": 576561, "type": "Word" },
