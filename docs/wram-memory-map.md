@@ -44,6 +44,7 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$00C5` | `object_running` | 2 | slot of the object that is running | `MainLoopObjects` |
 | `$00C7` | `sprite_buffer_full` | 1 | bit 7 set: the sprite buffer is full, nothing more is drawn this frame | `AnimDraw`, `AnimDrawBufferFull` |
 | `$00C8` | `sprite_buffer_full_prev` | 1 | sprite_buffer_full of the frame before | `code_01DAD4` |
+| `$00C9` | `sprite_buffer2_ptr` | 3 | where the next sprite goes in the second sprite buffer (`$7E:2400` at the start of a frame) | `SpriteLayer2ListInit`, `SpriteLayer2Add` |
 | `$00CC` | `sprite_buffer_ptr` | 3 | where the next sprite goes in the sprite buffer (`$7E:2480` at the start of a frame) | `SpriteLayerListInit`, `AnimDraw` |
 | `$00CF` | `sheets_queued` | 1 | sprite sheets queued for upload in this frame, at most 2 | `AnimStart`, `SpriteUploadFull` |
 | `$0120` | `sprite_palette_ids` | 1 | 6 places of 2 bytes: palette id, then its number of users | `SpritePaletteAlloc` |
@@ -92,7 +93,13 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$01B1` | `hdma_enable_next` | 1 | channels for the next frame, cleared when taken | `HdmaTableSwap` |
 | `$01B4` | `hdma_enable` | 1 | value written to `HDMAEN` | `HdmaTableSwap` |
 | `$01B8` | `debug_unlocked` | 1 | `$56` = the debug menu can be opened | `code_01DC54` |
+| `$01B9` | `debug_time` | 1 | switched by the debug page Time | `DebugTimeOn`, `DebugTimeOff` |
+| `$01BC` | `debug_slow` | 1 | switched by the debug page Slow | `DebugSlowOn`, `DebugSlowOff` |
+| `$01BD` | `debug_set` | 1 | switched by the debug page Set | `DebugSetOn`, `DebugSetOff` |
+| `$01BE` | `debug_memory_address` | 2 | address the debug page Memory shows | `DebugMenuMemory` |
+| `$01C0` | `debug_escape` | 1 | switched by the debug page Escape | `DebugEscapeOn`, `DebugEscapeOff` |
 | `$01C1` | `debug_flag` | 2 | flag number on the Flag page of the debug menu | `DebugFlagToggle` |
+| `$01C3` | `debug_task` | 1 | switched by the debug page Task | `DebugTaskOn`, `DebugTaskOff` |
 | `$01C4` | `debug_music` | 1 | music number on the Sound page | `DebugMusicPlay` |
 | `$01C5` | `debug_sound` | 1 | sound number on the Sound page | `DebugSoundPlay` |
 | `$01C6` | `debug_warp` | 2 | place number on the Warp page | `DebugWarp` |
@@ -102,6 +109,8 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$033A` | `sprite_upload_source_bank` | 1 | bank of `sprite_upload_source` | `UploadTileBlock` |
 | `$033C` | `nmi_counter` | 2 | counted by the NMI | `native_nmi_00F74A` |
 | `$033E` | `frame_counter` | 2 | counted once per pass of the main loop | `MainLoopObjects` |
+| `$0340` | `sprite_layer2_next` | 2 | next free entry of the second draw order list (`$1D10`-`$1D40`, 8 bytes each) | `SpriteLayer2Add` |
+| `$0342` | `sprite_layer_next` | 2 | next free entry of the draw order list (`$1D50`-`$1E80`, 8 bytes each) | `SpriteLayerAdd` |
 | `$0344` | `camera_step_x` | 2 | camera movement of this frame | `CameraScrollX` |
 | `$0346` | `camera_step_y` | 2 | | `CameraScrollY` |
 | `$035C` | `map_draw_vram` | 2 | video memory address of the map corner the next row or column goes to | `MapDrawVramBg1`, `MapDrawVramBg2` |

@@ -135,7 +135,7 @@
                 "words_01CDF7": { "start": 118263, "end": 118295, "type": "Word" },
                 "AnimStartNoUpload": { "start": 118295, "end": 118503, "type": "Code" },
                 "binary_01CEE7": { "start": 118503, "end": 118504, "type": "Binary" },
-                "MainLoopObjectsSub2": { "start": 118504, "end": 122358, "type": "Code" }
+                "SpriteLayer2ListInit": { "start": 118504, "end": 122358, "type": "Code" }
             }
         },
         "vram_dma": {
@@ -385,15 +385,15 @@
                 "code_table_01ECC4": { "start": 126148, "end": 126154, "type": "@Code" },
                 "DebugMenuRecordInput": { "start": 126154, "end": 126853, "type": "Code" },
                 "code_table_01EF85": { "start": 126853, "end": 126859, "type": "@Code" },
-                "code_01EF8B": { "start": 126859, "end": 127638, "type": "Code" },
+                "DebugTaskOn": { "start": 126859, "end": 127638, "type": "Code" },
                 "code_table_01F296": { "start": 127638, "end": 127644, "type": "@Code" },
-                "code_01F29C": { "start": 127644, "end": 127759, "type": "Code" },
+                "DebugEscapeOn": { "start": 127644, "end": 127759, "type": "Code" },
                 "code_table_01F30F": { "start": 127759, "end": 127765, "type": "@Code" },
-                "code_01F315": { "start": 127765, "end": 127880, "type": "Code" },
+                "DebugSlowOn": { "start": 127765, "end": 127880, "type": "Code" },
                 "code_table_01F388": { "start": 127880, "end": 127886, "type": "@Code" },
-                "code_01F38E": { "start": 127886, "end": 128001, "type": "Code" },
+                "DebugTimeOn": { "start": 127886, "end": 128001, "type": "Code" },
                 "code_table_01F401": { "start": 128001, "end": 128007, "type": "@Code" },
-                "code_01F407": { "start": 128007, "end": 128330, "type": "Code" },
+                "DebugSetOn": { "start": 128007, "end": 128330, "type": "Code" },
                 "menu_01F54A": { "start": 128330, "end": 128337, "type": "menu_1" },
                 "code_01F551": { "start": 128337, "end": 128718, "type": "Code" },
                 "warp_list_01F6CE": { "start": 128718, "end": 130989, "type": "@map_entry" }
