@@ -451,7 +451,7 @@
                 "code_table_141054": { "start": 1314900, "end": 1314903, "type": "@Code" },
                 "code_141057": { "start": 1314903, "end": 1315179, "type": "Code" },
                 "text_14116B": { "start": 1315179, "end": 1315194, "type": "Text!" },
-                "code_14117A": { "start": 1315194, "end": 1315605, "type": "Code" }
+                "SaveMenuSlotsDraw": { "start": 1315194, "end": 1315605, "type": "Code" }
             }
         }
     },
@@ -1598,7 +1598,7 @@
                 "frame_def_14AA24": { "start": 1354276, "end": 1355313, "type": "frame_def" },
                 "anim_def_14AE31": { "start": 1355313, "end": 1355346, "type": "anim_def" },
                 "anim_def_14AE52": { "start": 1355346, "end": 1355391, "type": "anim_def" },
-                "code_14AE7F": { "start": 1355391, "end": 1356353, "type": "Code" },
+                "BossPlatinumShrineSpawn1": { "start": 1355391, "end": 1356353, "type": "Code" },
                 "tile_box_14B241": { "start": 1356353, "end": 1356369, "type": "tile_box" },
                 "box_14B251": { "start": 1356369, "end": 1356385, "type": "box" },
                 "box_14B261": { "start": 1356385, "end": 1356393, "type": "box" },
@@ -1614,13 +1614,13 @@
                 "anim_def_14B67D": { "start": 1357437, "end": 1357454, "type": "anim_def" },
                 "anim_def_14B68E": { "start": 1357454, "end": 1357467, "type": "anim_def" },
                 "anim_def_14B69B": { "start": 1357467, "end": 1357472, "type": "anim_def" },
-                "code_14B6A0": { "start": 1357472, "end": 1358076, "type": "Code" },
+                "BossPlatinumShrineSpawn2": { "start": 1357472, "end": 1358076, "type": "Code" },
                 "frame_def_14B8FC": { "start": 1358076, "end": 1358486, "type": "frame_def" },
                 "anim_def_14BA96": { "start": 1358486, "end": 1358491, "type": "anim_def" },
                 "anim_def_14BA9B": { "start": 1358491, "end": 1358556, "type": "anim_def" },
                 "anim_def_14BADC": { "start": 1358556, "end": 1358561, "type": "anim_def" },
                 "anim_def_14BAE1": { "start": 1358561, "end": 1358570, "type": "anim_def" },
-                "code_14BAEA": { "start": 1358570, "end": 1359367, "type": "Code" },
+                "BossPlatinumShrineSpawn3": { "start": 1358570, "end": 1359367, "type": "Code" },
                 "words_14BE07": { "start": 1359367, "end": 1359379, "type": "Word" },
                 "words_14BE13": { "start": 1359379, "end": 1359391, "type": "Word" },
                 "code_14BE1F": { "start": 1359391, "end": 1359747, "type": "Code" },
@@ -1628,7 +1628,7 @@
                 "anim_def_14C251": { "start": 1360465, "end": 1360470, "type": "anim_def" },
                 "anim_def_14C256": { "start": 1360470, "end": 1360571, "type": "anim_def" },
                 "anim_def_14C2BB": { "start": 1360571, "end": 1360588, "type": "anim_def" },
-                "code_14C2CC": { "start": 1360588, "end": 1361392, "type": "Code" },
+                "BossPlatinumShrineSpawn4": { "start": 1360588, "end": 1361392, "type": "Code" },
                 "tile_box_14C5F0": { "start": 1361392, "end": 1361408, "type": "tile_box" },
                 "box_14C600": { "start": 1361408, "end": 1361416, "type": "box" },
                 "box_14C608": { "start": 1361416, "end": 1361424, "type": "box" },
@@ -1639,7 +1639,7 @@
                 "tile_box_14C630": { "start": 1361456, "end": 1361472, "type": "tile_box" },
                 "words_14C640": { "start": 1361472, "end": 1361484, "type": "Word" },
                 "words_14C64C": { "start": 1361484, "end": 1361496, "type": "Word" },
-                "code_14C658": { "start": 1361496, "end": 1362921, "type": "Code" },
+                "BossPlatinumShrineBlockSwap": { "start": 1361496, "end": 1362921, "type": "Code" },
                 "boss_end_14CBE9": { "start": 1362921, "end": 1362949, "type": "boss_end" },
                 "box_14CC05": { "start": 1362949, "end": 1362957, "type": "box" },
                 "words_14CC0D": { "start": 1362957, "end": 1362959, "type": "Word" },
@@ -2492,7 +2492,7 @@
             "parts": {
                 "PersonSpawn": { "start": 1337313, "end": 1338574, "type": "Code" },
                 "words_146CCE": { "start": 1338574, "end": 1338590, "type": "Word" },
-                "code_146CDE": { "start": 1338590, "end": 1338688, "type": "Code" },
+                "PersonsCellsAt": { "start": 1338590, "end": 1338688, "type": "Code" },
                 "words_146D40": { "start": 1338688, "end": 1338704, "type": "Word" },
                 "PersonsStep2": { "start": 1338704, "end": 1339438, "type": "Code" }
             }
@@ -2769,7 +2769,7 @@
                 "SpawnSandWorm": { "start": 1339989, "end": 1340201, "type": "Code" },
                 "box_147329": { "start": 1340201, "end": 1340217, "type": "box" },
                 "words_147339": { "start": 1340217, "end": 1340249, "type": "Word" },
-                "code_147359": { "start": 1340249, "end": 1340997, "type": "Code" },
+                "SandWormSpawnPart": { "start": 1340249, "end": 1340997, "type": "Code" },
                 "tile_box_147645": { "start": 1340997, "end": 1341013, "type": "tile_box" },
                 "box_147655": { "start": 1341013, "end": 1341021, "type": "box" },
                 "box_14765D": { "start": 1341021, "end": 1341053, "type": "box" },

@@ -16,10 +16,15 @@
     "295609": "SoundPackageFind",
     "295688": "SoundSetRead",
     "295705": "SoundSetReadSub",
+    "295753": "SoundSetListsRead",
+    "295874": "SoundSetTablesClear",
     "295906": "SoundUploadReset",
+    "295939": "SoundDriverStart",
     "295958": "SoundDriverSend",
     "296002": "SoundDriverSendSub",
+    "296112": "SoundDriverRestart",
     "296126": "SoundDriverWait",
+    "296141": "SoundDriverRestartWait",
     "296166": "SoundSendWait",
     "296194": "SoundPort1Write",
     "296213": "SoundSendInstruments",
@@ -29,5 +34,7 @@
     "296710": "SoundSendEffects",
     "296967": "SoundSendEffectsSub",
     "296969": "SoundSendSongs",
-    "297226": "SoundSendSongsSub"
+    "297226": "SoundSendSongsSub",
+    "297228": "SoundSetTablesSend",
+    "297365": "SoundPort0Flag1"
 }

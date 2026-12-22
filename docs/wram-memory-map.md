@@ -100,7 +100,7 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$033E` | `frame_counter` | 2 | counted once per pass of the main loop | `MainLoopObjects` |
 | `$0344` | `camera_step_x` | 2 | camera movement of this frame | `CameraScrollX` |
 | `$0346` | `camera_step_y` | 2 | | `CameraScrollY` |
-| `$035C` | `map_draw_vram` | 2 | video memory address of the map corner the next row or column goes to | `code_08C785`, `code_08C7AD` |
+| `$035C` | `map_draw_vram` | 2 | video memory address of the map corner the next row or column goes to | `MapDrawVramBg1`, `MapDrawVramBg2` |
 | `$035E` | `scroll_new_edges` | 2 | edges to draw: bit 0 left, 1 right, 2 top, 3 bottom | `CameraScrollX`, `CameraScrollY` |
 | `$0362` | `bg1_scroll_x` | 2 | | `WriteScrollRegisters` |
 | `$0364` | `bg1_scroll_y` | 2 | | `WriteScrollRegisters` |
@@ -139,7 +139,7 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$039F` | `hp_shown` | 1 | HP the meter was last drawn for | `PlayerAndCompanionsRun`, `HpDraw` |
 | `$03A0` | `vblank_queue_wait` | 1 | set to 1 after a window was sent; goes back to 0 when the display queue has been empty | `VBlankQueueRun`, `ArenaMatchStart` |
 | `$03A1` | `dark_room` | 1 | not 0: layer 2 darkens the room and is moved so that its bright spot follows the Jade of Light | `RoomDarkStart`, `JadeLightSub` |
-| `$03A2` | `map_random_cells` | 1 | set by load event `$28`: cells of two kinds are changed at random while the map is drawn | `Event28`, `code_08CAFB` |
+| `$03A2` | `map_random_cells` | 1 | set by load event `$28`: cells of two kinds are changed at random while the map is drawn | `Event28`, `MapRandomCellAt` |
 | `$03A3` | `fall_cells_on` | 1 | not 0: the player falls on cells with the property `$4B` | `code_006076`, `PlayerFall` |
 | `$03A4` | `floor_trap_on` | 1 | 1 = cells of kind 8 hurt; switched by the commands 4 and 5 of a tile animation, so that the damage follows the picture | `code_08DD89`, `PlayerCellUnderTestSub` |
 | `$03A8` | `map_entry_next` | 3 | pointer to the map entry to load | `RoomLoad` |

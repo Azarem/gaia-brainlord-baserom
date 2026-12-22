@@ -365,11 +365,14 @@
     "246124": "BossTowerOfLightObject",
     "246492": "BossTowerOfLightPlayerHold",
     "246562": "BossTowerOfLightHpStage",
+    "246688": "BossTowerOfLightPickDirection",
+    "246753": "BossTowerOfLightRunLength",
     "247039": "BossEndSounds",
     "247080": "BossEndSoundsRun",
     "247104": "BossEndSoundsSub",
     "247122": "BossEnd",
     "247208": "BossEndMusic",
+    "247232": "BossTowerOfLightEndCheck",
     "247265": "BossEndExplosions",
     "247324": "BossEndExplosionSpawner",
     "247614": "BossTowerOfLightDrawUntilEnd",
@@ -414,6 +417,7 @@
     "254872": "SpellSlow",
     "254917": "SpellSlowObject",
     "255174": "SpellsStep3",
+    "255228": "SpellFindEnemyOnScreen",
     "256230": "SpellStop",
     "256275": "SpellStopObject",
     "256390": "SpellsStep4",
@@ -422,5 +426,7 @@
     "256772": "SpellAnimByDirection",
     "256929": "SpellSpeedFromTable",
     "257087": "SpellMoveByTable",
-    "257401": "SpellsStep5"
+    "257181": "SpellRandomTimer50",
+    "257401": "SpellsStep5",
+    "257406": "SpellSpawnTrail"
 }
