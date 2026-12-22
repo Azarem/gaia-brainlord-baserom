@@ -74,14 +74,14 @@ Made by `scripts/analysis/event-flags.mjs`; 183 numbers. Numbers that the code c
 | 3 (`$003`) | `text_170263`, `text_17029F`, `text_1702D7`, `text_170326` and 2 more | `text_1707B5`, `text_170C0E`, `text_170C95` | `code_02238D`, `text_1704E4`, `text_170517`, `text_17053F` and 16 more |
 | 4 (`$004`) | `text_171462`, `text_171527` | – | `text_171434`, `text_1715F4` |
 | 5 (`$005`) | `text_171434`, `text_171462`, `text_171527` | `text_171759` | `text_06700B`, `text_06702D` |
-| 6 (`$006`) | `text_17DFB2`, `text_17F381`, `code_1496B2` | `RoomLoad` | `text_1767E7`, `BossIceCastleObject`, `code_14DB73` |
+| 6 (`$006`) | `text_17DFB2`, `text_17F381`, `code_1496B2` | `RoomLoad` | `text_1767E7`, `BossIceCastleObject`, `DragonStep3` |
 | 8 (`$008`) | `IllnessFlagsSet` | `IllnessFlagsSet` | – |
 | 9 (`$009`) | `IllnessFlagsSet` | `IllnessFlagsSet` | – |
 | 10 (`$00A`) | `text_171FC9` | – | `text_171F4C` |
 | 11 (`$00B`) | `code_03C2DC` | – | `event_list_051A58`, `text_170C95`, `text_173943`, `text_173A36` and 9 more |
 | 12 (`$00C`) | `text_1744F9` | `text_174609` | `text_173230`, `text_174442` |
 | 13 (`$00D`) | `text_174609` | – | `SpawnMouse2`, `event_list_054A7F`, `text_173043`, `text_174442` and 1 more |
-| 14 (`$00E`) | `code_1490DF` | – | `event_list_052580`, `shop_list_018502`, `text_170214`, `text_171434` and 12 more |
+| 14 (`$00E`) | `BossAbellRuinsStep4` | – | `event_list_052580`, `shop_list_018502`, `text_170214`, `text_171434` and 12 more |
 | 15 (`$00F`) | `text_17687E` | – | `text_17687E` |
 | 16 (`$010`) | `text_174801` | – | `text_170214`, `text_1746B7`, `text_1749A7`, `text_174E09` |
 | 17 (`$011`) | `text_1746B7` | – | `text_174C1F`, `text_174C73` |
@@ -97,10 +97,10 @@ Made by `scripts/analysis/event-flags.mjs`; 183 numbers. Numbers that the code c
 | 28 (`$01C`) | `text_170F8C` | – | `text_170F8C` |
 | 29 (`$01D`) | `text_1715F4` | – | `text_1715F4` |
 | 30 (`$01E`) | `code_03C2DC` | – | – |
-| 31 (`$01F`) | `text_1742A4`, `code_1490DF` | `text_172E5E`, `text_177AFB` | `text_1729BF`, `text_172A31` |
+| 31 (`$01F`) | `text_1742A4`, `BossAbellRuinsStep4` | `text_172E5E`, `text_177AFB` | `text_1729BF`, `text_172A31` |
 | 32 (`$020`) | `text_171AF6`, `text_1742A4` | `text_177AFB` | `text_172E52`, `text_172E5E` |
 | 33 (`$021`) | `text_17BE28` | `text_1742A4` | `shop_list_0188C2`, `shop_list_018902`, `text_171071`, `text_174CCC` and 3 more |
-| 34 (`$022`) | – | `PlayerDie` | `code_025186`, `code_025202`, `ArenaMatchEnd`, `code_025C53` and 1 more |
+| 34 (`$022`) | – | `PlayerDie` | `code_025186`, `ArenaBettingStep1`, `ArenaMatchEnd`, `code_025C53` and 1 more |
 | 35 (`$023`) | `text_17DDE0` | – | `text_17DDE0` |
 | 36 (`$024`) | `text_171AF6`, `text_17AFAB` | `text_1742A4` | `text_179259`, `text_17AC6A`, `text_17AF4A`, `text_17AF75` |
 | 37 (`$025`) | `text_171AF6` | `text_1742A4` | `text_17AC12`, `text_17ACFD`, `text_17ADFD`, `text_17AF75` |

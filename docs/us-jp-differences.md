@@ -68,7 +68,7 @@ Seen in the code: a timer of the Abell Ruins boss runs to `$0140` in the US ROM 
 ## Title
 
 - One title frame (`frame_def_00002E`) has 51 pieces in the US ROM and 31 in the Japanese one.
-- The US title sequence has one more step (`code_000235`) and other waiting times.
+- The US title sequence has one more step (`TitleSequenceStep2`) and other waiting times.
 
 ## Texts
 

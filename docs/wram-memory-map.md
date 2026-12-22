@@ -108,15 +108,15 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$0368` | `bg2_scroll_x` | 2 | | `WriteScrollRegisters` |
 | `$036A` | `bg2_scroll_y` | 2 | | `WriteScrollRegisters` |
 | `$036C` | `bg3_scroll_y` | 2 | | `WriteScrollRegisters` |
-| `$036E` | `bg3_window_offset_y` | 2 | added to it; moves the windows in and out | `code_000FEF`, `code_001097` |
-| `$0370` | `shake_x` | 2 | added to the BG1 scroll | `WriteScrollRegisters`, `code_00A6C7` |
-| `$0372` | `shake_y` | 2 | | `WriteScrollRegisters`, `code_028438` |
+| `$036E` | `bg3_window_offset_y` | 2 | added to it; moves the windows in and out | `MenuMainStep1`, `code_001097` |
+| `$0370` | `shake_x` | 2 | added to the BG1 scroll | `WriteScrollRegisters`, `ItemEffectsStep3` |
+| `$0372` | `shake_y` | 2 | | `WriteScrollRegisters`, `Event13Step4` |
 | `$0374` | `gold` | 3 | at most 9,999,999 | `GoldAdd`, `GoldPay` |
 | `$0376` | `gold_high` | 1 | third byte of `gold` | `GoldAdd`, `GoldPay` |
 | `$0378` | `play_time_ticks` | 1 | play time: 225 ticks of 16 frames are one minute | `native_nmi_00F74A` |
 | `$0379` | `play_time_minutes` | 1 | | `native_nmi_00F74A` |
 | `$037A` | `play_time_hours` | 1 | goes back to 0 at 99 | `native_nmi_00F74A` |
-| `$037B` | `after_fade_in` | 1 | number of the thing to do after the fade-in (texts, the end of an arena match), 0 = nothing; the main menu stays closed until then | `code_00C15B`, `code_000FEF` |
+| `$037B` | `after_fade_in` | 1 | number of the thing to do after the fade-in (texts, the end of an arena match), 0 = nothing; the main menu stays closed until then | `code_00C15B`, `MenuMainStep1` |
 | `$037C` | `save_slot` | 2 | file in use, 0 or 1 | `SaveLoad`, `SaveGame` |
 | `$037E` | `return_point` | 1 | number of the return point used after a defeat | `PlayerReturn` |
 | `$0382` | `gold_to_add` | 2 | gold that is still counted up in the status display | `ItemMagicWalletObject` |
@@ -146,7 +146,7 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$03AA` | `map_entry_next_bank` | 1 | bank of `map_entry_next` | `SceneChangeFromRecord` |
 | `$03AB` | `return_point_here` | 1 | return point of this place; saving and staying at an inn use it | `SaveGame`, `TextFn08InnArcs` |
 | `$03AC` | `scene_reload` | 1 | not 0: load the room of `map_entry_next` | `GameSceneReload` |
-| `$03AE` | `text_box_low` | 1 | not 0: the dialogue box stands 32 lines lower | `TextFn44BoxPlaceLower`, `code_000FEF` |
+| `$03AE` | `text_box_low` | 1 | not 0: the dialogue box stands 32 lines lower | `TextFn44BoxPlaceLower`, `MenuMainStep1` |
 | `$03AF` | `scroll_effect_on` | 1 | set by `code_02018F` and load event `$24`; no reader found | `code_02018F` |
 | `$03BD` | `nmitimen_shadow` | 1 | registers are written once per frame from these copies | `MainLoop` |
 | `$03BE` | `htime_shadow` | 2 | | `MainLoop` |

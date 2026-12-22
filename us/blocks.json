@@ -13,7 +13,7 @@
                 "TitleSeqAttractDemoSub2": { "start": 366, "end": 1420, "type": "Code" },
                 "binary_00058C": { "start": 1420, "end": 1422, "type": "Binary" },
                 "words_00058E": { "start": 1422, "end": 1456, "type": "Word" },
-                "code_0005B0": { "start": 1456, "end": 3053, "type": "Code" },
+                "TitleSequenceStep3": { "start": 1456, "end": 3053, "type": "Code" },
                 "demo_input_table_000BED": { "start": 3053, "end": 3065, "type": "data_pointer" },
                 "TitleSeqStartPressed": { "start": 3065, "end": 3454, "type": "Code" }
             }
@@ -86,7 +86,7 @@
                 "Event3C": { "start": 109547, "end": 109723, "type": "Code" },
                 "upload_steps_01AC9B": { "start": 109723, "end": 109993, "type": "upload_step" },
                 "binary_01ADA9": { "start": 109993, "end": 109996, "type": "Binary" },
-                "code_01ADAC": { "start": 109996, "end": 111073, "type": "Code" }
+                "Event3CStep2": { "start": 109996, "end": 111073, "type": "Code" }
             }
         },
         "event_3a": {
@@ -288,7 +288,7 @@
                 "menu_140640": { "start": 1312320, "end": 1312327, "type": "menu_1" },
                 "menu_140647": { "start": 1312327, "end": 1312337, "type": "menu_2" },
                 "windows_140651": { "start": 1312337, "end": 1312357, "type": "window" },
-                "code_140665": { "start": 1312357, "end": 1312430, "type": "Code" }
+                "SaveDataStep5": { "start": 1312357, "end": 1312430, "type": "Code" }
             }
         },
         "return_points": {
@@ -304,7 +304,7 @@
             "movable": true,
             "index": 1152,
             "parts": {
-                "code_000FEF": { "start": 4079, "end": 5703, "type": "Code" },
+                "MenuMainStep1": { "start": 4079, "end": 5703, "type": "Code" },
                 "menu_001647": { "start": 5703, "end": 5722, "type": "menu_5" },
                 "menu_001647_handlers": { "start": 5722, "end": 5740, "type": "@Code" },
                 "MenuReturn": { "start": 5740, "end": 6138, "type": "Code" },
@@ -431,7 +431,7 @@
                 "menu_14086D": { "start": 1312877, "end": 1312893, "type": "menu_4" },
                 "menu_14087D": { "start": 1312893, "end": 1312903, "type": "menu_2" },
                 "menu_140887": { "start": 1312903, "end": 1312913, "type": "menu_2" },
-                "code_140891": { "start": 1312913, "end": 1313126, "type": "Code" },
+                "SaveMenuStep2": { "start": 1312913, "end": 1313126, "type": "Code" },
                 "code_table_140966": { "start": 1313126, "end": 1313129, "type": "@Code" },
                 "code_140969": { "start": 1313129, "end": 1313347, "type": "Code" },
                 "windows_140A43": { "start": 1313347, "end": 1313357, "type": "window" },
@@ -1912,7 +1912,7 @@
             "parts": {
                 "Event1D": { "start": 1337082, "end": 1337197, "type": "Code" },
                 "bytes_14676D": { "start": 1337197, "end": 1337201, "type": "Byte" },
-                "code_146771": { "start": 1337201, "end": 1337313, "type": "Code" }
+                "Event1DStep1": { "start": 1337201, "end": 1337313, "type": "Code" }
             }
         }
     },
@@ -2261,7 +2261,7 @@
                 "anim_def_02F178": { "start": 192888, "end": 192905, "type": "anim_def" },
                 "EnemyRemove": { "start": 192905, "end": 194215, "type": "Code" },
                 "gold_anims_02F6A7": { "start": 194215, "end": 194350, "type": "gold_anim" },
-                "code_02F72E": { "start": 194350, "end": 195887, "type": "Code" },
+                "EnemyDropsStep4": { "start": 194350, "end": 195887, "type": "Code" },
                 "words_02FD2F": { "start": 195887, "end": 195903, "type": "Word" }
             }
         },
@@ -2494,7 +2494,7 @@
                 "words_146CCE": { "start": 1338574, "end": 1338590, "type": "Word" },
                 "code_146CDE": { "start": 1338590, "end": 1338688, "type": "Code" },
                 "words_146D40": { "start": 1338688, "end": 1338704, "type": "Word" },
-                "code_146D50": { "start": 1338704, "end": 1339438, "type": "Code" }
+                "PersonsStep2": { "start": 1338704, "end": 1339438, "type": "Code" }
             }
         },
         "scorpion": {
