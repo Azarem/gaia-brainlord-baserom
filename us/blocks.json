@@ -208,7 +208,7 @@
         "new_game_and_flags": {
             "movable": true,
             "parts": {
-                "code_02E3CF": { "start": 189391, "end": 190349, "type": "Code" }
+                "NewGameInit": { "start": 189391, "end": 190349, "type": "Code" }
             }
         },
         "sound_queue": {
@@ -318,7 +318,7 @@
                 "code_table_001B7B": { "start": 7035, "end": 7038, "type": "@Code" },
                 "code_001B7E": { "start": 7038, "end": 7164, "type": "Code" },
                 "words_001BFC": { "start": 7164, "end": 7172, "type": "Word" },
-                "code_001C04": { "start": 7172, "end": 7478, "type": "Code" },
+                "MenuMainKeysDraw": { "start": 7172, "end": 7478, "type": "Code" },
                 "bytes_001D36": { "start": 7478, "end": 7482, "type": "Byte" },
                 "code_001D3A": { "start": 7482, "end": 7626, "type": "Code" },
                 "menu_001DCA": { "start": 7626, "end": 7636, "type": "menu_2" },
@@ -335,7 +335,7 @@
             "parts": {
                 "MenuStatusHasKind6": { "start": 7891, "end": 8137, "type": "Code" },
                 "code_table_001FC9": { "start": 8137, "end": 8140, "type": "@Code" },
-                "code_001FCC": { "start": 8140, "end": 8543, "type": "Code" },
+                "MenuStatusKind6List": { "start": 8140, "end": 8543, "type": "Code" },
                 "code_table_00215F": { "start": 8543, "end": 8546, "type": "@Code" },
                 "code_002162": { "start": 8546, "end": 8946, "type": "Code" },
                 "menu_0022F2": { "start": 8946, "end": 8962, "type": "menu_4" }
@@ -408,7 +408,7 @@
             "parts": {
                 "MenuStatusWindowSub": { "start": 177941, "end": 179189, "type": "Code" },
                 "window_copies_02BBF5": { "start": 179189, "end": 179259, "type": "window_copy" },
-                "code_02BC3B": { "start": 179259, "end": 179868, "type": "Code" },
+                "MenuIconsDraw16": { "start": 179259, "end": 179868, "type": "Code" },
                 "icon_gfx_table_02BE9C": { "start": 179868, "end": 179892, "type": "@Binary" },
                 "icon_palette_table_02BEB4": { "start": 179892, "end": 179916, "type": "@Binary" },
                 "IconsDraw": { "start": 179916, "end": 180583, "type": "Code" },
@@ -533,9 +533,9 @@
             "parts": {
                 "PlayerMagicRelease": { "start": 27622, "end": 27910, "type": "Code" },
                 "spell_table_006D06": { "start": 27910, "end": 27973, "type": "@Code" },
-                "code_006D45": { "start": 27973, "end": 28020, "type": "Code" },
+                "PlayerMagicSpeedFromPad": { "start": 27973, "end": 28020, "type": "Code" },
                 "words_006D74": { "start": 28020, "end": 28056, "type": "Word" },
-                "code_006D98": { "start": 28056, "end": 28742, "type": "Code" }
+                "PlayerCornersKind7Test": { "start": 28056, "end": 28742, "type": "Code" }
             }
         },
         "player_weapons": {
@@ -662,7 +662,7 @@
                 "anim_def_00B245": { "start": 45637, "end": 45782, "type": "anim_def" },
                 "PowerCapsuleEffect": { "start": 45782, "end": 47174, "type": "Code" },
                 "words_00B846": { "start": 47174, "end": 47214, "type": "Word" },
-                "code_00B86E": { "start": 47214, "end": 47616, "type": "Code" },
+                "ItemEffectsUploadA800": { "start": 47214, "end": 47616, "type": "Code" },
                 "words_00BA00": { "start": 47616, "end": 47632, "type": "Word" },
                 "ItemDrink": { "start": 47632, "end": 47991, "type": "Code" }
             }
@@ -726,7 +726,7 @@
                 "anim_def_030AC1": { "start": 199361, "end": 199768, "type": "anim_def" },
                 "JadeLightning2": { "start": 199768, "end": 199903, "type": "Code" },
                 "pointer_table_030CDF": { "start": 199903, "end": 199999, "type": "@anim_def" },
-                "code_030D3F": { "start": 199999, "end": 200279, "type": "Code" },
+                "JadeObjectsSpawnD76": { "start": 199999, "end": 200279, "type": "Code" },
                 "words_030E57": { "start": 200279, "end": 200431, "type": "Word" },
                 "frame_def_030EEF": { "start": 200431, "end": 200965, "type": "frame_def" },
                 "anim_def_031105": { "start": 200965, "end": 201372, "type": "anim_def" },
@@ -1927,7 +1927,7 @@
                 "menu_025634_handlers": { "start": 153153, "end": 153156, "type": "@Code" },
                 "code_025644": { "start": 153156, "end": 153453, "type": "Code" },
                 "code_table_02576D": { "start": 153453, "end": 153456, "type": "@Code" },
-                "code_025770": { "start": 153456, "end": 156115, "type": "Code" }
+                "ArenaStakeInput": { "start": 153456, "end": 156115, "type": "Code" }
             }
         },
         "arena_fighters": {
@@ -2315,7 +2315,7 @@
                 "frame_def_034C58": { "start": 216152, "end": 216170, "type": "frame_def" },
                 "anim_def_034C6A": { "start": 216170, "end": 216183, "type": "anim_def" },
                 "anim_def_034C77": { "start": 216183, "end": 216188, "type": "anim_def" },
-                "code_034C7C": { "start": 216188, "end": 216655, "type": "Code" },
+                "FireBallSpawn": { "start": 216188, "end": 216655, "type": "Code" },
                 "tile_box_034E4F": { "start": 216655, "end": 216671, "type": "tile_box" },
                 "box_034E5F": { "start": 216671, "end": 216687, "type": "box" },
                 "frame_def_034E6F": { "start": 216687, "end": 217191, "type": "frame_def" },
@@ -2563,7 +2563,7 @@
                 "SpawnBossTowerOfLight": { "start": 246086, "end": 246557, "type": "Code" },
                 "bytes_03C31D": { "start": 246557, "end": 246559, "type": "Byte" },
                 "bytes_03C31F": { "start": 246559, "end": 246562, "type": "Byte" },
-                "code_03C322": { "start": 246562, "end": 246884, "type": "Code" },
+                "BossTowerOfLightHpStage": { "start": 246562, "end": 246884, "type": "Code" },
                 "frame_def_03C464": { "start": 246884, "end": 247014, "type": "frame_def" },
                 "anim_def_03C4E6": { "start": 247014, "end": 247039, "type": "anim_def" },
                 "BossEndSounds": { "start": 247039, "end": 247633, "type": "Code" },

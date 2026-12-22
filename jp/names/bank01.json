@@ -219,8 +219,10 @@
   "109682": "Event3CStep1",
   "109996": "Event3CStep2",
   "110375": "Event3CTilesFill",
+  "110389": "Event3CScreenSetup1",
   "110673": "VramFillColumn",
   "110719": "VramFillX",
+  "110751": "Event3CScreenSetup2",
   "111042": "VramFillY",
   "111073": "Event3AStaffRoll",
   "111245": "Event3AStaffRollObject",
@@ -281,6 +283,7 @@
   "118385": "Anim3Start",
   "118445": "emulation_reset_00F7FASub5",
   "118504": "MainLoopObjectsSub2",
+  "118545": "SpriteLayerListInit",
   "118588": "SpriteLayerAdd",
   "118767": "AnimDrawFlash",
   "118812": "AnimDraw",
@@ -358,6 +361,7 @@
   "127007": "DebugMenuCloseBack5",
   "127025": "DebugMenuStep1",
   "127484": "DebugMenuWriteTile12",
+  "127505": "DebugMenuNumberDraw",
   "127563": "DebugMenuEscape",
   "127684": "DebugMenuSlow",
   "127805": "DebugMenuTime",
@@ -366,5 +370,6 @@
   "128231": "DebugMenuMemoryStep",
   "128368": "DebugMenuCloseBack6",
   "128386": "DebugMenuStep2",
-  "128610": "DebugMenuHexDigits"
+  "128610": "DebugMenuHexDigits",
+  "128673": "DebugMenuDigitPairDraw"
 }

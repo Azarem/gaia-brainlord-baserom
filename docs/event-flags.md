@@ -78,7 +78,7 @@ Made by `scripts/analysis/event-flags.mjs`; 183 numbers. Numbers that the code c
 | 8 (`$008`) | `IllnessFlagsSet` | `IllnessFlagsSet` | – |
 | 9 (`$009`) | `IllnessFlagsSet` | `IllnessFlagsSet` | – |
 | 10 (`$00A`) | `text_171FC9` | – | `text_171F4C` |
-| 11 (`$00B`) | `code_03C2DC` | – | `event_list_051A58`, `text_170C95`, `text_173943`, `text_173A36` and 9 more |
+| 11 (`$00B`) | `BossTowerOfLightPlayerHold` | – | `event_list_051A58`, `text_170C95`, `text_173943`, `text_173A36` and 9 more |
 | 12 (`$00C`) | `text_1744F9` | `text_174609` | `text_173230`, `text_174442` |
 | 13 (`$00D`) | `text_174609` | – | `SpawnMouse2`, `event_list_054A7F`, `text_173043`, `text_174442` and 1 more |
 | 14 (`$00E`) | `BossAbellRuinsStep4` | – | `event_list_052580`, `shop_list_018502`, `text_170214`, `text_171434` and 12 more |
@@ -96,7 +96,7 @@ Made by `scripts/analysis/event-flags.mjs`; 183 numbers. Numbers that the code c
 | 27 (`$01B`) | `text_170F8C` | `text_170F7B` | – |
 | 28 (`$01C`) | `text_170F8C` | – | `text_170F8C` |
 | 29 (`$01D`) | `text_1715F4` | – | `text_1715F4` |
-| 30 (`$01E`) | `code_03C2DC` | – | – |
+| 30 (`$01E`) | `BossTowerOfLightPlayerHold` | – | – |
 | 31 (`$01F`) | `text_1742A4`, `BossAbellRuinsStep4` | `text_172E5E`, `text_177AFB` | `text_1729BF`, `text_172A31` |
 | 32 (`$020`) | `text_171AF6`, `text_1742A4` | `text_177AFB` | `text_172E52`, `text_172E5E` |
 | 33 (`$021`) | `text_17BE28` | `text_1742A4` | `shop_list_0188C2`, `shop_list_018902`, `text_171071`, `text_174CCC` and 3 more |
