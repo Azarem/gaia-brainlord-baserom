@@ -37,7 +37,7 @@
     "574270": "+17: load events",
     "574294": "runs the load events; they may replace the spawn list or the music",
     "574311": "+20 bit 0: no magic here",
-    "574318": "bit 1: stored, never read",
+    "574318": "bit 1: no Warp Gate here",
     "574325": "bit 2: no X-Ray Glasses here",
     "574332": "bit 3: changes how pushing cells work",
     "574353": "copies the spawn list to $7E:81D8",

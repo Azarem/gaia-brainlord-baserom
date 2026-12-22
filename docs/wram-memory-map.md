@@ -39,7 +39,7 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$00A9` | `player_action` | 2 | what the player's action does (number of an entry in a routine table) | [room-loading.md](code/room-loading.md) |
 | `$00AC` | `text_speed` | 1 | text speed | `TextStep` |
 | `$00AD` | `text_speed_count` | 1 | countdown of the text speed | `TextStep` |
-| `$00B3` | `cell_props_ptr` | 3 | cell properties of the room | `PlayerPushCell` |
+| `$00B3` | `cell_props_ptr` | 3 | cell properties of the room | `PlayerCellUnderTest` |
 | `$00BC` | `buffer_7f_ptr` | 3 | bank `$7F` buffer (cell map; also the stack of the flood fill) | `emulation_reset_00F7FA`, `ShowConnectedFill` |
 | `$00C5` | `object_running` | 2 | slot of the object that is running | `MainLoopObjects` |
 | `$00C7` | `sprite_buffer_full` | 1 | bit 7 set: the sprite buffer is full, nothing more is drawn this frame | `AnimDraw`, `AnimDrawBufferFull` |
@@ -152,6 +152,12 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$03AC` | `scene_reload` | 1 | not 0: load the room of `map_entry_next` | `GameSceneReload` |
 | `$03AE` | `text_box_low` | 1 | not 0: the dialogue box stands 32 lines lower | `TextFn44BoxPlaceLower`, `MenuMainStep1` |
 | `$03AF` | `scroll_effect_on` | 1 | set by `code_02018F` and load event `$24`; no reader found | `code_02018F` |
+| `$03B0` | `room_no_cell_timers2` | 1 | room header +51 bit 0: `CellTimersStart2` is not run | `RoomLoad`, `code_08D5F4` |
+| `$03B2` | `room_no_cell_timers1` | 1 | room header +51 bit 2: `CellTimersStart1` is not run | `RoomLoad`, `code_08D35F` |
+| `$03B3` | `room_no_warp_gate` | 1 | room header +20 bit 1: the Warp Gate cannot be used, and the main menu has 4 entries, not 5 | `ItemUse`, `MenuMainStep4` |
+| `$03B4` | `room_no_magic` | 1 | room header +20 bit 0: no magic here | `PlayerMagicCharge` |
+| `$03B5` | `room_no_xray_glasses` | 1 | room header +20 bit 2: the X-Ray Glasses cannot be used | `ItemUse` |
+| `$03B6` | `room_push_cells` | 1 | room header +20 bit 3: pushing cells works as in `PlayerPushFromCell` | `PlayerCellUnderTest` |
 | `$03BD` | `nmitimen_shadow` | 1 | registers are written once per frame from these copies | `MainLoop` |
 | `$03BE` | `htime_shadow` | 2 | | `MainLoop` |
 | `$03C0` | `vtime_shadow` | 2 | | `MainLoop` |
