@@ -12,7 +12,7 @@ One bit array at `$7E:8158`. `FlagSet`, `FlagClear` and `FlagTest` (result in ca
 | 500 + n | list n of changed cells is done (trigger and event `05`) | `code_00A030`, `Event05ShowOpenDoor` |
 | 600 + n | jade n is owned; rebuilt from the item list when a shop needs it | `JadeFlagsSet`, `ShopListBuildJades` |
 | 620 + n | magic n is owned; rebuilt from `$0910` | `MagicFlagsSet`, `ShopListBuildMagic` |
-| 640 + n | return point n was visited, so the Warp Gate offers it; 640 is always set | `SaveGame` sets, `ItemWarpGateSub` tests |
+| 640 + n | return point n was visited, so the Warp Gate offers it; 640 is always set | `SaveGame` sets, `ItemWarpGateList` tests |
 | 700 + n | spawn record with id n is done | `DropSpawn`, `SpawnRecord` |
 | 960 + n | set by `code_02FCE9` for the object of an event record; what the object is has not been worked out | `code_02FCE9`, `DoorCheck` |
 
@@ -246,7 +246,7 @@ Made by `scripts/analysis/event-flags.mjs`; 183 numbers. Numbers that the code c
 | 634 (`$27A`) | – | `MagicFlagsSet` | – |
 | 635 (`$27B`) | – | `MagicFlagsSet` | – |
 | 636 (`$27C`) | – | `MagicFlagsSet` | – |
-| 640 (`$280`) | `ItemWarpGateSub` | – | – |
+| 640 (`$280`) | `ItemWarpGateList` | – | – |
 | 654 (`$28E`) | – | `text_178776` | – |
 | 655 (`$28F`) | – | `text_178776` | – |
 | 656 (`$290`) | – | `text_178776` | – |

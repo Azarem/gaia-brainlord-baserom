@@ -261,7 +261,7 @@
     "114871": "PaletteUpdateBg",
     "114886": "PaletteUpdateSprite",
     "114954": "PaletteCopy",
-    "115219": "PaletteCopySub",
+    "115219": "PaletteCopyInvert",
     "115462": "PaletteFade",
     "115515": "ColorFade",
     "115668": "ColorFadeSub",

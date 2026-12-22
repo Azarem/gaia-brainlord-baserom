@@ -12,7 +12,7 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 
 | Address | Name | Size | Use | Seen in |
 |---|---|---|---|---|
-| `$0000` | `body_box_left` | 2 | body box of the player in the room, +`$1000` (`HitPlayer` tests boxes against it) | `PlayerBodyBoxSet`, `HitPlayerSub` |
+| `$0000` | `body_box_left` | 2 | body box of the player in the room, +`$1000` (`HitPlayer` tests boxes against it) | `PlayerBodyBoxSet`, `BodyBoxOverlapTest` |
 | `$0002` | `body_box_right` | 2 |  | `PlayerBodyBoxSet` |
 | `$0004` | `body_box_top` | 2 |  | `PlayerBodyBoxSet` |
 | `$0006` | `body_box_bottom` | 2 |  | `PlayerBodyBoxSet` |
@@ -163,7 +163,7 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$03CD` | `coldata_shadow` | 1 | | `MainLoop` |
 | `$03CE` | `shop_list` | 3 | pointer to the shop's list | `ShopListBuild` |
 | `$03D0` | `shop_list_bank` | 1 | bank of `shop_list` | `ShopListBuild` |
-| `$03D1` | `list_count` | 1 | lines in the list that is shown | `ShopListBuild`, `ItemWarpGateSub` |
+| `$03D1` | `list_count` | 1 | lines in the list that is shown | `ShopListBuild`, `ItemWarpGateList` |
 | `$03D2` | `person_list_length` | 1 | bytes in the movement list of a person at `$7E:8058` | `TextFn59PersonListNew` |
 | `$03D3` | `player_list_length` | 1 | bytes in the movement list of the player at `$7E:8078` | `TextFn66PlayerListNew` |
 | `$03D4` | `text_pointer` | 3 | next character of the text | `TextStep` |

@@ -14,7 +14,7 @@
     "event_12": "Load event 12.\n$D4:5703-$D4:5977: 5 routines, 3 data parts.\n\nUsed from other blocks:\n- Event12: room_handlers\n\nSee docs/code/text.md.",
     "event_14": "Load event 14.\n$D4:4FC9-$D4:5297: 7 routines, 2 data parts.\n\nUsed from other blocks:\n- Event14: room_handlers\n- code_14502C: event_13\n\nSee docs/code/text.md.",
     "event_15": "Load event 15.\n$D4:5298-$D4:5702: 9 routines, 7 data parts.\n\nUsed from other blocks:\n- Event15: room_handlers\n- code_1455F1: event_14\n- code_145668: event_14\n\nSee docs/code/object-types.md, docs/code/main-loop.md.",
-    "event_17": "Load event 17.\n$D4:641A-$D4:66F9: 8 routines, 3 data parts.\n\nUsed from other blocks:\n- ArenaMatchStartSub: arena_betting\n- Event17: room_handlers\n\nSee docs/code/text.md, docs/code/actor-system.md.",
+    "event_17": "Load event 17.\n$D4:641A-$D4:66F9: 8 routines, 3 data parts.\n\nUsed from other blocks:\n- ArenaFighterSpawn: arena_betting\n- Event17: room_handlers\n\nSee docs/code/text.md, docs/code/actor-system.md.",
     "event_1d": "Load event 1D.\n$D4:66FA-$D4:67E0: 5 routines, 1 data part.\n\nUsed from other blocks:\n- Event1D: room_handlers\n\nSee docs/code/text.md.",
     "event_1e": "Load event 1E.\n$D4:49D4-$D4:4C15: 2 routines, 6 data parts.\n\nUsed from other blocks:\n- Event1E: room_handlers\n\nSee docs/code/object-types.md, docs/code/main-loop.md.",
     "event_1f": "Load event 1F.\n$D4:4C16-$D4:4FC8: 6 routines, 8 data parts.\n\nUsed from other blocks:\n- Event1F: room_handlers\n\nSee docs/code/object-types.md, docs/code/main-loop.md.",

@@ -10,7 +10,7 @@
                 "anim_def_000162": { "start": 354, "end": 359, "type": "anim_def" },
                 "anim_def_000167": { "start": 359, "end": 364, "type": "anim_def" },
                 "words_00016C": { "start": 364, "end": 366, "type": "Word" },
-                "TitleSeqAttractDemoSub2": { "start": 366, "end": 1420, "type": "Code" },
+                "TitleSeqAttractDemoEnd": { "start": 366, "end": 1420, "type": "Code" },
                 "binary_00058C": { "start": 1420, "end": 1422, "type": "Binary" },
                 "words_00058E": { "start": 1422, "end": 1456, "type": "Word" },
                 "TitleSequenceStep3": { "start": 1456, "end": 3053, "type": "Code" },
@@ -651,7 +651,7 @@
                 "code_table_00A552": { "start": 42322, "end": 42325, "type": "@Code" },
                 "code_00A555": { "start": 42325, "end": 43773, "type": "Code" },
                 "code_table_00AAFD": { "start": 43773, "end": 43776, "type": "@Code" },
-                "ItemDebugWarpGateSub": { "start": 43776, "end": 43914, "type": "Code" },
+                "ItemDebugWarpGateList": { "start": 43776, "end": 43914, "type": "Code" },
                 "frame_def_00AB8A": { "start": 43914, "end": 44095, "type": "frame_def" },
                 "anim_def_00AC3F": { "start": 44095, "end": 44176, "type": "anim_def" },
                 "frame_def_00AC90": { "start": 44176, "end": 44220, "type": "frame_def" },
@@ -2587,7 +2587,7 @@
                 "box_146470": { "start": 1336432, "end": 1336440, "type": "box" },
                 "Event17GfxShare": { "start": 1336440, "end": 1336856, "type": "Code" },
                 "bytes_146618": { "start": 1336856, "end": 1336898, "type": "Byte" },
-                "ArenaMatchStartSub": { "start": 1336898, "end": 1337034, "type": "Code" },
+                "ArenaFighterSpawn": { "start": 1336898, "end": 1337034, "type": "Code" },
                 "pointer_table_1466CA": { "start": 1337034, "end": 1337082, "type": "@anim_def" }
             }
         }
