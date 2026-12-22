@@ -71,7 +71,7 @@ Made by `scripts/analysis/event-flags.mjs`; 183 numbers. Numbers that the code c
 | 0 (`$000`) | `TextYesNo` | – | `text_1700C0`, `text_170125`, `text_17059E`, `text_1705D9` and 48 more |
 | 1 (`$001`) | – | `BaseFlagsSet` | `shop_list_0183C2`, `shop_list_018402`, `shop_list_018442`, `shop_list_018482` and 11 more |
 | 2 (`$002`) | `BaseFlagsSet` | – | `shop_list_0183C2`, `shop_list_018402`, `shop_list_018442`, `shop_list_018482` and 67 more |
-| 3 (`$003`) | `text_170263`, `text_17029F`, `text_1702D7`, `text_170326` and 2 more | `text_1707B5`, `text_170C0E`, `text_170C95` | `code_02238D`, `text_1704E4`, `text_170517`, `text_17053F` and 16 more |
+| 3 (`$003`) | `text_170263`, `text_17029F`, `text_1702D7`, `text_170326` and 2 more | `text_1707B5`, `text_170C0E`, `text_170C95` | `ShopBuyTradeSellChoseTrade`, `text_1704E4`, `text_170517`, `text_17053F` and 16 more |
 | 4 (`$004`) | `text_171462`, `text_171527` | – | `text_171434`, `text_1715F4` |
 | 5 (`$005`) | `text_171434`, `text_171462`, `text_171527` | `text_171759` | `text_06700B`, `text_06702D` |
 | 6 (`$006`) | `text_17DFB2`, `text_17F381`, `Type3BStart` | `RoomLoad` | `text_1767E7`, `BossIceCastleObject`, `DragonStep3` |

@@ -143,7 +143,7 @@
             "parts": {
                 "code_020000": { "start": 131072, "end": 131990, "type": "Code" },
                 "hdma_wave_table_020396": { "start": 131990, "end": 132002, "type": "@Code" },
-                "code_0203A2": { "start": 132002, "end": 132299, "type": "Code" },
+                "HdmaWaveOrder3": { "start": 132002, "end": 132299, "type": "Code" },
                 "words_0204CB": { "start": 132299, "end": 132363, "type": "Word" }
             }
         },
@@ -1679,7 +1679,7 @@
                 "TextFn1FShopItems1": { "start": 144260, "end": 144695, "type": "Code" },
                 "menu_023537": { "start": 144695, "end": 144708, "type": "menu_3" },
                 "menu_023537_handlers": { "start": 144708, "end": 144717, "type": "@Code" },
-                "code_02354D": { "start": 144717, "end": 145338, "type": "Code" },
+                "ShopBuySellChoseSell": { "start": 144717, "end": 145338, "type": "Code" },
                 "code_table_0237BA": { "start": 145338, "end": 145341, "type": "@Code" },
                 "code_0237BD": { "start": 145341, "end": 146183, "type": "Code" },
                 "code_table_023B07": { "start": 146183, "end": 146186, "type": "@Code" },
@@ -1705,7 +1705,7 @@
                 "ShopListBuildJades": { "start": 148067, "end": 148621, "type": "Code" },
                 "menu_02448D": { "start": 148621, "end": 148634, "type": "menu_3" },
                 "menu_02448D_handlers": { "start": 148634, "end": 148643, "type": "@Code" },
-                "code_0244A3": { "start": 148643, "end": 149252, "type": "Code" },
+                "ShopJadesChoseSell": { "start": 148643, "end": 149252, "type": "Code" },
                 "code_table_024704": { "start": 149252, "end": 149255, "type": "@Code" },
                 "code_024707": { "start": 149255, "end": 150072, "type": "Code" },
                 "code_table_024A38": { "start": 150072, "end": 150075, "type": "@Code" },
