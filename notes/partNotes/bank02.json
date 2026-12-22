@@ -281,6 +281,8 @@
     "ObjectSetFromRecord": "Object Y from the event/trigger record at [$88]: tile position -> +$21/+$24, argument bytes 3 and 4 -> +$5C/+$5D.",
     "ObjectSetFromStartRecord": "Position from the spawn record.",
     "ObjectShakeY": "Moves the object with the shaking of the screen.",
+    "PersonListAdd": "Adds the byte $72 to the person list at $7E8058 (person_list_length, up to $1C).",
+    "PlayerListAdd": "Adds the words $72 and $74 to the player list at $7E8078 (player_list_length).",
     "PlayerObjectFlagsSet2": "Clears bit 0 and sets bit 1 of the player's object flags (+$6E).",
     "PlayerReachesObject": "Spot in front of the player ($08E2, only while $08EE bit 0 is set) lies on this object.",
     "PlayerRest": "Full health, poison and numbness gone.",
