@@ -48,7 +48,7 @@
           "end": 266,
           "type": "Word"
         },
-        "code_00010A": {
+        "TitleSeqAttractDemoSub2": {
           "start": 266,
           "end": 1133,
           "type": "Code"
@@ -113,7 +113,7 @@
     "fades_and_vblank_queue": {
       "movable": true,
       "parts": {
-        "code_00BBC8": {
+        "ObjectListsResetStep": {
           "start": 48072,
           "end": 49129,
           "type": "Code"
@@ -576,7 +576,7 @@
           "end": 118504,
           "type": "Binary"
         },
-        "code_01CEE8": {
+        "MainLoopObjectsSub2": {
           "start": 118504,
           "end": 122358,
           "type": "Code"
@@ -654,7 +654,7 @@
     "status_display": {
       "movable": true,
       "parts": {
-        "code_0297A3": {
+        "ArenaMatchStartSub2": {
           "start": 169891,
           "end": 170992,
           "type": "Code"
@@ -709,7 +709,7 @@
           "end": 175442,
           "type": "Word"
         },
-        "code_02AD52": {
+        "ArenaStakeDrawSub": {
           "start": 175442,
           "end": 177112,
           "type": "Code"
@@ -813,7 +813,7 @@
           "end": 189214,
           "type": "Byte"
         },
-        "code_02E31E": {
+        "TitleSeqToDemoSub": {
           "start": 189214,
           "end": 189241,
           "type": "Code"
@@ -838,7 +838,7 @@
           "end": 195845,
           "type": "Word"
         },
-        "code_02FD05": {
+        "emulation_reset_00F7FASub": {
           "start": 195845,
           "end": 196068,
           "type": "Code"
@@ -1438,7 +1438,7 @@
     "menu_windows": {
       "movable": true,
       "parts": {
-        "code_02B608": {
+        "MenuStatusWindowSub": {
           "start": 177672,
           "end": 178920,
           "type": "Code"
@@ -4867,7 +4867,7 @@
           "end": 43481,
           "type": "@Code"
         },
-        "code_00A9D9": {
+        "ItemDebugWarpGateSub": {
           "start": 43481,
           "end": 43619,
           "type": "Code"
@@ -6255,7 +6255,7 @@
           "end": 201577,
           "type": "@anim_def"
         },
-        "code_031369": {
+        "JadeAngerWaitStep": {
           "start": 201577,
           "end": 202253,
           "type": "Code"
@@ -6320,7 +6320,7 @@
           "end": 203244,
           "type": "Word"
         },
-        "code_0319EC": {
+        "JadeLightSub2": {
           "start": 203244,
           "end": 203531,
           "type": "Code"
@@ -19034,7 +19034,7 @@
           "end": 162212,
           "type": "anim_def"
         },
-        "code_0279A4": {
+        "DoorCheckObject": {
           "start": 162212,
           "end": 162612,
           "type": "Code"
@@ -19219,7 +19219,7 @@
           "end": 1325571,
           "type": "object_look"
         },
-        "code_143A03": {
+        "Event07Object": {
           "start": 1325571,
           "end": 1326251,
           "type": "Code"
@@ -26579,7 +26579,7 @@
           "end": 1336883,
           "type": "Byte"
         },
-        "code_146633": {
+        "ArenaMatchStartSub": {
           "start": 1336883,
           "end": 1337019,
           "type": "Code"

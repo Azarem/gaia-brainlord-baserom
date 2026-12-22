@@ -7,3 +7,5 @@ rebuilt-jp
 artifacts
 package-lock.json
 .env
+plans
+scripts

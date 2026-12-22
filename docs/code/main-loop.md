@@ -20,7 +20,7 @@ The NMI writes nothing to video memory. All uploads are at the top of the main l
 `MainLoop` waits for `$A5` and then works in this order. The first part must fit into the vertical blank.
 
 1. Screen off; scroll registers (`WriteScrollRegisters`), colors (`DmaCgramBuffer`), sprites (`DmaOamBuffer`).
-2. Sprite sheets of the animations (`RunVramDmaQueue`), one block of animated tiles (`UploadTileBlock`), single tilemap words (`VramWordQueueRun`), one routine of the display queue (`code_00BDBD`), sound (`SoundQueueRun`).
+2. Sprite sheets of the animations (`RunVramDmaQueue`), one block of animated tiles (`UploadTileBlock`), single tilemap words (`VramWordQueueRun`), one routine of the display queue (`emulation_reset_00F7FASub4`), sound (`SoundQueueRun`).
 3. Screen on. If a queue is nearly full, the frame ends here so that it can empty.
 4. `MainLoopObjects`: joypad, the slot of the scene, the slots of menus and windows, the player and companions, the room's own routines, the two object lists ([actor-system.md](actor-system.md)).
 5. Sprites: the objects have entered themselves in two draw lists sorted by their position on the screen; the lists become the sprite buffer.

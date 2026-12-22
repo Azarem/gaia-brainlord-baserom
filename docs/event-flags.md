@@ -12,7 +12,7 @@ One bit array at `$7E:8158`. `FlagSet`, `FlagClear` and `FlagTest` (result in ca
 | 500 + n | list n of changed cells is done (trigger and event `05`) | `code_00A030`, `Event05ShowOpenDoor` |
 | 600 + n | jade n is owned; rebuilt from the item list when a shop needs it | `JadeFlagsSet`, `ShopListBuildJades` |
 | 620 + n | magic n is owned; rebuilt from `$0910` | `MagicFlagsSet`, `ShopListBuildMagic` |
-| 640 + n | return point n was visited, so the Warp Gate offers it; 640 is always set | `SaveGame` sets, `code_00A5C2` tests |
+| 640 + n | return point n was visited, so the Warp Gate offers it; 640 is always set | `SaveGame` sets, `ItemWarpGateSub` tests |
 | 700 + n | spawn record with id n is done | `DropSpawn`, `SpawnRecord` |
 | 960 + n | set by `code_02FCE9` for the object of an event record; what the object is has not been worked out | `code_02FCE9`, `DoorCheck` |
 
@@ -74,7 +74,7 @@ Made by `scripts/analysis/event-flags.mjs`; 183 numbers. Numbers that the code c
 | 3 (`$003`) | `text_170263`, `text_17029F`, `text_1702D7`, `text_170326` and 2 more | `text_1707B5`, `text_170C0E`, `text_170C95` | `code_02238D`, `text_1704E4`, `text_170517`, `text_17053F` and 16 more |
 | 4 (`$004`) | `text_171462`, `text_171527` | – | `text_171434`, `text_1715F4` |
 | 5 (`$005`) | `text_171434`, `text_171462`, `text_171527` | `text_171759` | `text_06700B`, `text_06702D` |
-| 6 (`$006`) | `text_17DFB2`, `text_17F381`, `code_1496B2` | `RoomLoad` | `text_1767E7`, `code_149765`, `code_14DB73` |
+| 6 (`$006`) | `text_17DFB2`, `text_17F381`, `code_1496B2` | `RoomLoad` | `text_1767E7`, `BossIceCastleObject`, `code_14DB73` |
 | 8 (`$008`) | `IllnessFlagsSet` | `IllnessFlagsSet` | – |
 | 9 (`$009`) | `IllnessFlagsSet` | `IllnessFlagsSet` | – |
 | 10 (`$00A`) | `text_171FC9` | – | `text_171F4C` |
@@ -91,7 +91,7 @@ Made by `scripts/analysis/event-flags.mjs`; 183 numbers. Numbers that the code c
 | 21 (`$015`) | `text_177823` | – | `text_177512`, `text_1777AC`, `text_177803`, `text_177823` |
 | 22 (`$016`) | `text_171071`, `text_1710AB`, `text_171109` | – | `text_172473`, `text_172742` |
 | 23 (`$017`) | `text_17E129` | – | `text_17BF59`, `text_17DFED`, `SpawnType3B` |
-| 24 (`$018`) | `code_149765` | – | `event_list_0534DE`, `text_171071`, `text_172EC1`, `text_1736E3` and 23 more |
+| 24 (`$018`) | `BossIceCastleObject` | – | `event_list_0534DE`, `text_171071`, `text_172EC1`, `text_1736E3` and 23 more |
 | 25 (`$019`) | `text_1742A4` | – | `text_17405D`, `text_177A19` |
 | 27 (`$01B`) | `text_170F8C` | `text_170F7B` | – |
 | 28 (`$01C`) | `text_170F8C` | – | `text_170F8C` |
@@ -246,7 +246,7 @@ Made by `scripts/analysis/event-flags.mjs`; 183 numbers. Numbers that the code c
 | 634 (`$27A`) | – | `MagicFlagsSet` | – |
 | 635 (`$27B`) | – | `MagicFlagsSet` | – |
 | 636 (`$27C`) | – | `MagicFlagsSet` | – |
-| 640 (`$280`) | `code_00A5C2` | – | – |
+| 640 (`$280`) | `ItemWarpGateSub` | – | – |
 | 654 (`$28E`) | – | `text_178776` | – |
 | 655 (`$28F`) | – | `text_178776` | – |
 | 656 (`$290`) | – | `text_178776` | – |

@@ -96,7 +96,7 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$037B` | `after_fade_in` | 1 | number of the thing to do after the fade-in (texts, the end of an arena match), 0 = nothing; the main menu stays closed until then | `code_00C15B`, `code_000FEF` |
 | `$037C` | `save_slot` | 2 | file in use, 0 or 1 | `SaveLoad`, `SaveGame` |
 | `$037E` | `return_point` | 1 | number of the return point used after a defeat | `PlayerReturn` |
-| `$0382` | `gold_to_add` | 2 | gold that is still counted up in the status display | `code_00B52C` |
+| `$0382` | `gold_to_add` | 2 | gold that is still counted up in the status display | `ItemMagicWalletObject` |
 | `$0384` | `object_free_read` | 2 | ring `$7E:8000` of free object slots | `ObjectSpawn` |
 | `$0386` | `object_free_write` | 2 | | `ObjectUnlink` |
 | `$0388` | `object2_free_read` | 2 | the same for the second list | `ObjectSpawnList2` |
@@ -115,10 +115,10 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$039E` | `object2_deleted_count` | 1 | | `MainLoopObjects` |
 | `$039F` | `hp_shown` | 1 | HP the meter was last drawn for | `PlayerAndCompanionsRun`, `HpDraw` |
 | `$03A0` | `vblank_queue_wait` | 1 | set to 1 after a window was sent; goes back to 0 when the display queue has been empty | `VBlankQueueRun`, `ArenaMatchStart` |
-| `$03A1` | `dark_room` | 1 | not 0: layer 2 darkens the room and is moved so that its bright spot follows the Jade of Light | `RoomDarkStart`, `code_028AAD` |
+| `$03A1` | `dark_room` | 1 | not 0: layer 2 darkens the room and is moved so that its bright spot follows the Jade of Light | `RoomDarkStart`, `JadeLightSub` |
 | `$03A2` | `map_random_cells` | 1 | set by load event `$28`: cells of two kinds are changed at random while the map is drawn | `Event28`, `code_08CAFB` |
 | `$03A3` | `fall_cells_on` | 1 | not 0: the player falls on cells with the property `$4B` | `code_006076`, `PlayerFall` |
-| `$03A4` | `floor_trap_on` | 1 | 1 = cells of kind 8 hurt; switched by the commands 4 and 5 of a tile animation, so that the damage follows the picture | `code_08DD89`, `code_0081E9` |
+| `$03A4` | `floor_trap_on` | 1 | 1 = cells of kind 8 hurt; switched by the commands 4 and 5 of a tile animation, so that the damage follows the picture | `code_08DD89`, `PlayerCellUnderTestSub` |
 | `$03A8` | `map_entry_next` | 3 | pointer to the map entry to load | `RoomLoad` |
 | `$03AA` | `map_entry_next_bank` | 1 | bank of `map_entry_next` | `SceneChangeFromRecord` |
 | `$03AB` | `return_point_here` | 1 | return point of this place; saving and staying at an inn use it | `SaveGame`, `TextFn08InnArcs` |
@@ -140,7 +140,7 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$03CD` | `coldata_shadow` | 1 | | `MainLoop` |
 | `$03CE` | `shop_list` | 3 | pointer to the shop's list | `ShopListBuild` |
 | `$03D0` | `shop_list_bank` | 1 | bank of `shop_list` | `ShopListBuild` |
-| `$03D1` | `list_count` | 1 | lines in the list that is shown | `ShopListBuild`, `code_00A5C2` |
+| `$03D1` | `list_count` | 1 | lines in the list that is shown | `ShopListBuild`, `ItemWarpGateSub` |
 | `$03D2` | `person_list_length` | 1 | bytes in the movement list of a person at `$7E:8058` | `TextFn59PersonListNew` |
 | `$03D3` | `player_list_length` | 1 | bytes in the movement list of the player at `$7E:8078` | `TextFn66PlayerListNew` |
 | `$03D4` | `text_pointer` | 3 | next character of the text | `TextStep` |

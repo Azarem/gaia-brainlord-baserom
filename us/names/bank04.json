@@ -3,14 +3,22 @@
     "294954": "SoundCallEnd",
     "294961": "sound_call_table_048031",
     "295268": "SoundSongSetFind",
+    "295320": "SoundSongSetFindSub",
     "295384": "SoundSendBlock",
+    "295432": "SoundSendBlockSub",
     "295569": "SoundSetSend",
     "295609": "SoundPackageFind",
     "295688": "SoundSetRead",
+    "295705": "SoundSetReadSub",
     "295958": "SoundDriverSend",
+    "296002": "SoundDriverSendSub",
     "296166": "SoundSendWait",
     "296213": "SoundSendInstruments",
+    "296368": "SoundSendInstrumentsSub",
     "296473": "SoundSendSamples",
+    "296558": "SoundSendSamplesSub",
     "296710": "SoundSendEffects",
-    "296969": "SoundSendSongs"
+    "296967": "SoundSendEffectsSub",
+    "296969": "SoundSendSongs",
+    "297226": "SoundSendSongsSub"
 }

@@ -3,14 +3,22 @@
     "SoundCall": "Entry of the upload code, function number in A.",
     "SoundCallEnd": "Takes the registers back.",
     "SoundDriverSend": "Sends the driver with the protocol of the sound chip's boot ROM.",
+    "SoundDriverSendSub": "Called only by SoundDriverSend.",
     "SoundPackageFind": "The six section pointers of the package.",
     "SoundSendBlock": "$68 bytes from $64 to the sound chip, 2 bytes per step; goes on in the next bank half.",
+    "SoundSendBlockSub": "Called only by SoundSendBlock.",
     "SoundSendEffects": "Sends the effects of the set, a pointer table first.",
+    "SoundSendEffectsSub": "Called only by SoundSendEffects.",
     "SoundSendInstruments": "Sends the instruments of the set and notes the samples they use.",
+    "SoundSendInstrumentsSub": "Called only by SoundSendInstruments.",
     "SoundSendSamples": "Sends the sample directory, then each sample the instruments use once.",
+    "SoundSendSamplesSub": "Called only by SoundSendSamples.",
     "SoundSendSongs": "Sends the songs of the set, a pointer table first.",
+    "SoundSendSongsSub": "Called only by SoundSendSongs.",
     "SoundSendWait": "Waits for the sound chip, then sends a command.",
     "SoundSetRead": "Pointers and counts of the three lists of set $1A.",
+    "SoundSetReadSub": "Called only by SoundSetRead.",
     "SoundSetSend": "Sends set $1A: instruments, samples, effects, songs and their number tables.",
-    "SoundSongSetFind": "Song A: carry clear = the loaded set has it or none has; carry set = set $1A has it and must be sent."
+    "SoundSongSetFind": "Song A: carry clear = the loaded set has it or none has; carry set = set $1A has it and must be sent.",
+    "SoundSongSetFindSub": "Called only by SoundSongSetFind."
 }

@@ -1,5 +1,6 @@
 {
     "JadeMoveStep": "Movement of a jade around the player.",
+    "JadeMoveSub": "Called only by JadeMoveStep.",
     "JadePathStep": "Next step of its path.",
     "JadeReact": "Calls the reaction of the jade by its number.",
     "JadeReactBoth": "Calls JadeReact for both jade objects ($0A00, $0A80).",

@@ -9,7 +9,7 @@
                 "anim_def_000162": { "start": 354, "end": 359, "type": "anim_def" },
                 "anim_def_000167": { "start": 359, "end": 364, "type": "anim_def" },
                 "words_00016C": { "start": 364, "end": 366, "type": "Word" },
-                "code_00016E": { "start": 366, "end": 1420, "type": "Code" },
+                "TitleSeqAttractDemoSub2": { "start": 366, "end": 1420, "type": "Code" },
                 "binary_00058C": { "start": 1420, "end": 1422, "type": "Binary" },
                 "words_00058E": { "start": 1422, "end": 1456, "type": "Word" },
                 "code_0005B0": { "start": 1456, "end": 3053, "type": "Code" },
@@ -30,7 +30,7 @@
         "fades_and_vblank_queue": {
             "movable": true,
             "parts": {
-                "code_00BCEF": { "start": 48367, "end": 49424, "type": "Code" }
+                "ObjectListsResetStep": { "start": 48367, "end": 49424, "type": "Code" }
             }
         },
         "object_lists": {
@@ -119,7 +119,7 @@
                 "words_01C74A": { "start": 116554, "end": 116586, "type": "Word" },
                 "AnimStartNoUpload": { "start": 116586, "end": 116794, "type": "Code" },
                 "binary_01C83A": { "start": 116794, "end": 116795, "type": "Binary" },
-                "code_01C83B": { "start": 116795, "end": 120649, "type": "Code" }
+                "MainLoopObjectsSub2": { "start": 116795, "end": 120649, "type": "Code" }
             }
         },
         "vram_dma": {
@@ -147,7 +147,7 @@
         "status_display": {
             "movable": true,
             "parts": {
-                "code_02982F": { "start": 170031, "end": 171132, "type": "Code" },
+                "ArenaMatchStartSub2": { "start": 170031, "end": 171132, "type": "Code" },
                 "bytes_029C7C": { "start": 171132, "end": 171214, "type": "Byte" },
                 "MagicBarDraw": { "start": 171214, "end": 172159, "type": "Code" }
             }
@@ -162,7 +162,7 @@
                 "words_02AE1F": { "start": 175647, "end": 175655, "type": "Word" },
                 "code_table_02AE27": { "start": 175655, "end": 175663, "type": "&Code" },
                 "words_02AE2F": { "start": 175663, "end": 175711, "type": "Word" },
-                "code_02AE5F": { "start": 175711, "end": 177381, "type": "Code" },
+                "ArenaStakeDrawSub": { "start": 175711, "end": 177381, "type": "Code" },
                 "dialogue_box_tiles_02B4E5": { "start": 177381, "end": 177941, "type": "Word" }
             }
         },
@@ -190,7 +190,7 @@
                 "decimal_digits_02E2F4": { "start": 189172, "end": 189236, "type": "Byte" },
                 "decimal_digits_02E334": { "start": 189236, "end": 189300, "type": "Byte" },
                 "decimal_digits_02E374": { "start": 189300, "end": 189364, "type": "Byte" },
-                "code_02E3B4": { "start": 189364, "end": 189391, "type": "Code" }
+                "TitleSeqToDemoSub": { "start": 189364, "end": 189391, "type": "Code" }
             }
         },
         "new_game_and_flags": {
@@ -203,7 +203,7 @@
             "movable": true,
             "parts": {
                 "words_02FD3F": { "start": 195903, "end": 195995, "type": "Word" },
-                "code_02FD9B": { "start": 195995, "end": 196218, "type": "Code" }
+                "emulation_reset_00F7FASub": { "start": 195995, "end": 196218, "type": "Code" }
             }
         },
         "sound_upload": {
@@ -382,7 +382,7 @@
         "menu_windows": {
             "movable": true,
             "parts": {
-                "code_02B715": { "start": 177941, "end": 179189, "type": "Code" },
+                "MenuStatusWindowSub": { "start": 177941, "end": 179189, "type": "Code" },
                 "window_copies_02BBF5": { "start": 179189, "end": 179259, "type": "window_copy" },
                 "code_02BC3B": { "start": 179259, "end": 179868, "type": "Code" },
                 "icon_gfx_table_02BE9C": { "start": 179868, "end": 179892, "type": "@Binary" },
@@ -612,7 +612,7 @@
                 "code_table_00A552": { "start": 42322, "end": 42325, "type": "@Code" },
                 "code_00A555": { "start": 42325, "end": 43773, "type": "Code" },
                 "code_table_00AAFD": { "start": 43773, "end": 43776, "type": "@Code" },
-                "code_00AB00": { "start": 43776, "end": 43914, "type": "Code" },
+                "ItemDebugWarpGateSub": { "start": 43776, "end": 43914, "type": "Code" },
                 "frame_def_00AB8A": { "start": 43914, "end": 44095, "type": "frame_def" },
                 "anim_def_00AC3F": { "start": 44095, "end": 44176, "type": "anim_def" },
                 "frame_def_00AC90": { "start": 44176, "end": 44220, "type": "frame_def" },
@@ -683,7 +683,7 @@
                 "anim_def_031105": { "start": 200965, "end": 201372, "type": "anim_def" },
                 "JadeAnger2": { "start": 201372, "end": 201481, "type": "Code" },
                 "pointer_table_031309": { "start": 201481, "end": 201577, "type": "@anim_def" },
-                "code_031369": { "start": 201577, "end": 202253, "type": "Code" },
+                "JadeAngerWaitStep": { "start": 201577, "end": 202253, "type": "Code" },
                 "box_03160D": { "start": 202253, "end": 202261, "type": "box" },
                 "box_031615": { "start": 202261, "end": 202269, "type": "box" },
                 "box_03161D": { "start": 202269, "end": 202277, "type": "box" },
@@ -696,7 +696,7 @@
                 "box_031923": { "start": 203043, "end": 203051, "type": "box" },
                 "JadeDeceased": { "start": 203051, "end": 203224, "type": "Code" },
                 "words_0319D8": { "start": 203224, "end": 203244, "type": "Word" },
-                "code_0319EC": { "start": 203244, "end": 203531, "type": "Code" },
+                "JadeLightSub2": { "start": 203244, "end": 203531, "type": "Code" },
                 "box_031B0B": { "start": 203531, "end": 203539, "type": "box" },
                 "box_031B13": { "start": 203539, "end": 203547, "type": "box" },
                 "speeds_031B1B": { "start": 203547, "end": 203553, "type": "&speed_table$D4" },
@@ -1669,7 +1669,7 @@
                 "TriggerFindAt": { "start": 161683, "end": 162116, "type": "Code" },
                 "frame_def_027944": { "start": 162116, "end": 162319, "type": "frame_def" },
                 "anim_def_027A0F": { "start": 162319, "end": 162352, "type": "anim_def" },
-                "code_027A30": { "start": 162352, "end": 162752, "type": "Code" },
+                "DoorCheckObject": { "start": 162352, "end": 162752, "type": "Code" },
                 "bytes_027BC0": { "start": 162752, "end": 162756, "type": "Byte" },
                 "Trigger02Text": { "start": 162756, "end": 163839, "type": "Code" },
                 "binary_027FFF": { "start": 163839, "end": 163840, "type": "Binary" }
@@ -1743,7 +1743,7 @@
                 "anim_def_1439C2": { "start": 1325506, "end": 1325511, "type": "anim_def" },
                 "Event07": { "start": 1325511, "end": 1325537, "type": "Code" },
                 "object_looks_1439E1": { "start": 1325537, "end": 1325586, "type": "object_look" },
-                "code_143A12": { "start": 1325586, "end": 1326266, "type": "Code" },
+                "Event07Object": { "start": 1325586, "end": 1326266, "type": "Code" },
                 "words_143CBA": { "start": 1326266, "end": 1326268, "type": "Word" },
                 "words_143CBC": { "start": 1326268, "end": 1326282, "type": "Word" },
                 "words_143CCA": { "start": 1326282, "end": 1326298, "type": "Word" },
@@ -2457,7 +2457,7 @@
                 "box_146470": { "start": 1336432, "end": 1336440, "type": "box" },
                 "Event17GfxShare": { "start": 1336440, "end": 1336856, "type": "Code" },
                 "bytes_146618": { "start": 1336856, "end": 1336898, "type": "Byte" },
-                "code_146642": { "start": 1336898, "end": 1337034, "type": "Code" },
+                "ArenaMatchStartSub": { "start": 1336898, "end": 1337034, "type": "Code" },
                 "pointer_table_1466CA": { "start": 1337034, "end": 1337082, "type": "@anim_def" }
             }
         }

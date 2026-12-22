@@ -49,7 +49,7 @@ Engine: boot, scenes, object lists, palettes, video, sound, text
 | `$C8:C000` | 2141 | `scene_loading` | yes |  | loads a room or a Mode 7 picture |
 | `$C8:C85D` | 2767 | `map_scroll` | yes |  | camera and map drawing |
 | `$C8:D32C` | 2956 | `map_tile_effects` | yes |  | animated tiles and later map changes |
-| `$D0:0000` | 2139 | `staff_roll_texts` | yes | cutscene_house | the staff roll, read by code_01B342 of load event 3A |
+| `$D0:0000` | 2139 | `staff_roll_texts` | yes | cutscene_house | the staff roll, read by Event3AStaffRollObject2 of load event 3A |
 | `$D4:0000` | 1710 | `save_data` | yes |  | save slots, checks, copies |
 | `$D4:1315` | 543 | `return_points` | yes |  | return point after a load, warp |
 
