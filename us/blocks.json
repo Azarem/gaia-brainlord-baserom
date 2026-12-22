@@ -99,7 +99,7 @@
                 "code_01BBA9": { "start": 113577, "end": 114132, "type": "Code" },
                 "frame_def_01BDD4": { "start": 114132, "end": 114213, "type": "frame_def" },
                 "anim_def_01BE25": { "start": 114213, "end": 114218, "type": "anim_def" },
-                "code_01BE2A": { "start": 114218, "end": 114326, "type": "Code" }
+                "Event3AObjectsGfxShare": { "start": 114218, "end": 114326, "type": "Code" }
             }
         },
         "palettes": {
@@ -267,7 +267,7 @@
                 "SaveSlotsUsed": { "start": 1311544, "end": 1311835, "type": "Code" },
                 "words_14045B": { "start": 1311835, "end": 1311837, "type": "Word" },
                 "words_14045D": { "start": 1311837, "end": 1311841, "type": "Word" },
-                "code_140461": { "start": 1311841, "end": 1312320, "type": "Code" },
+                "SaveSlotInput2": { "start": 1311841, "end": 1312320, "type": "Code" },
                 "menu_140640": { "start": 1312320, "end": 1312327, "type": "menu_1" },
                 "menu_140647": { "start": 1312327, "end": 1312337, "type": "menu_2" },
                 "windows_140651": { "start": 1312337, "end": 1312357, "type": "window" },
@@ -374,7 +374,7 @@
         "name_entry": {
             "movable": true,
             "parts": {
-                "code_024C4E": { "start": 150606, "end": 151819, "type": "Code" },
+                "NameEntryTextStart": { "start": 150606, "end": 151819, "type": "Code" },
                 "words_02510B": { "start": 151819, "end": 151899, "type": "Word" },
                 "menu_02515B": { "start": 151899, "end": 151918, "type": "menu_5" }
             }
@@ -600,7 +600,7 @@
                 "code_pair_009D4A": { "start": 40266, "end": 40272, "type": "@Code" },
                 "code_pair_009D50": { "start": 40272, "end": 40278, "type": "@Code" },
                 "box_009D56": { "start": 40278, "end": 40454, "type": "box" },
-                "code_009E06": { "start": 40454, "end": 41432, "type": "Code" },
+                "ItemUseTextEndLeave4": { "start": 40454, "end": 41432, "type": "Code" },
                 "item_use_table_00A1D8": { "start": 41432, "end": 41816, "type": "@Code" },
                 "ItemUseNothing": { "start": 41816, "end": 42056, "type": "Code" }
             }
@@ -1666,7 +1666,7 @@
         },
         "triggers": {
             "parts": {
-                "code_027793": { "start": 161683, "end": 162116, "type": "Code" },
+                "TriggerFindAt": { "start": 161683, "end": 162116, "type": "Code" },
                 "frame_def_027944": { "start": 162116, "end": 162319, "type": "frame_def" },
                 "anim_def_027A0F": { "start": 162319, "end": 162352, "type": "anim_def" },
                 "code_027A30": { "start": 162352, "end": 162752, "type": "Code" },
@@ -1729,7 +1729,7 @@
         "events_07_31": {
             "movable": true,
             "parts": {
-                "code_1437EA": { "start": 1325034, "end": 1325072, "type": "Code" },
+                "Events0731Vanish": { "start": 1325034, "end": 1325072, "type": "Code" },
                 "frame_def_143810": { "start": 1325072, "end": 1325113, "type": "frame_def" },
                 "anim_def_143839": { "start": 1325113, "end": 1325118, "type": "anim_def" },
                 "Event31": { "start": 1325118, "end": 1325347, "type": "Code" },
@@ -2087,7 +2087,7 @@
                 "Event27": { "start": 1334070, "end": 1334392, "type": "Code" },
                 "frame_def_145C78": { "start": 1334392, "end": 1334461, "type": "frame_def" },
                 "anim_def_145CBD": { "start": 1334461, "end": 1334478, "type": "anim_def" },
-                "code_145CCE": { "start": 1334478, "end": 1334789, "type": "Code" },
+                "Event27GfxShare": { "start": 1334478, "end": 1334789, "type": "Code" },
                 "box_145E05": { "start": 1334789, "end": 1334797, "type": "box" },
                 "words_145E0D": { "start": 1334797, "end": 1334833, "type": "Word" }
             }
@@ -2455,7 +2455,7 @@
             "parts": {
                 "Event17": { "start": 1336346, "end": 1336432, "type": "Code" },
                 "box_146470": { "start": 1336432, "end": 1336440, "type": "box" },
-                "code_146478": { "start": 1336440, "end": 1336856, "type": "Code" },
+                "Event17GfxShare": { "start": 1336440, "end": 1336856, "type": "Code" },
                 "bytes_146618": { "start": 1336856, "end": 1336898, "type": "Byte" },
                 "code_146642": { "start": 1336898, "end": 1337034, "type": "Code" },
                 "pointer_table_1466CA": { "start": 1337034, "end": 1337082, "type": "@anim_def" }
@@ -2687,7 +2687,7 @@
         "menu_texts_b": {
             "movable": true,
             "parts": {
-                "text_120527": { "start": 1180967, "end": 1181869, "type": "Text!" }
+                "word_status": { "start": 1180967, "end": 1181869, "type": "Text!" }
             }
         },
         "dialogue_a": {

@@ -55,7 +55,7 @@ Names the game stores without dictionary words (characters, fairies, places, are
 |---|---|
 | `$D7:0000`–`$D7:FAC9` | dialogue, signs, books, shop and inn texts |
 | `$C6:660F`–`$C6:7102` | the last dialogues, messages of the menus and of items |
-| `$D2:0527`–`$D2:08AC` | menu texts, then the words of the dictionary |
+| `$D2:0527`–`$D2:08AC` | menu texts (labels `word_…`, `ask_…` by their content), then the words of the dictionary |
 | `$D2:030D` and on, and the item texts | names and descriptions ([items.md](items.md)) |
 
 The ranges of dialogue and menus hold nothing but texts, one after the other. `scripts/analysis/find-texts.mjs` cuts them up and lists what points at each text (`--list`). The text at `$D7:7F27` crosses a 32 KB page and is therefore written as two parts, `text_177F27` and `text_178000`.
