@@ -15,13 +15,13 @@
     "AnimDrawNoUpload": "As AnimDraw, without uploads.",
     "AnimDrawNoUploadSub": "Called only by AnimDrawNoUpload.",
     "AnimDrawPieces": "The drawing part of AnimDraw.",
-    "AnimDrawPiecesSub": "Called only by AnimDrawPieces.",
     "AnimDrawSub": "Called only by AnimDraw.",
     "AnimStart": "Starts the animation at [$82] (+$08, +$0B-$0D) and queues its first sprite sheet; carry set = two sheets queued already, nothing done.",
     "AnimStartNoUpload": "As AnimStart, without the sprite sheet upload.",
+    "AnimTimeStep": "Counts down the frame time ($FE holds the frame) and clears the new frame and end flags.",
     "ClearVramDmaQueue": "Zeroes both queues and both counts.",
     "ColorFade": "Moves one color one step toward the new one.",
-    "ColorFadeSub": "Called only by ColorFade.",
+    "ColorFadeComponent": "Steps one color component toward its target.",
     "CommitVramDmaQueue": "Copies the staging queue $0300-$0317 to $0318-$032F, $CF -> $D0; skipped while $0394 or $0396 is set.",
     "DebugFlagToggle": "Clears the flag debug_flag if it is set, sets it if it is clear.",
     "DebugMenu": "Debug menu with the pages Warp, Escape, Flag, Items, Level, Slow, Time, Set, Task, Sound and Memory. It stands behind a line of the main menu.",
@@ -87,7 +87,6 @@
     "DebugWarp": "Enters the map entry with the number $01C6 of warp_list_01F021.",
     "DmaCgramBuffer": "DMA ch4: $7E:2800, $200 bytes -> CGRAM from colour 0.",
     "DmaVramQueueEntry": "One $400-byte DMA: VRAM word address $0318,Y, source long $0328,Y.",
-    "emulation_reset_00F7FASub5": "Called only by emulation_reset_00F7FA.",
     "Event3AObjectsGfxShare": "Loads its sprite sheet, or deletes itself when there is no room.",
     "Event3AObjectsStep1": "Handler step; set by code_01BBA9.",
     "Event3AObjectsStep2": "Handler step; set by code_01BCF7.",
@@ -172,5 +171,6 @@
     "UploadTileBlock": "Sends the block of $0330-$033A.",
     "VramFillColumn": "Value $72, $76 rows down from address $74.",
     "VramFillX": "Value $72, $76 times from address $74.",
-    "VramFillY": "Value $72, Y times from address $74."
+    "VramFillY": "Value $72, Y times from address $74.",
+    "Wram2000Fill": "Fills $7E:2000-$7E:21FF from binary_01C83A by DMA."
 }
