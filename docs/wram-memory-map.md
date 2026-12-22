@@ -41,6 +41,9 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$00B3` | `cell_props_ptr` | 3 | cell properties of the room | `PlayerPushCell` |
 | `$00BC` | `buffer_7f_ptr` | 3 | bank `$7F` buffer (cell map; also the stack of the flood fill) | `emulation_reset_00F7FA`, `ShowConnectedFill` |
 | `$00C5` | `object_running` | 2 | slot of the object that is running | `MainLoopObjects` |
+| `$00C7` | `sprite_buffer_full` | 1 | bit 7 set: the sprite buffer is full, nothing more is drawn this frame | `AnimDraw`, `AnimDrawBufferFull` |
+| `$00C8` | `sprite_buffer_full_prev` | 1 | sprite_buffer_full of the frame before | `code_01DAD4` |
+| `$00CC` | `sprite_buffer_ptr` | 3 | where the next sprite goes in the sprite buffer (`$7E:2480` at the start of a frame) | `SpriteLayerListInit`, `AnimDraw` |
 | `$00CF` | `sheets_queued` | 1 | sprite sheets queued for upload in this frame, at most 2 | `AnimStart`, `SpriteUploadFull` |
 | `$0120` | `sprite_palette_ids` | 1 | 6 places of 2 bytes: palette id, then its number of users | `SpritePaletteAlloc` |
 | `$0121` | `sprite_palette_users` | 1 |  | `SpritePaletteAlloc`, `SpritePaletteFree` |
@@ -223,6 +226,7 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$0F0B` | `obj_anim_steps` | 1 | object +`$0B`: step count of the animation | `sprite_animation` |
 | `$0F0C` | `obj_anim_step` | 1 | object +`$0C`: step of the animation | `sprite_animation` |
 | `$0F0D` | `obj_anim_time` | 1 | object +`$0D`: time left of the step | `sprite_animation` |
+| `$0F0E` | `obj_oam_attr` | 1 | object +`$0E`: bits added to the sprite attribute byte; `$30` = priority 3, `$20` = priority 2 | `AnimDraw` |
 | `$0F0F` | `obj_hit_timer` | 1 | object +`$0F`: time during which it cannot be hit | `HitPlayer` |
 | `$0F10` | `obj_screen_x` | 2 | object +`$10`: position on the screen | `ObjectToScreen` |
 | `$0F12` | `obj_sort_y` | 2 | object +`$12`: the line that decides what is in front | `ObjectToScreen` |
