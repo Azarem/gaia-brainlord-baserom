@@ -64,19 +64,19 @@ The numbers without a row are "text seen once" flags or not worked out; the part
 <!-- generated -->
 ## Every fixed number
 
-Made by `scripts/analysis/event-flags.mjs`; 201 numbers. Numbers that the code computes (the ranges above) are not listed one by one.
+Made by `scripts/analysis/event-flags.mjs`; 183 numbers. Numbers that the code computes (the ranges above) are not listed one by one.
 
 | Flag | Set by | Cleared by | Tested by |
 |---|---|---|---|
-| 0 (`$000`) | `TextYesNo` | – | `text_1700C0`, `text_170125`, `text_17059E`, `text_1705D9` and 99 more |
+| 0 (`$000`) | `TextYesNo` | – | `text_1700C0`, `text_170125`, `text_17059E`, `text_1705D9` and 48 more |
 | 1 (`$001`) | – | `BaseFlagsSet` | `shop_list_0183C2`, `shop_list_018402`, `shop_list_018442`, `shop_list_018482` and 11 more |
 | 2 (`$002`) | `BaseFlagsSet` | – | `shop_list_0183C2`, `shop_list_018402`, `shop_list_018442`, `shop_list_018482` and 67 more |
-| 3 (`$003`) | `text_170263`, `text_17029F`, `text_1702D7`, `text_170326` and 3 more | `text_1707B5`, `text_170C0E`, `text_170C95` | `code_02238D`, `text_1704E4`, `text_170517`, `text_17053F` and 16 more |
-| 4 (`$004`) | `text_171462`, `text_171527`, `text_06687F` | – | `text_171434`, `text_1715F4` |
-| 5 (`$005`) | `text_171434`, `text_171462`, `text_171527`, `text_0668CE` | `text_171759` | `text_172AAB`, `text_172BB4`, `text_172C41`, `text_172C6F` and 3 more |
-| 6 (`$006`) | `text_17841B`, `text_17DFB2`, `text_17F381`, `code_1496B2` | `RoomLoad` | `text_1767E7`, `code_149765`, `code_14DB73` |
+| 3 (`$003`) | `text_170263`, `text_17029F`, `text_1702D7`, `text_170326` and 2 more | `text_1707B5`, `text_170C0E`, `text_170C95` | `code_02238D`, `text_1704E4`, `text_170517`, `text_17053F` and 16 more |
+| 4 (`$004`) | `text_171462`, `text_171527` | – | `text_171434`, `text_1715F4` |
+| 5 (`$005`) | `text_171434`, `text_171462`, `text_171527` | `text_171759` | `text_06700B`, `text_06702D` |
+| 6 (`$006`) | `text_17DFB2`, `text_17F381`, `code_1496B2` | `RoomLoad` | `text_1767E7`, `code_149765`, `code_14DB73` |
 | 8 (`$008`) | `IllnessFlagsSet` | `IllnessFlagsSet` | – |
-| 9 (`$009`) | `IllnessFlagsSet` | `IllnessFlagsSet` | `text_174847` |
+| 9 (`$009`) | `IllnessFlagsSet` | `IllnessFlagsSet` | – |
 | 10 (`$00A`) | `text_171FC9` | – | `text_171F4C` |
 | 11 (`$00B`) | `code_03C2DC` | – | `event_list_051A58`, `text_170C95`, `text_173943`, `text_173A36` and 9 more |
 | 12 (`$00C`) | `text_1744F9` | `text_174609` | `text_173230`, `text_174442` |
@@ -85,7 +85,7 @@ Made by `scripts/analysis/event-flags.mjs`; 201 numbers. Numbers that the code c
 | 15 (`$00F`) | `text_17687E` | – | `text_17687E` |
 | 16 (`$010`) | `text_174801` | – | `text_170214`, `text_1746B7`, `text_1749A7`, `text_174E09` |
 | 17 (`$011`) | `text_1746B7` | – | `text_174C1F`, `text_174C73` |
-| 18 (`$012`) | `text_17627F` | – | `text_1722C9`, `text_173384`, `text_1733F2`, `text_17636C` |
+| 18 (`$012`) | `text_17627F` | – | `text_17636C` |
 | 19 (`$013`) | – | – | `text_172EC1`, `text_1746B7`, `text_174CCC` |
 | 20 (`$014`) | `event_list_051374` | – | `text_17241B`, `text_17245B`, `text_172473`, `text_1725B8` and 2 more |
 | 21 (`$015`) | `text_177823` | – | `text_177512`, `text_1777AC`, `text_177803`, `text_177823` |
@@ -93,7 +93,6 @@ Made by `scripts/analysis/event-flags.mjs`; 201 numbers. Numbers that the code c
 | 23 (`$017`) | `text_17E129` | – | `text_17BF59`, `text_17DFED`, `SpawnType3B` |
 | 24 (`$018`) | `code_149765` | – | `event_list_0534DE`, `text_171071`, `text_172EC1`, `text_1736E3` and 23 more |
 | 25 (`$019`) | `text_1742A4` | – | `text_17405D`, `text_177A19` |
-| 26 (`$01A`) | – | – | `text_17241B` |
 | 27 (`$01B`) | `text_170F8C` | `text_170F7B` | – |
 | 28 (`$01C`) | `text_170F8C` | – | `text_170F8C` |
 | 29 (`$01D`) | `text_1715F4` | – | `text_1715F4` |
@@ -101,22 +100,22 @@ Made by `scripts/analysis/event-flags.mjs`; 201 numbers. Numbers that the code c
 | 31 (`$01F`) | `text_1742A4`, `code_1490DF` | `text_172E5E`, `text_177AFB` | `text_1729BF`, `text_172A31` |
 | 32 (`$020`) | `text_171AF6`, `text_1742A4` | `text_177AFB` | `text_172E52`, `text_172E5E` |
 | 33 (`$021`) | `text_17BE28` | `text_1742A4` | `shop_list_0188C2`, `shop_list_018902`, `text_171071`, `text_174CCC` and 3 more |
-| 34 (`$022`) | – | `PlayerDie` | `code_025186`, `code_025202`, `code_025B10`, `code_025C53` and 1 more |
+| 34 (`$022`) | – | `PlayerDie` | `code_025186`, `code_025202`, `ArenaMatchEnd`, `code_025C53` and 1 more |
 | 35 (`$023`) | `text_17DDE0` | – | `text_17DDE0` |
 | 36 (`$024`) | `text_171AF6`, `text_17AFAB` | `text_1742A4` | `text_179259`, `text_17AC6A`, `text_17AF4A`, `text_17AF75` |
 | 37 (`$025`) | `text_171AF6` | `text_1742A4` | `text_17AC12`, `text_17ACFD`, `text_17ADFD`, `text_17AF75` |
 | 38 (`$026`) | `text_17AB64` | `text_17AB91` | `text_17AC95`, `text_17AF75` |
 | 39 (`$027`) | `text_17DED6` | – | `text_17DED6` |
 | 40 (`$028`) | `text_171AF6`, `text_17BE28` | `text_1742A4` | `text_17B1CC` |
-| 41 (`$029`) | `text_171AF6`, `text_17B2E5` | `text_1742A4` | `text_171F4C`, `text_171FC9`, `text_1720AC`, `text_172273` and 3 more |
-| 42 (`$02A`) | `text_171AF6`, `text_17BD01` | `text_1742A4` | `text_171FC9`, `text_1720DB`, `text_1722C9`, `text_17BD01` |
-| 43 (`$02B`) | `text_17DB13` | `text_17DF5F` | `text_171FC9`, `text_17211A`, `text_172229`, `text_1722C9` and 1 more |
-| 44 (`$02C`) | `text_17DBE2` | `text_17DF5F` | `text_171FC9`, `text_17206F`, `text_1720AC`, `text_1722C9` and 1 more |
+| 41 (`$029`) | `text_171AF6`, `text_17B2E5` | `text_1742A4` | `text_17B222`, `text_17BB70` |
+| 42 (`$02A`) | `text_171AF6`, `text_17BD01` | `text_1742A4` | `text_17BD01` |
+| 43 (`$02B`) | `text_17DB13` | `text_17DF5F` | `text_17DBAB` |
+| 44 (`$02C`) | `text_17DBE2` | `text_17DF5F` | `text_17DB13` |
 | 45 (`$02D`) | `text_17DB68` | `text_17DF5F` | `text_17DBAB` |
 | 46 (`$02E`) | `text_17DC1B` | `text_17DF5F` | `text_17DB13` |
 | 47 (`$02F`) | `text_17DB81` | `text_17DF5F` | `text_17DB13`, `text_17DBAB` |
 | 48 (`$030`) | `text_170214`, `text_17029F`, `text_174E09` | – | `text_170263`, `text_173C98` |
-| 49 (`$031`) | `event_list_051EDB`, `event_list_051F05` | – | `text_170C51`, `text_170C95`, `text_173943`, `text_177AFB` |
+| 49 (`$031`) | `event_list_051EDB`, `event_list_051F05` | – | `text_170C51`, `text_170C95`, `text_173943` |
 | 50 (`$032`) | `text_17B132` | – | `text_17B1CC`, `text_17B1FA`, `text_17BD01` |
 | 51 (`$033`) | `text_173D0C` | – | `text_173A66`, `text_173C98`, `text_173D94`, `text_1751CC` |
 | 52 (`$034`) | `text_173D0C` | `text_173D21` | `text_173AEA`, `text_173D21` |
@@ -124,11 +123,11 @@ Made by `scripts/analysis/event-flags.mjs`; 201 numbers. Numbers that the code c
 | 54 (`$036`) | `text_173E87` | `text_173B4E` | `text_173AFA`, `text_173B4E`, `text_174E09`, `text_174F26` |
 | 55 (`$037`) | `text_173B4E` | `text_173474` | `text_1733A9`, `text_173E32` |
 | 56 (`$038`) | `text_173474` | `text_173C2C`, `text_173C50` | `text_1733A9`, `text_173C2C`, `text_173C50`, `text_173E32` and 1 more |
-| 57 (`$039`) | `text_173C2C`, `text_173C50`, `text_17841B` | – | `text_1733A9`, `text_173BAC`, `text_173BCF`, `text_173E32` and 1 more |
+| 57 (`$039`) | `text_173C2C`, `text_173C50` | – | `text_1733A9`, `text_173BAC`, `text_173BCF`, `text_173E32` and 1 more |
 | 58 (`$03A`) | `text_1753BE` | – | `text_1734E3`, `text_1736E3`, `text_1753BE` |
 | 59 (`$03B`) | `text_17353F` | `text_175644`, `text_175768`, `text_175D60` | `text_17405D`, `text_175644` |
 | 61 (`$03D`) | `text_17477F`, `text_1753BE`, `text_1765C0` | – | `text_173906` |
-| 62 (`$03E`) | `text_17353F` | – | `text_1734E3`, `text_177823` |
+| 62 (`$03E`) | `text_17353F` | – | `text_1734E3` |
 | 63 (`$03F`) | `text_175644` | – | `text_1751CC`, `text_1753BE`, `text_175559`, `text_1755DC` and 1 more |
 | 64 (`$040`) | `text_17477F`, `text_175644`, `text_1765C0` | `text_17E129` | `text_175BE0` |
 | 65 (`$041`) | `text_17847C` | `text_17E129` | – |
@@ -150,7 +149,7 @@ Made by `scripts/analysis/event-flags.mjs`; 201 numbers. Numbers that the code c
 | 81 (`$051`) | `text_17F0AD` | – | `event_list_0548F7`, `event_list_054D57`, `event_list_054D81`, `event_list_054E1B` and 43 more |
 | 82 (`$052`) | `text_17F0AD` | `text_178D85` | `text_178D85`, `text_178E33`, `text_178E62`, `text_178EBD` |
 | 83 (`$053`) | `text_17D389` | `text_17130D` | `text_1712A9`, `text_1712EE`, `text_17136E`, `text_171387` and 9 more |
-| 84 (`$054`) | `text_170C95` | `text_1707B5`, `text_170C0E` | `text_170806`, `text_17083B`, `text_17086A`, `text_1708A1` and 17 more |
+| 84 (`$054`) | `text_170C95` | `text_1707B5`, `text_170C0E` | `text_170806`, `text_17083B`, `text_17086A`, `text_1708A1` and 16 more |
 | 85 (`$055`) | `text_17F757` | – | `text_17F757`, `text_17F972`, `text_17FA2B` |
 | 86 (`$056`) | `text_17DDE0` | `text_17DCD9`, `text_17EAE5` | `text_17DCD9` |
 | 87 (`$057`) | `text_17DDE0` | `text_17DD16` | `text_17DD16` |
@@ -159,32 +158,32 @@ Made by `scripts/analysis/event-flags.mjs`; 201 numbers. Numbers that the code c
 | 90 (`$05A`) | `text_17EAE5` | – | `text_177BCF`, `text_177C95`, `text_177D04`, `text_179153` and 4 more |
 | 91 (`$05B`) | `text_177DE1`, `text_17E129`, `text_17F0AD` | `text_177E9D`, `text_178776`, `text_178D85` | `event_list_054D81` |
 | 92 (`$05C`) | `text_17E4BF` | – | `text_17E4BF` |
-| 93 (`$05D`) | `text_177A19`, `text_17E4BF`, `text_17E543` | `text_17E687` | `text_170092`, `text_1700C0`, `text_1700E5`, `text_170106` and 7 more |
-| 94 (`$05E`) | `text_17E770` | – | `text_178000`, `text_17817B`, `text_178322`, `text_178381` and 4 more |
-| 95 (`$05F`) | `text_17E7D3` | – | `text_178000`, `text_17810C`, `text_1781EA`, `text_17824F` and 3 more |
-| 96 (`$060`) | `text_176C06` | – | `text_17627F`, `text_17636C`, `text_176C06`, `text_1780A8` and 6 more |
-| 97 (`$061`) | `text_176D3C` | – | `text_17627F`, `text_17636C`, `text_177EDC`, `text_1781EA` and 4 more |
+| 93 (`$05D`) | `text_177A19`, `text_17E4BF`, `text_17E543` | `text_17E687` | `text_170092`, `text_1700C0`, `text_1700E5`, `text_170106` and 6 more |
+| 94 (`$05E`) | `text_17E770` | – | `text_17E770` |
+| 95 (`$05F`) | `text_17E7D3` | – | `text_17E7D3`, `text_17E86F` |
+| 96 (`$060`) | `text_176C06` | – | `text_17627F`, `text_17636C`, `text_176C06` |
+| 97 (`$061`) | `text_176D3C` | – | `text_17627F`, `text_17636C` |
 | 98 (`$062`) | `text_176E78` | `text_176F56`, `text_177052` | `text_176C06` |
 | 99 (`$063`) | `text_176E78` | – | `text_176C06`, `text_176D96` |
 | 100 (`$064`) | `text_176D3C` | `text_176F56`, `text_177052` | `text_176D96` |
 | 101 (`$065`) | `text_176E78` | `text_176F56`, `text_177052` | `text_176ED7`, `text_176FA8` |
 | 102 (`$066`) | `event_list_0548F7` | – | `text_170C0E`, `text_174B79` |
 | 103 (`$067`) | `text_176B35` | – | `text_176AAF` |
-| 104 (`$068`) | `code_14CA2E` | – | `event_list_054244`, `text_17E129`, `text_17E388`, `SpawnBossPlatinumShrine` |
-| 105 (`$069`) | `text_17F0AD` | – | `event_list_0548F7`, `text_17E19F`, `text_17E1D0`, `text_17E388` |
-| 106 (`$06A`) | `text_178D85` | – | `event_list_0548F7`, `text_178858`, `text_178A88`, `text_178B5C` |
+| 104 (`$068`) | `code_14CA2E` | – | `event_list_054244`, `SpawnBossPlatinumShrine` |
+| 105 (`$069`) | `text_17F0AD` | – | `event_list_0548F7` |
+| 106 (`$06A`) | `text_178D85` | – | `event_list_0548F7` |
 | 107 (`$06B`) | `text_17CA0E` | – | `text_17C9B9` |
-| 108 (`$06C`) | `text_17CE0E` | – | `text_1787C2`, `text_17899E`, `text_178B5C`, `text_178BD9` and 1 more |
-| 109 (`$06D`) | `text_17BBEA` | – | `text_17882B`, `text_178977`, `text_178BD9`, `text_17BCA7` |
-| 110 (`$06E`) | `text_172A95` | – | `text_178D85`, `text_178DE0`, `text_178F94`, `text_178FC7` |
-| 111 (`$06F`) | `text_172A95` | – | `text_174A58`, `text_174B79`, `text_178D85`, `text_178EBD` and 2 more |
-| 112 (`$070`) | `text_1742A4` | `text_172A95` | `text_172A95`, `text_17461D`, `text_178D85`, `text_178DE0` and 2 more |
-| 113 (`$071`) | `text_177AFB` | – | `text_172DDE`, `text_177AFB`, `text_178EBD`, `text_1790C4` |
-| 114 (`$072`) | `text_17EAE5`, `text_17EBAA` | – | `text_176DF3`, `text_176E54`, `text_17EBAA` |
-| 115 (`$073`) | `text_17EAE5`, `text_17EC5A` | – | `text_176DF3`, `text_17EC5A` |
+| 108 (`$06C`) | `text_17CE0E` | – | `text_17CDB9` |
+| 109 (`$06D`) | `text_17BBEA` | – | `text_17BCA7` |
+| 110 (`$06E`) | `text_172A95` | – | – |
+| 111 (`$06F`) | `text_172A95` | – | `text_174A58`, `text_174B79` |
+| 112 (`$070`) | `text_1742A4` | `text_172A95` | `text_172A95`, `text_17461D` |
+| 113 (`$071`) | `text_177AFB` | – | `text_172DDE`, `text_177AFB` |
+| 114 (`$072`) | `text_17EAE5`, `text_17EBAA` | – | `text_17EBAA` |
+| 115 (`$073`) | `text_17EAE5`, `text_17EC5A` | – | `text_17EC5A` |
 | 116 (`$074`) | `text_17EAE5`, `text_17ECCA` | – | `text_17ECCA` |
-| 117 (`$075`) | `text_17037D` | `text_170465` | `text_17079A`, `text_176FCA` |
-| 118 (`$076`) | `text_17F82B`, `text_17F903` | – | `text_17E051`, `text_17E087`, `text_17E174`, `text_17E19F` and 1 more |
+| 117 (`$075`) | `text_17037D` | `text_170465` | `text_17079A` |
+| 118 (`$076`) | `text_17F82B`, `text_17F903` | – | – |
 | 119 (`$077`) | `text_0668F1` | – | – |
 | 120 (`$078`) | `text_173474` | `text_173BF3`, `text_173C2C`, `text_173C50` | `text_173BF3` |
 | 121 (`$079`) | `text_1757D9` | – | `text_1757D9` |
@@ -197,28 +196,11 @@ Made by `scripts/analysis/event-flags.mjs`; 201 numbers. Numbers that the code c
 | 128 (`$080`) | `text_176C06` | – | `text_1769EB` |
 | 129 (`$081`) | `text_177932` | `text_17E4BF`, `text_17E70D` | `text_17E687` |
 | 130 (`$082`) | `text_170C0E` | `text_1707B5`, `text_170C95` | `text_170806`, `text_17083B`, `text_17086A`, `text_1708A1` and 16 more |
-| 131 (`$083`) | `text_1765C0` | – | `text_172AAB`, `text_172BB4`, `text_172C6F`, `text_172CDF` and 8 more |
+| 131 (`$083`) | `text_1765C0` | – | `text_1734E3`, `text_1736E3`, `text_1751CC`, `text_175291` and 4 more |
 | 132 (`$084`) | `text_1765C0` | `text_174801` | `text_1727C9`, `text_17283A`, `text_1728AC`, `text_1728ED` |
-| 133 (`$085`) | `text_1765C0` | – | `text_171AF6`, `text_171B40`, `text_171B99`, `text_171C7E` and 2 more |
-| 134 (`$086`) | – | – | `text_171AF6`, `text_171B99`, `text_171C34`, `text_171C7E` and 1 more |
+| 133 (`$085`) | `text_1765C0` | – | `text_176612` |
 | 135 (`$087`) | `text_17F757`, `text_17F972` | – | `text_0666DE` |
-| 147 (`$093`) | – | – | `text_17DD8F` |
-| 150 (`$096`) | – | – | `text_17D389` |
-| 151 (`$097`) | – | – | `text_17D389` |
-| 152 (`$098`) | – | – | `text_17D389` |
-| 159 (`$09F`) | – | – | `text_176BA4` |
-| 160 (`$0A0`) | – | – | `text_177052` |
-| 180 (`$0B4`) | – | – | `text_177AFB` |
-| 181 (`$0B5`) | – | – | `text_177AFB` |
-| 192 (`$0C0`) | – | – | `text_17E9A0`, `text_17E9E4`, `text_17EB73` |
-| 193 (`$0C1`) | – | – | `text_17E95A`, `text_17E982`, `text_17EB73` |
-| 198 (`$0C6`) | – | – | `text_17F82B` |
-| 199 (`$0C7`) | – | – | `text_17F82B` |
-| 200 (`$0C8`) | – | – | `text_0668CE`, `text_066977`, `text_066DCF` |
-| 201 (`$0C9`) | – | – | `shop_list_0188C2`, `shop_list_018902`, `text_066AB8`, `text_066B86` and 3 more |
-| 202 (`$0CA`) | – | – | `text_066AB8`, `text_066B86`, `text_066D57`, `text_066DCF` |
-| 203 (`$0CB`) | – | – | `text_066AB8`, `text_066B86`, `text_066C8A`, `text_066DCF` |
-| 204 (`$0CC`) | – | – | `text_066AB8`, `text_066C4D`, `text_066C8A`, `text_066CF5` and 1 more |
+| 201 (`$0C9`) | – | – | `shop_list_0188C2`, `shop_list_018902` |
 | 223 (`$0DF`) | – | `text_177052` | `text_176ED7`, `text_176F2E`, `text_176FA8`, `text_177052` |
 | 237 (`$0ED`) | – | – | `shop_list_0188C2`, `shop_list_018902` |
 | 238 (`$0EE`) | – | – | `text_17BBEA` |
@@ -270,6 +252,6 @@ Made by `scripts/analysis/event-flags.mjs`; 201 numbers. Numbers that the code c
 | 656 (`$290`) | – | `text_178776` | – |
 | 657 (`$291`) | – | `text_178776` | – |
 
-Tested or cleared, but set by no fixed number found: 1, 19, 26, 34, 134, 147, 150, 151, 152, 159, 160, 180, 181, 192, 193, 198, 199, 200, 201, 202, 203, 204, 223, 237, 238, 239, 248, 261, 285, 311, 325, 501, 535, 546, 562, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 654, 655, 656, 657.
+Tested or cleared, but set by no fixed number found: 1, 19, 34, 201, 223, 237, 238, 239, 248, 261, 285, 311, 325, 501, 535, 546, 562, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 654, 655, 656, 657.
 
-Set or cleared, but not tested by a fixed number: 8, 27, 30, 65, 119, 546, 562, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 640, 654, 655, 656, 657.
+Set or cleared, but not tested by a fixed number: 8, 9, 27, 30, 65, 110, 118, 119, 546, 562, 601, 602, 603, 604, 605, 606, 607, 608, 609, 610, 611, 612, 613, 614, 615, 616, 621, 622, 623, 624, 625, 626, 627, 628, 629, 630, 631, 632, 633, 634, 635, 636, 640, 654, 655, 656, 657.

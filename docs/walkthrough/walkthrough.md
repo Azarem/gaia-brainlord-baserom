@@ -240,7 +240,7 @@ Checked against [places.md](places.md), [item-locations.md](item-locations.md) a
 | Stop | no chest holds it; it is given by the text of persons 192 and 193 in `castle_2`, the scene with Rein and Vanessa |
 | Ice | no chest holds it; Ferris gives it in a text that names Droog as the place to use it |
 | Phaser | no chest holds it; Barness gives it on `platinum_4` |
-| Battle Ax, second bow | "Battle Ax" is sold by the first weapon list (`[F6:15]`); the bow with attack 6 is the "Heavy Bow" |
+| Battle Ax, second bow | "Battle Ax" is sold by the first weapon list (`[ShopWeapons1]`); the bow with attack 6 is the "Heavy Bow" |
 | Dragon Scale | Marlon first speaks of 10,000 G, then pays 2,000 G |
 | Reviving Mirrors | 8 chests: Tower 2 and 4, Ruins 2 and 4, Castle 2 (two), Platinum 1 and 2. Exactly the list of [PG] |
 | Spike Shoes | the item is called "Spike Boots", chest 111 on `castle_2` |

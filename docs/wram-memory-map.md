@@ -1,3 +1,6 @@
+| `$0130` | `sprite_sheet_users` | 1 | 6 places of 5 bytes: number of users, then the pointer to the graphics | `SpriteSheetShare`, `SpriteSheetFree` |
+| `$0121` | `sprite_palette_users` | 1 |  | `SpritePaletteAlloc`, `SpritePaletteFree` |
+| `$0120` | `sprite_palette_ids` | 1 | 6 places of 2 bytes: palette id, then its number of users | `SpritePaletteAlloc` |
 # WRAM memory map
 
 Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–`$3F`). `us/mnemonics.json` is made from the rows that have a name: `node scripts/analysis/make-mnemonics.mjs`. A name is given only where the code that writes and reads the address shows what it is; the last column names that code.
@@ -50,12 +53,18 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$018E` | `room_spawn_list` | 3 | pointer to the spawn list | `RoomLoad`, `Event38SpawnListIfFlag` |
 | `$0191` | `room_door_list` | 3 | pointer to the door list | `DoorCheck` |
 | `$0194` | `player_no_damage` | 2 | while set, `HitPlayer` does nothing; cleared when the button lock ends | `HitPlayer`, `JoypadUpdate` |
+| `$0196` | `equipment_changed` | 1 | not 0: the weapon graphics and the values of the equipment are loaded again | `MenuItemEquip`, `code_01D322` |
 | `$0197` | `m7a_shadow` | 2 | mode 7 matrix; `$0199` B, `$019B` C, `$019D` D | `WriteScrollRegisters` |
 | `$0199` | `m7b_shadow` | 2 | | `WriteScrollRegisters` |
 | `$019B` | `m7c_shadow` | 2 | | `WriteScrollRegisters` |
 | `$019D` | `m7d_shadow` | 2 | | `WriteScrollRegisters` |
+| `$019F` | `m7a_split` | 2 | matrix for the lines below the split of a Mode 7 screen | `native_irq_00F701` |
+| `$01A5` | `m7d_split` | 2 |  | `native_irq_00F701` |
+| `$01A7` | `m7x_offset` | 2 | added to the scroll value for `M7X` | `WriteScrollRegisters` |
+| `$01A9` | `m7y_offset` | 2 | added to the scroll value for `M7Y` | `WriteScrollRegisters` |
 | `$01B1` | `hdma_enable_next` | 1 | channels for the next frame, cleared when taken | `HdmaTableSwap` |
 | `$01B4` | `hdma_enable` | 1 | value written to `HDMAEN` | `HdmaTableSwap` |
+| `$01B8` | `debug_unlocked` | 1 | `$56` = the debug menu can be opened | `code_01DC54` |
 | `$01C1` | `debug_flag` | 2 | flag number on the Flag page of the debug menu | `DebugFlagToggle` |
 | `$01C4` | `debug_music` | 1 | music number on the Sound page | `DebugMusicPlay` |
 | `$01C5` | `debug_sound` | 1 | sound number on the Sound page | `DebugSoundPlay` |
@@ -63,13 +72,16 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$0330` | `sprite_upload_vram` | 2 | one sprite upload per frame: VRAM address | `UploadTileBlock` |
 | `$0334` | `sprite_upload_row_size` | 2 | `$0040` = 2 rows of 2 tiles, `$0080` = 4 rows of 4 tiles | `UploadTileBlock` |
 | `$0338` | `sprite_upload_source` | 3 | 0 = nothing to do | `UploadTileBlock` |
+| `$033A` | `sprite_upload_source_bank` | 1 | bank of `sprite_upload_source` | `UploadTileBlock` |
 | `$033C` | `nmi_counter` | 2 | counted by the NMI | `native_nmi_00F74A` |
 | `$033E` | `frame_counter` | 2 | counted once per pass of the main loop | `MainLoopObjects` |
 | `$0344` | `camera_step_x` | 2 | camera movement of this frame | `CameraScrollX` |
 | `$0346` | `camera_step_y` | 2 | | `CameraScrollY` |
+| `$035C` | `map_draw_vram` | 2 | video memory address of the map corner the next row or column goes to | `code_08C785`, `code_08C7AD` |
 | `$035E` | `scroll_new_edges` | 2 | edges to draw: bit 0 left, 1 right, 2 top, 3 bottom | `CameraScrollX`, `CameraScrollY` |
 | `$0362` | `bg1_scroll_x` | 2 | | `WriteScrollRegisters` |
 | `$0364` | `bg1_scroll_y` | 2 | | `WriteScrollRegisters` |
+| `$0366` | `bg1_scroll_x_split` | 2 | scroll value for the lines below the split of a Mode 7 screen | `native_irq_00F701` |
 | `$0368` | `bg2_scroll_x` | 2 | | `WriteScrollRegisters` |
 | `$036A` | `bg2_scroll_y` | 2 | | `WriteScrollRegisters` |
 | `$036C` | `bg3_scroll_y` | 2 | | `WriteScrollRegisters` |
@@ -77,11 +89,14 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$0370` | `shake_x` | 2 | added to the BG1 scroll | `WriteScrollRegisters`, `code_00A6C7` |
 | `$0372` | `shake_y` | 2 | | `WriteScrollRegisters`, `code_028438` |
 | `$0374` | `gold` | 3 | at most 9,999,999 | `GoldAdd`, `GoldPay` |
+| `$0376` | `gold_high` | 1 | third byte of `gold` | `GoldAdd`, `GoldPay` |
 | `$0378` | `play_time_ticks` | 1 | play time: 225 ticks of 16 frames are one minute | `native_nmi_00F74A` |
 | `$0379` | `play_time_minutes` | 1 | | `native_nmi_00F74A` |
 | `$037A` | `play_time_hours` | 1 | goes back to 0 at 99 | `native_nmi_00F74A` |
+| `$037B` | `after_fade_in` | 1 | number of the thing to do after the fade-in (texts, the end of an arena match), 0 = nothing; the main menu stays closed until then | `code_00C15B`, `code_000FEF` |
 | `$037C` | `save_slot` | 2 | file in use, 0 or 1 | `SaveLoad`, `SaveGame` |
 | `$037E` | `return_point` | 1 | number of the return point used after a defeat | `PlayerReturn` |
+| `$0382` | `gold_to_add` | 2 | gold that is still counted up in the status display | `code_00B52C` |
 | `$0384` | `object_free_read` | 2 | ring `$7E:8000` of free object slots | `ObjectSpawn` |
 | `$0386` | `object_free_write` | 2 | | `ObjectUnlink` |
 | `$0388` | `object2_free_read` | 2 | the same for the second list | `ObjectSpawnList2` |
@@ -99,9 +114,17 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$039D` | `object2_count` | 1 | objects in the second list | `code_00C591`, `MainLoopObjects` |
 | `$039E` | `object2_deleted_count` | 1 | | `MainLoopObjects` |
 | `$039F` | `hp_shown` | 1 | HP the meter was last drawn for | `PlayerAndCompanionsRun`, `HpDraw` |
+| `$03A0` | `vblank_queue_wait` | 1 | set to 1 after a window was sent; goes back to 0 when the display queue has been empty | `VBlankQueueRun`, `ArenaMatchStart` |
+| `$03A1` | `dark_room` | 1 | not 0: layer 2 darkens the room and is moved so that its bright spot follows the Jade of Light | `code_08C708`, `code_028AAD` |
+| `$03A2` | `map_random_cells` | 1 | set by load event `$28`: cells of two kinds are changed at random while the map is drawn | `Event28`, `code_08CAFB` |
+| `$03A3` | `fall_cells_on` | 1 | not 0: the player falls on cells with the property `$4B` | `code_006076`, `PlayerFall` |
+| `$03A4` | `floor_trap_on` | 1 | 1 = cells of kind 8 hurt; switched by the commands 4 and 5 of a tile animation, so that the damage follows the picture | `code_08DD89`, `code_0081E9` |
 | `$03A8` | `map_entry_next` | 3 | pointer to the map entry to load | `RoomLoad` |
+| `$03AA` | `map_entry_next_bank` | 1 | bank of `map_entry_next` | `SceneChangeFromRecord` |
 | `$03AB` | `return_point_here` | 1 | return point of this place; saving and staying at an inn use it | `SaveGame`, `TextFn08InnArcs` |
 | `$03AC` | `scene_reload` | 1 | not 0: load the room of `map_entry_next` | `GameSceneReload` |
+| `$03AE` | `text_box_low` | 1 | not 0: the dialogue box stands 32 lines lower | `TextFn44BoxPlaceLower`, `code_000FEF` |
+| `$03AF` | `scroll_effect_on` | 1 | set by `code_02018F` and load event `$24`; no reader found | `code_02018F` |
 | `$03BD` | `nmitimen_shadow` | 1 | registers are written once per frame from these copies | `MainLoop` |
 | `$03BE` | `htime_shadow` | 2 | | `MainLoop` |
 | `$03C0` | `vtime_shadow` | 2 | | `MainLoop` |
@@ -110,28 +133,58 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$03C4` | `inidisp_shadow` | 1 | brightness, bit 7 = screen off | `MainLoop`, `ScreenOffWait` |
 | `$03C5` | `fade_step` | 1 | signed step for the brightness, 0 = no fade | `FadeStep` |
 | `$03C7` | `joy1_raw` | 2 | controller as read; the demos write their recording here | `ReadJoypad1`, `code_000B66` |
+| `$03C8` | `joy1_raw_high` | 1 | high byte of `joy1_raw` | `ReadJoypad1` |
 | `$03C9` | `joy1_raw_pressed` | 2 | | `ReadJoypad1` |
+| `$03CB` | `cgwsel_shadow` | 1 | written with `CGWSEL`, never read | `Mode7ScreenLoad` |
 | `$03CC` | `cgadsub_shadow` | 1 | | `MainLoop` |
 | `$03CD` | `coldata_shadow` | 1 | | `MainLoop` |
 | `$03CE` | `shop_list` | 3 | pointer to the shop's list | `ShopListBuild` |
+| `$03D0` | `shop_list_bank` | 1 | bank of `shop_list` | `ShopListBuild` |
 | `$03D1` | `list_count` | 1 | lines in the list that is shown | `ShopListBuild`, `code_00A5C2` |
+| `$03D2` | `person_list_length` | 1 | bytes in the movement list of a person at `$7E:8058` | `TextFn59PersonListNew` |
+| `$03D3` | `player_list_length` | 1 | bytes in the movement list of the player at `$7E:8078` | `TextFn66PlayerListNew` |
 | `$03D4` | `text_pointer` | 3 | next character of the text | `TextStep` |
+| `$03D5` | `text_pointer_high` | 1 | second byte of `text_pointer`; written together with the bank | `code_146EE3` |
+| `$03D6` | `text_pointer_bank` | 1 | bank of `text_pointer` | `TextStep` |
 | `$03D7` | `text_column` | 1 | | `TextCharAddress` |
 | `$03D8` | `text_line` | 1 | 0–3 | `TextCharAddress`, `TextNewLine` |
 | `$03DB` | `text_state` | 1 | bit 0: the text has ended; bit 1: it waits for a routine called with `$F6` | `TextEnd`, `TextCallRoutine` |
+| `$03DC` | `text_word_pos` | 1 | place inside a dictionary word | `TextDictionary` |
+| `$03DD` | `text_word_pos_inner` | 1 | place inside a word that stands in another word | `TextDictionary` |
+| `$03DE` | `text_word_is_inner` | 1 | not 0: such an inner word is being drawn | `TextDictionary` |
+| `$03DF` | `text_wait` | 1 | steps left while the box scrolls or closes; bit 0 = the Yes / No box is open | `TextJump`, `TextYesNo` |
 | `$03E0` | `text_highlight` | 1 | switched by character `$82` | `TextHighlight` |
 | `$03E1` | `text_routine_state` | 1 | 1 = the routine called with `$F6` runs, 2 = the text ends with it | `TextCallRoutine` |
+| `$0460` | `status_display_off` | 1 | not 0: HP, gold and jades are not drawn | `Event37`, `PlayerAndCompanionsRun` |
 | `$046A` | `camera_lock` | 2 | not 0: the camera does not follow the player | `PlayerCameraFollow` |
+| `$0474` | `player_step_x` | 2 | added once to the position of the player | `code_005CB8` |
+| `$0476` | `player_step_y` | 2 |  | `code_005CB8` |
+| `$088F` | `player_hit_timer` | 1 | field +`$0F`: time during which the player cannot be hit | `HitPlayer` |
+| `$0890` | `player_screen_x` | 2 | field +`$10`: position on the screen | `ObjectToScreen` |
+| `$0892` | `player_sort_y` | 2 | field +`$12`: the line that decides what is in front | `ObjectToScreen` |
+| `$0894` | `player_screen_y` | 2 | field +`$14` | `ObjectToScreen` |
 | `$0896` | `barrier_capsule_on` | 1 | player +`$16`: the Barrier Capsule works | `ItemBarrierCapsule` |
 | `$0897` | `power_capsule_on` | 1 | player +`$17`: the Power Capsule works | `ItemPowerCapsule` |
+| `$089F` | `player_flags` | 1 | field +`$1F`: bits of the player's state; bit 6 is set by things that push the player | `PlayerAndCompanionsRun` |
 | `$08A1` | `player_x` | 2 | field +`$21` of the player's slot | `PlayerFollowObject` |
 | `$08A4` | `player_y` | 2 | field +`$24` | `PlayerFollowObject` |
+| `$08AB` | `player_jump_y` | 1 | field +`$2B`: height above the ground, negative in the air | `PowerCapsuleEffect`, `code_034C0F` |
 | `$08BB` | `player_guard` | 1 | field +`$3B`; raised by the Drop of Protect | `ItemDropOfProtect`, `PlayerDefensePower` |
 | `$08C2` | `player_hp` | 2 | field +`$42` | `HitPlayer`, `HpDraw` |
 | `$08C4` | `player_hp_max` | 2 | field +`$44` | `HpAddOne`, `HpDraw` |
 | `$08CA` | `player_power` | 2 | field +`$4A`; raised by the Source of Power | `ItemSourceOfPower`, `PlayerAttackPower` |
+| `$08D1` | `magic_count` | 1 | field +`$51`: magics owned | `MagicAdd` |
 | `$08DC` | `player_condition` | 2 | field +`$5C`: bit 15 poisoned, 14 numbed (cured by the two herbs), 13 defense doubled, 12 attack doubled | `PlayerAttackPower`, `PlayerDefensePower` |
+| `$08E2` | `player_direction` | 1 | field +`$62`: bits 0–1 = up, right, down, left | `PlayerReachesObject` |
+| `$08E4` | `player_push_block` | 1 | field +`$64`: not 0 = the player pushes a block; the blocks of the events `$08`, `$11`, `$12`, `$14` move then | `code_143E12` |
+| `$08E7` | `player_push_flags` | 1 | field +`$67`: bit 0 = keep `player_push_x` and `player_push_y` for the next frame | `PlayerAndCompanionsRun` |
+| `$08E8` | `player_carrier` | 2 | field +`$68`: slot of the object the player stands on | `PlayerAndCompanionsRun` |
+| `$08EA` | `player_push_x` | 2 | field +`$6A`: speed given to the player by that object or a push | `PlayerAndCompanionsRun` |
+| `$08EC` | `player_push_y` | 2 | field +`$6C` | `PlayerAndCompanionsRun` |
+| `$08EE` | `player_object_flags` | 2 | field +`$6E`: the flags every object has | `PlayerReachesObject` |
 | `$08F2` | `tile_anim_pause` | 1 | not 0: the animated background tiles stand still | `TileAnimRun` |
+| `$0900` | `jade_1` | 1 | number of the jade in slot `$0A00`, 0 = none | `JadeSlot1Start` |
+| `$0901` | `jade_2` | 1 | number of the jade in slot `$0A80`, 0 = none | `JadeSlot2Start` |
 
 ## Objects and items
 
@@ -139,7 +192,6 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 |---|---|
 | `$0400`, `$0480`–`$0800` | nine fixed object slots of `$80` bytes ([actor-system.md](code/actor-system.md)) |
 | `$0880` | the player's slot |
-| `$0900` | jade 1: id, level; `$0901` is the level |
 | `$0910` | 16 bytes: magic owned |
 | `$0920` | 48 words: items owned ([items.md](code/items.md)) |
 | `$0A00`, `$0A80`, `$0B00`, `$0B80` | companions and their helpers |
@@ -165,4 +217,4 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 
 ## Used, but not named
 
-`$03A3` (written by the scripted sequences, read by the player's movement), `$037B`, `$0460`, `$0470` (stops the button reading), `$08D5` (chosen companion), `$08E2`, `$08EE` (player fields +`$62`, +`$6E`).
+`$0470`: while it is not 0, the buttons are not read, `Random` gives 0, the inns do nothing and track `$3030` plays. No code that sets it was found. `$08D5`: the chosen companion.

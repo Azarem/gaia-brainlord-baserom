@@ -81,8 +81,8 @@ Record type byte → handler: tile triggers through the table at `$C5:1287`, loa
 | `3E` | event | five raw bytes | `Event3EWait`: waits argument × 64 frames of the counter `$033C` |
 | `0F` `1A` | event | Byte, Word flag, Byte | `Event0F`, `Event1A`: spawn an object unless the flag is set |
 | `06` `event_person` | event | Byte direction, Byte person number, Word | `Event06Person`: spawns a person; the number selects text and look ([text.md](text.md)). 200 records |
-| `1D` `29` `0E` `18` | event | Byte, `@String` | a text; zero in most `0E` and `18` records |
-| `02` | trigger | Byte, `@String` | a text (signs, books). 125 records |
+| `1D` `29` `0E` `18` | event | Byte, `@Text` | a text; zero in most `0E` and `18` records |
+| `02` | trigger | Byte, `@Text` | a text (signs, books). 125 records |
 
 Other types keep five raw bytes (`trigger_body`, `event_body`). Trigger type `2C` (20 records) has the empty handler in the trigger table.
 

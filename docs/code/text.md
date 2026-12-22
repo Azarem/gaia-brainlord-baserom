@@ -1,27 +1,27 @@
 # Text
 
-Texts are read byte by byte from the pointer at `$03D4` (`TextStep` and the blocks after it, up to `TextSkip1`). Every text ends with `$F7`. The type is `String` in `us/stringTypes.json`.
+Texts are read byte by byte from the pointer at `$03D4` (`TextStep` and the blocks after it, up to `TextSkip1`). Every text ends with `$F7`. The type is `Text` in `us/stringTypes.json`.
 
 ## Bytes
 
 | Byte | Meaning | Written as |
 |---|---|---|
 | `$00`–`$81`, `$83`–`$87` | a character, drawn from the font at `$C7:4000` (`TextDrawChar`; print it with `scripts/analysis/text-glyphs.mjs`) | the character, or `[0A]` for one without a letter of its own |
-| `$82` | switches `$03E0` between 0 and 1; used in pairs around words (looks like the highlight) | `[82]` |
-| `$88`–`$8F`, `$F0`, `$F1` | a word put together at run time in bank `$7E` (names, numbers) | `[NAM]` for `$88`, else the byte |
+| `$82` | switches `$03E0` between 0 and 1; used in pairs around words (looks like the highlight) | `[HL]` |
+| `$88`–`$8F`, `$F0`, `$F1` | a word put together at run time in bank `$7E` (names, numbers) | `[NAM]` for `$88` (player), `[TX4]` for `$89`, `[TX1]` for `$8B`, `[TX2]` for `$8C`, `[TX3]` for `$8D`; the others are not used in texts and stay bytes |
 | `$90`–`$C8` | dictionary entries of one character and a second mark | the byte |
 | `$C9`–`$EF` | the 39 dictionary words | the word |
-| `$F2`, `$F3` | in menu texts: flips the next character left-right (`$F2`) or upside down (`$F3`), so `[F2]►` is drawn as ◄ (`MenuDrawItems`). In dialogue `$F3` waits like `$FA`; `$F2` has no code of its own there | the byte |
+| `$F2`, `$F3` | in menu texts: flips the next character left-right (`$F2`) or upside down (`$F3`), so `[MIR]►` is drawn as ◄ (`MenuDrawItems`). In dialogue `$F3` waits like `$FA`; `$F2` has no code of its own there | `[MIR]`, `[BTN]` |
 | `$F4`, `$F8` | not named: `$F4` does nothing here, `$F8` clears 32 bytes at `$7E:3680` | the byte |
-| `$F5` n | draws graphic n from `$C7:6200` | `[F5:n]` |
-| `$F6` n | calls routine n of the table at `$C2:C49B` ([140 routines](shops-and-arena.md): shops, inns, arena, events) | `[F6:n]` |
+| `$F5` n | draws graphic n from `$C7:6200` | `[GFX:n]` |
+| `$F6` n | calls routine n of the table at `$C2:C49B` ([140 routines](shops-and-arena.md): shops, inns, arena, events) | the name of the routine, such as `[PlayerWalkUp]`; `[FN:n]` works too. Some routines have operands (below) |
 | `$F7` | end | `[END]` |
 | `$F9` | new line | `[N]` |
 | `$FA` | waits for a button | `[WAI]` |
-| `$FB` flag, address | goes on at the address if the flag test fails | `[FB:flag,address]` |
-| `$FC` flag, address | goes on at the address if the flag test succeeds | `[FC:flag,address]` |
-| `$FD` flag | clears the flag | `[FD:flag]` |
-| `$FE` flag | sets the flag | `[FE:flag]` |
+| `$FB` flag, address | goes on at the address if the flag test fails | `[IFN:flag,address]` |
+| `$FC` flag, address | goes on at the address if the flag test succeeds | `[IF:flag,address]` |
+| `$FD` flag | clears the flag | `[CLR:flag]` |
+| `$FE` flag | sets the flag | `[SET:flag]` |
 | `$FF` address | goes on at the address, after closing the box for a moment (`TextJump`) | `[JMP:address]` |
 
 A jump to `$C6:6E84` is ignored.
@@ -32,8 +32,8 @@ With flag 0, `$FB` and `$FC` first open the box "Yes / No" (`TextYesNo`, `menu_0
 
 | Code | Goes to the address on |
 |---|---|
-| `[FC:0,address]` | Yes |
-| `[FB:0,address]` | No or cancel |
+| `[IF:0,address]` | Yes |
+| `[IFN:0,address]` | No or cancel |
 
 The other answer goes on with the text behind the code.
 
@@ -45,7 +45,7 @@ Pointer table at `$C6:045C`, entry = byte − `$88`. `scripts/analysis/text-dict
 
 The game's texts were compressed from left to right: "Cheese" is `Che` + `es` + `e`. `"dictionaryOrder": "leftToRight"` in `us/stringTypes.json` makes the rebuild do the same, so all typed texts are shown as plain text.
 
-Names the game stores without dictionary words (characters, fairies, places, arena fighters: 47 texts) have the type `String!` and end with `!`: they are written as they are. `typeFor` in `scripts/analysis/text-codec.mjs` picks the type.
+Names the game stores without dictionary words (characters, fairies, places, arena fighters: 47 texts) have the type `Text!` and end with `!`: they are written as they are. `typeFor` in `scripts/analysis/text-codec.mjs` picks the type.
 
 `node scripts/analysis/check-string-sizes.mjs` finds texts that would not assemble to their own size.
 
@@ -64,12 +64,12 @@ Most single `[END]` texts follow a text that ends with `[JMP:…]` or has its ow
 
 ## Who points at a text
 
-- **People:** `text_table_050010`, 210 texts by person number. Load event `06` (`event_person`, 200 records) holds the number at +4. The same number selects the look ([object-types.md](object-types.md)). If the text starts with `[FC:flag,$C6:6E84]` or `[FB:flag,$C6:6E84]`, the spawn code (`PersonSpawn`, `Event06Person`) tests that flag first and can leave the person out, so the same line says when a person is there.
+- **People:** `text_table_050010`, 210 texts by person number. Load event `06` (`event_person`, 200 records) holds the number at +4. The same number selects the look ([object-types.md](object-types.md)). If the text starts with `[IF:flag,$C6:6E84]` or `[IFN:flag,$C6:6E84]`, the spawn code (`PersonSpawn`, `Event06Person`) tests that flag first and can leave the person out, so the same line says when a person is there.
 - **Signs, books and plaques:** trigger `02` (125 records).
 - **Texts on entering a room:** events `1D` and `29`, and `0E` and `18` where the pointer is not zero.
 - **Fixed messages:** `text_table_000F86`, 35 texts.
 - **Code:** `LDA #word` / `STA $03D4` and `LDA #bank` / `STA $03D6` (91 places). These are still plain numbers in the listing.
-- **Other texts:** the jumps `[FB]`, `[FC]`, `[JMP]`.
+- **Other texts:** the jumps `[IFN]`, `[IF]`, `[JMP]`.
 
 `$C5:0007` holds the addresses of the two tables.
 
@@ -97,15 +97,41 @@ Some menu texts are loaded by code (HP, Power, Guard, Poison, Paralysis, Free). 
 | Space | `$1F`; `$0D` is a second blank that texts do not use |
 | `$97`–`$C8` | one kana with its voice mark (が, ぱ) as a dictionary entry |
 | Dictionary | pointer table at `$D7:045C`, 36 words from `$C9` |
-| `[F5:n]` | a kanji from `$C7:6200`, 120 of them; shown as the kanji |
+| `[GFX:n]` | a kanji from `$C7:6200`, 120 of them; shown as the kanji |
 
-`REGION=jp node --env-file=.env.local scripts/analysis/check-jp-text.mjs` reads `$D7:06A0`–`$D7:F40D`: 1,677 texts, all encode back to their own bytes, 8 of them (menu texts) only as `String!`. What else differs is in [us-jp-differences.md](../us-jp-differences.md).
+`REGION=jp node --env-file=.env.local scripts/analysis/check-jp-text.mjs` reads `$D7:06A0`–`$D7:F40D`: 1,677 texts, all encode back to their own bytes, 8 of them (menu texts) only as `Text!`. What else differs is in [us-jp-differences.md](../us-jp-differences.md).
 
-## Codes with operands of their own
+## Routines with operands of their own
 
-Two `[F6:n]` routines read an address from the text (`subTypes` in `us/stringTypes.json`). The byte before the address is always `$FF` and is skipped:
+The names of the routines are `subNames` of `FN` in `us/stringTypes.json` and `jp/stringTypes.json`; `scripts/analysis/make-text-commands.mjs` writes them from the routine names (`TextFn5APlayerWalkUp` → `[PlayerWalkUp]`). A routine without a name keeps its number (`[FN:4D]`).
 
-| Code | Address | Effect |
+Some routines read operands from the text (`subTypes` in `us/stringTypes.json`). A dummy byte stands in front of them, so that code which only skips through a text can step over them: it looks like the flag command `$FC` or `$FE`, or is `$FF`. It has no effect of its own.
+
+| Code | Operands | Effect |
 |---|---|---|
-| `[F6:6A,FF,@map_entry…]` | a map entry | scene change (`TextFn6ASceneChange` → `TriggerStartSceneChange`) |
-| `[F6:6F,FF,@event_list…]` | an `event_person` record | spawns that person (`TextFn6FSpawnPerson` → `PersonSpawn`); the 4 lists are used only by texts |
+| `[WarpGate:FE,x,FE,y]` | tile | the gate that Ferris builds (`TextFn4EWarpGate`) |
+| `[PersonListRun:FC,person,@text]` | person number, text | gives the finished movement list to that person; the text follows when the list is done |
+| `[PlayerListRun:FC,0,@text]` | text | gives the finished movement list to the player; the text follows when it is done |
+| `[PlayerMoveBy:FE,x,FE,y]` | two words | moves the player by (n × 32) − 256 each |
+| `[SceneChange:FF,@map_entry…]` | a map entry | scene change (`TextFn6ASceneChange` → `TriggerStartSceneChange`) |
+| `[SpawnPerson:FF,@event_list…]` | an `event_person` record | spawns that person (`TextFn6FSpawnPerson` → `PersonSpawn`); the 4 lists are used only by texts |
+
+The text `$C6:6E84` (Japanese ROM: `$D7:D3A2`) means "no text follows".
+
+## Movement lists
+
+Scenes are written as movement lists inside the texts. A list is started, filled one command at a time, then handed over:
+
+| | A person | The player |
+|---|---|---|
+| start | `[PersonListNew]` | `[PlayerListNew]` |
+| walk, 64 frames | `[PersonWalkUp]` and `Right`, `Down`, `Left` | `[PlayerWalkUp]` … |
+| run, 32 frames, double speed | `[PersonRunUp]` … | `[PlayerRunUp]` … |
+| turn | `[PersonFaceUp]` … for 16 frames, `[PersonLookUp]` … for 64 frames | `[PlayerFaceUp]` …, 1 frame |
+| wait | – | `[PlayerWait16]`, `[PlayerWait64]` |
+| other | `[PersonVanish]` blinks for 64 frames and is deleted | `[PlayerCameraLock]`, `[PlayerCameraUnlock]`: the camera stops / follows again; `[PlayerVanish]` sets `$0800` in `player_condition`, the player blinks and is no longer drawn |
+| hand over | `[PersonListRun:FC,person,@text]` | `[PlayerListRun:FC,0,@text]` |
+
+The list of a person is built at `$7E:8058` and read in `code_146E9B`: bit 7 = move, bit 5 = the other length, bits 0–1 = direction. The list of the player is built at `$7E:8078` as pairs of buttons and frames, and is fed into the button reading (`PlayerStepsRun`, `$0172`). Read from the code, not checked in play.
+
+Example, from `text_17810C`: `[PersonListNew][PersonRunUp][PersonRunUp][PersonFaceRight][PersonListRun:FC,60,@text_178141]` makes person `$60` run up twice, turn right, and then goes on with `text_178141`.

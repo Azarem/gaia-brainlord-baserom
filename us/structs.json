@@ -75,18 +75,18 @@
     },
     "item": {
         "types": [
-            "@Binary",
-            "@Binary",
+            "@Text",
+            "@Text",
             "Word",
             "Byte",
             "Byte",
-            "@Binary"
+            "@Text"
         ]
     },
     "key_item": {
         "types": [
-            "@Binary",
-            "@Binary",
+            "@Text",
+            "@Text",
             "Word",
             "Byte",
             "Byte"
@@ -94,8 +94,8 @@
     },
     "equipment": {
         "types": [
-            "@Binary",
-            "@Binary",
+            "@Text",
+            "@Text",
             "Word",
             "Byte",
             "Byte"
@@ -103,8 +103,8 @@
     },
     "magic": {
         "types": [
-            "@Binary",
-            "@Binary",
+            "@Text",
+            "@Text",
             "Word",
             "Byte",
             "Byte",
@@ -129,7 +129,7 @@
             "Byte",
             "Byte",
             "Byte",
-            "@Binary"
+            "@Text!"
         ]
     },
     "demo_start": {
@@ -149,7 +149,7 @@
             "Byte",
             "Byte",
             "Byte",
-            "@Binary",
+            "@Text!",
             "Byte",
             "Byte",
             "Byte",
@@ -249,7 +249,7 @@
     "return_point": {
         "types": [
             "@map_entry",
-            "@Binary"
+            "@Text!"
         ]
     },
     "character_look": {
@@ -303,7 +303,7 @@
             "Word",
             "Byte",
             "Byte",
-            "@Binary"
+            "@Text!"
         ]
     },
     "drop": {
@@ -451,7 +451,7 @@
         "discriminator": 2,
         "types": [
             "Byte",
-            "@String"
+            "@Text"
         ]
     },
     "event_05": {
@@ -499,7 +499,7 @@
         "discriminator": 29,
         "types": [
             "Byte",
-            "@String"
+            "@Text"
         ]
     },
     "event_person": {
@@ -516,7 +516,7 @@
         "discriminator": 14,
         "types": [
             "Byte",
-            "@String"
+            "@Text"
         ]
     },
     "event_18": {
@@ -524,7 +524,7 @@
         "discriminator": 24,
         "types": [
             "Byte",
-            "@String"
+            "@Text"
         ]
     },
     "event_29": {
@@ -532,7 +532,7 @@
         "discriminator": 41,
         "types": [
             "Byte",
-            "@String"
+            "@Text"
         ]
     },
     "event_spawn_list_if_flag": {
@@ -674,7 +674,7 @@
         "types": [
             "Address",
             "Byte",
-            "@Binary"
+            "@anim_def"
         ]
     },
     "code_slot": {
@@ -837,74 +837,74 @@
         "types": [
             "Byte",
             "Address",
-            "@String"
+            "@Text!"
         ]
     },
     "menu_2": {
         "types": [
             "Byte",
             "Address",
-            "@String",
-            "@String"
+            "@Text!",
+            "@Text!"
         ]
     },
     "menu_3": {
         "types": [
             "Byte",
             "Address",
-            "@String",
-            "@String",
-            "@String"
+            "@Text!",
+            "@Text!",
+            "@Text!"
         ]
     },
     "menu_4": {
         "types": [
             "Byte",
             "Address",
-            "@String",
-            "@String",
-            "@String",
-            "@String"
+            "@Text!",
+            "@Text!",
+            "@Text!",
+            "@Text!"
         ]
     },
     "menu_5": {
         "types": [
             "Byte",
             "Address",
-            "@String",
-            "@String",
-            "@String",
-            "@String",
-            "@String"
+            "@Text!",
+            "@Text!",
+            "@Text!",
+            "@Text!",
+            "@Text!"
         ]
     },
     "menu_6": {
         "types": [
             "Byte",
             "Address",
-            "@String",
-            "@String",
-            "@String",
-            "@String",
-            "@String",
-            "@String"
+            "@Text!",
+            "@Text!",
+            "@Text!",
+            "@Text!",
+            "@Text!",
+            "@Text!"
         ]
     },
     "menu_11": {
         "types": [
             "Byte",
             "Address",
-            "@String",
-            "@String",
-            "@String",
-            "@String",
-            "@String",
-            "@String",
-            "@String",
-            "@String",
-            "@String",
-            "@String",
-            "@String"
+            "@Text!",
+            "@Text!",
+            "@Text!",
+            "@Text!",
+            "@Text!",
+            "@Text!",
+            "@Text!",
+            "@Text!",
+            "@Text!",
+            "@Text!",
+            "@Text!"
         ]
     },
     "tile_swap_list": {
@@ -913,6 +913,65 @@
             "Word",
             "Word",
             "Word",
+            "Word",
+            "Word"
+        ]
+    },
+    "kind_row": {
+        "types": [
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte"
+        ]
+    },
+    "direction_row": {
+        "types": [
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte"
+        ]
+    },
+    "inn_prices": {
+        "types": [
+            "Word",
+            "Word",
+            "Byte",
+            "Byte",
+            "Byte"
+        ]
+    },
+    "boss_end": {
+        "types": [
+            "Word",
+            "Word",
+            "Word",
+            "Word",
+            "Word",
+            "Word",
+            "Word"
+        ]
+    },
+    "player_step": {
+        "types": [
             "Word",
             "Word"
         ]

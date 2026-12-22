@@ -20,14 +20,14 @@ Written by `scripts/analysis/place-catalog.mjs` from the ROM; the scenes are tho
 
 | Person | Cell | Begins with | Does | Flags |
 |---|---|---|---|---|
-| 133 | $461C | Father, when will you be back? | scene change | tests 133 134; sets 32 36 37 40 41 42 |
-| 134 | $4420 | . You're a strong boy. It might be a long journey, will … | scene change | tests 133 134 |
+| 133 | $461C | Father, when will you be back? | – | sets 32 36 37 40 41 42 |
+| 134 | $4420 | . You're a strong boy. It might be a long journey, will … | – | – |
 
 ### restaurant
 
 | Person | Cell | Begins with | Does | Flags |
 |---|---|---|---|---|
-| 200 | $5C30 | Kashian: That doesn't sound right....! | scene change | tests 0 2 200 201 202 203 204 |
+| 200 | $5C30 | – | – | – |
 | 201 | $683C | – | – | – |
 | 202 | $6A3C | – | – | – |
 | 203 | $6840 | – | – | – |
@@ -47,7 +47,7 @@ Written by `scripts/analysis/place-catalog.mjs` from the ROM; the scenes are tho
 | 35 | $1040 | If you're going to the Tower of Light , talk to Marlon … | – | tests 17 |
 | 40 | $1E38 | Rein: Strange, isn't it? There must be an arms dealer … | – | tests 0 2 20 22 |
 | 52 | $243C | Have you met the Travel Agent who's come to town? If you … | – | tests 11 14 |
-| 131 | $2C40 | Rein: I'm going to Toronto . My fiance is waiting for … | – | tests 0 2 5 112 131; sets 110 111; clears 112 |
+| 131 | $2C40 | Rein: I'm going to Toronto . My fiance is waiting for … | – | tests 2 112; sets 110 111; clears 112 |
 
 ### arcs_interiors
 
@@ -57,14 +57,14 @@ Written by `scripts/analysis/place-catalog.mjs` from the ROM; the scenes are tho
 | 4 | $60C0 | Welcome. | inn (Arcs) | clears 27 |
 | 7 | $2EE8 | Will you do something for me? I want someone to get rid … | – | tests 0 11 12 13; sets 12 |
 | 8 | $30E4 | My late husband used to take trips here and there with … | – | tests 13 |
-| 9 | $3618 | Are you going to the Tower of Light , too? I heard there … | takes Dragon Scale | tests 0 9 16 19; sets 16 17 61 64; clears 132 |
+| 9 | $3618 | Are you going to the Tower of Light , too? I heard there … | takes Dragon Scale | tests 0 16 19; sets 16 17 61 64; clears 132 |
 | 11 | $1620 | You should prepare for a very long journey. | – | – |
 | 12 | $6C5C | Recently Roun does nothing but grieve. He's going to … | – | tests 0 58 63 78 131; sets 58 61 |
-| 13 | $6694 | Oh, it's you... Want to buy some Jade ? | sells jades (`[F6:29]`) | tests 4 14; sets 4 5 |
+| 13 | $6694 | Oh, it's you... Want to buy some Jade ? | sells jades (`[ShopJades1]`) | tests 4 14; sets 4 5 |
 | 14 | $2ECC | I left Ranel in a bad situation... Even now... | – | tests 2 59 131; sets 63 64; clears 59 |
 | 16 | $3418 | I don't think there are many Dragon Scales left. How … | – | tests 16 56 57 |
 | 17 | $6A58 | The X-Ray Glasses that Ranel invented will let you see … | – | tests 63 64 131; clears 59 |
-| 18 | $5CD4 $5CD0 | Welcome. Something to drink? | – | tests 0 18 55 56 57; sets 56 120; clears 55 |
+| 18 | $5CD4 $5CD0 | Welcome. Something to drink? | – | – |
 | 19 | $64D4 | Hey! It's been a long time! What? You're looking for … | – | tests 2 14 58 62 78 131; sets 59 62 |
 | 26 | $4E90 | Kashian: You are very rude! | – | tests 20 |
 | 28 | $3848 | It's been a long time, . You're going to meet the Dragon … | gives Sapphire | tests 67 79 121; sets 79 121 |
@@ -206,7 +206,7 @@ Objects: Eye 10, Skeleton 9, Hunchback 5, Woodnor 5, Mouse 5, Type01 3, StoneSta
 | 22 | $1ABC | Ferris: Oh, I'm trying to make a map of this floor. … | – | tests 126; sets 126 |
 | 38 | $1670 | Ferris: Waaah! A mouse! A mouse! A mouse! A mouse! A … | – | tests 2 6 15 127; sets 15 127 |
 | 39 | $62C8 | Barness: Take a break... The monsters here are … | – | tests 128 |
-| 159 | $4658 | Kashian: I got the X-Ray Glasses from Roun . I had a … | gives X-Ray Glasses | tests 67 103 159; sets 103 |
+| 159 | $4658 | Kashian: I got the X-Ray Glasses from Roun . I had a … | gives X-Ray Glasses | tests 67 103; sets 103 |
 
 | Text at cell | Begins with | Does | Flags |
 |---|---|---|---|
@@ -242,8 +242,8 @@ Objects: Woodnor 6, Hunchback 5, FireBall 2, ArmoredGiant 1, Skeleton 1.
 | 115 | $3CE0 | Barness: Oh, . I have a problem. There are no rocks or … | – | tests 96 98 99; sets 96 128 |
 | 116 | $3AE4 | Rein: ! Come quickly, look at this! | – | tests 101 223 |
 | 117 | $3ADC | Barness: What happened? | – | tests 101 223; clears 98 100 101 |
-| 119 | $5080 | Come in. Do you need armor? | sells armor (`[F6:1A]`) | tests 11 49; sets 84; clears 3 130 |
-| 160 | $6468 | Ferris: This door won't open. I wonder if someone forgot … | – | tests 160 223; sets 126 127; clears 98 100 101 223 |
+| 119 | $5080 | Come in. Do you need armor? | sells armor (`[ShopArmor1]`) | tests 11 49; sets 84; clears 3 130 |
+| 160 | $6468 | Ferris: This door won't open. I wonder if someone forgot … | – | tests 223; sets 126 127; clears 98 100 101 223 |
 
 | Text at cell | Begins with | Does | Flags |
 |---|---|---|---|
@@ -344,7 +344,7 @@ Objects: Tetsujin 5, BlueBat 5, LaserTurretB 4, LaserTurretA 1.
 | Person | Cell | Begins with | Does | Flags |
 |---|---|---|---|---|
 | 61 | $4670 | Kashian: Oh, . You suprised me. Isn't this darkness strange? | – | tests 69 |
-| 62 | $10EC | Rein: ? I slipped and fell on the floor above. Be … | – | tests 21 62; sets 21 |
+| 62 | $10EC | Rein: ? I slipped and fell on the floor above. Be … | – | tests 21; sets 21 |
 
 | Text at cell | Begins with | Does | Flags |
 |---|---|---|---|
@@ -377,9 +377,9 @@ Objects: RoundSpinner 9, Tetsujin 9, PigDrummer 5, MaceSwinger 3, ArmoredGiant 2
 
 | Person | Cell | Begins with | Does | Flags |
 |---|---|---|---|---|
-| 139 | $1ACC | Barness: There are many strong enemies here... I'm not … | sells items (`[F6:22]`) | tests 25; sets 93 |
+| 139 | $1ACC | Barness: There are many strong enemies here... I'm not … | sells items (`[ShopItems4]`) | tests 25; sets 93 |
 | 141 | $4850 | Ferris: Is this a weapon? I can't use it, it's too heavy … | – | tests 14 261 |
-| 162 | $3270 | Hey! I followed you. Need some armor? | sells armor (`[F6:1C]`) | tests 102; sets 130; clears 3 84 |
+| 162 | $3270 | Hey! I followed you. Need some armor? | sells armor (`[ShopArmor3]`) | tests 102; sets 130; clears 3 84 |
 
 | Text at cell | Begins with | Does | Flags |
 |---|---|---|---|
@@ -484,7 +484,7 @@ Objects: FireBall 7, DragQueen 4, RoundSpinner 4, Type01 4, BlueBat 4, Woodnor 3
 | Person | Cell | Begins with | Does | Flags |
 |---|---|---|---|---|
 | 132 | $10EC | Rein: Hello . It's good to see you. I'm quitting my … | – | tests 14 |
-| 205 | $0CE4 | Come in. Look at my weapons. | sells weapons (`[F6:18]`) | sets 3 |
+| 205 | $0CE4 | Come in. Look at my weapons. | sells weapons (`[ShopWeapons4]`) | sets 3 |
 
 | Text at cell | Begins with | Does | Flags |
 |---|---|---|---|
@@ -529,7 +529,7 @@ Objects: BossAbellRuins 1.
 | 15 | $0E24 | Welcome to Toronto . This is your first visit, isn't it? | inn (Toronto) | tests 28; sets 27 28 |
 | 48 | $281C | Kashian: Hello . It's good to see you. There are lots of … | – | tests 113 |
 | 60 | $1218 | Welcome. Your room is upstairs. | – | tests 24 81 |
-| 63 | $0C9C | Oh, ? It's been a while! It's me, Meister . I decided to … | sells jades (`[F6:2A]`) | tests 4 29; sets 4 5 29 |
+| 63 | $0C9C | Oh, ? It's been a while! It's me, Meister . I decided to … | sells jades (`[ShopJades2]`) | tests 4 29; sets 4 5 29 |
 | 64 | $105C | Are you ? Thanks to you there aren't as many Monster s … | – | tests 24 81 |
 | 65 | $28E0 | There are many Dragon legends around here. People who … | – | tests 81 |
 | 66 | $26F0 | Stop it! Talk about Dragon s somewhere else! I'm busy … | – | tests 81 |
@@ -548,10 +548,10 @@ Objects: BossAbellRuins 1.
 | 107 | $0CDC | Barness: I'll check every likely place... | – | tests 77 |
 | 108 | $0EE8 | Kashian: | – | tests 77 |
 | 109 | $0EDC | Ferris: It's been 10 years since the Sapphire was … | – | tests 77 |
-| 110 | $0EE0 | Rein: ......! ? | – | tests 0 82 110 111 112 113; sets 68 106; clears 82 91 |
-| 111 | $0EDC | Barness: But somehow the Demon King's power has gotten … | – | tests 0 82 110 111 112 113 |
-| 112 | $10D8 | Kashian: Right? Right? You saw the Dragon ? | – | tests 0 82 110 111 112 113 |
-| 113 | $0EE8 | Ferris: But isn't this our chance? | – | tests 0 82 110 111 112 113 |
+| 110 | $0EE0 | Rein: ......! ? | – | tests 82; sets 68 106; clears 82 91 |
+| 111 | $0EDC | Barness: But somehow the Demon King's power has gotten … | – | tests 82 |
+| 112 | $10D8 | Kashian: Right? Right? You saw the Dragon ? | – | tests 82 |
+| 113 | $0EE8 | Ferris: But isn't this our chance? | – | tests 82 |
 | 163 | $5274 | Oh, travellers? Take a look at the books on the shelf. … | – | tests 81 |
 | 164 | $5674 | Oh, I'm so busy! | – | – |
 | 165 | $3E5C | There's a desert to the east of this village called the … | – | tests 24 |
@@ -594,20 +594,20 @@ Objects: BossAbellRuins 1.
 
 | Person | Cell | Begins with | Does | Flags |
 |---|---|---|---|---|
-| 49 | $281C | Rein: Well? Is Vanessa safe? What! I don't believe it! … | – | tests 0 49 113 180 181; sets 74 113; clears 31 32 |
+| 49 | $281C | Rein: Well? Is Vanessa safe? What! I don't believe it! … | – | tests 113; sets 74 113; clears 31 32 |
 | 50 | $4244 | Barness: A lot of people in the village believe that the … | – | tests 32; clears 31 |
 | 71 | $0E20 | Oh... The Silver Plaque ? You've brought some strange … | – | tests 24 33 |
 | 74 | $0E64 | Oh, it's you. You went to the Ancient Ruins ? The Silver … | – | tests 33 41 238 239; sets 109 |
 | 75 | $0E50 | The old guy from the Library is a character. He went to … | – | – |
 | 82 | $508C | What do you want? I am the owner of this place. Arena ? … | takes key $3F | tests 0 24 76 239; sets 41 76 |
 | 83 | $3C80 | What a good looking guy? | – | tests 81 |
-| 84 | $461C | This is not for kids, go home! | – | tests 40 50 84; sets 50 |
+| 84 | $461C | This is not for kids, go home! | – | tests 40 50; sets 50 |
 | 85 | $4620 | You can't drink this! Make do with milk! | – | tests 50 |
 | 86 | $3E28 | Do you know about the Arena ? The Arena is under this … | – | tests 41 |
 | 87 | $2494 | What? What do you want? Eh? Is that the Silver Plaque … | takes Silver Plaque, gives Life Jade | tests 0 33 42 50; sets 33 40 42 |
 | 88 | $28D0 | Oh, . Would you like some tea? What? The Silver Plaque ? … | – | tests 23 78 79 81; sets 78 |
 | 150 | $0EC8 | You look like a strong warrior... | – | tests 83 |
-| 151 | $0ED8 | Oh, a cute kid has come in. Right now I'm making a … | – | tests 0 83 150 151 152; sets 83 |
+| 151 | $0ED8 | Oh, a cute kid has come in. Right now I'm making a … | – | tests 0 83; sets 83 |
 | 152 | $10DC | Black cat's whiskers, lizard's tail... I'll have to go … | – | tests 83 |
 | 154 | $0ED8 | When we get young this shop will be busy! | – | tests 83 |
 | 155 | $10DC | Gecko Gecko Charred gecko. Snail shell... | – | tests 83 |
@@ -654,7 +654,7 @@ Objects: ArmoredGiant 1.
 | 79 | $1E3C | Oh no! I lost! My money is gone! What should I do... … | – | tests 38 |
 | 80 | $201C | Hey! You can't come behind the counter! | – | tests 36 37 38 76; sets 36 |
 | 81 | $10A4 $10A8 $10AC | Get out! This is the warrior's waiting room. | – | tests 36 |
-| 93 | $1C20 | Ferris: I've been looking for you. , Barness says he … | – | tests 74 93; sets 75 91; clears 74 |
+| 93 | $1C20 | Ferris: I've been looking for you. , Barness says he … | – | tests 74; sets 75 91; clears 74 |
 | 157 | $0EC8 | You can't use Magic or items when fighting in the Arena. … | – | – |
 | 176 | $1C1C | Having a good time? Whenever you come here it's really … | – | tests 24; sets 76 |
 | 177 | $1630 | I'm a fan of Dk.Hirai . Do you have a favorite? It's a … | – | – |
@@ -730,7 +730,7 @@ Objects: PigDrummer2 13, Type1F 5, PigDrummer3 3, GiantSkeleton 1.
 
 | Person | Cell | Begins with | Does | Flags |
 |---|---|---|---|---|
-| 147 | $0CDC | Kashian: Oh, no! What are you doing? | – | tests 88 147 |
+| 147 | $0CDC | Kashian: Oh, no! What are you doing? | – | tests 88 |
 
 | Text at cell | Begins with | Does | Flags |
 |---|---|---|---|
@@ -763,15 +763,15 @@ Objects: MaceSwinger 5, Type54 2, ArmoredGiant 1.
 
 | Person | Cell | Begins with | Does | Flags |
 |---|---|---|---|---|
-| 148 | $0EB4 | Barness: It's cold here. I hate that more than anything. … | sells items (`[F6:21]`) | tests 24 92; sets 92 93; clears 129 |
+| 148 | $0EB4 | Barness: It's cold here. I hate that more than anything. … | sells items (`[ShopItems3]`) | tests 24 92; sets 92 93; clears 129 |
 | 149 | $365C | Rein: If you wear shoes with Spikes you can walk on the … | – | tests 88 311; sets 89; clears 88 |
 | 158 | $52C4 | Kashian: Oh, I'm saved! I fell through a crack in the … | – | tests 94; sets 94 |
 | 184 | $149C | Rein: ! The kidnapped people are being held hostage! | – | tests 114; sets 114 |
 | 185 | $1A90 | Whew! That was cold. | – | tests 535 |
 | 186 | $1894 | Thank you. I'm indebted to you. | – | tests 535 |
 | 187 | $1A9C | I thought that Monster would bite me, but suprisingly, … | – | tests 535 |
-| 192 | $4AD4 | Rein: Vanessa ?! Hey, Vanessa ! | gives Stop | tests 0 90 192 193; sets 90 114 115 116; clears 86 88 |
-| 193 | $48D4 | Uhhnn... | gives Stop | tests 0 90 192 193; sets 90 114 115 116; clears 86 88 |
+| 192 | $4AD4 | Rein: Vanessa ?! Hey, Vanessa ! | – | tests 90 |
+| 193 | $48D4 | Uhhnn... | – | tests 90 |
 
 | Text at cell | Begins with | Does | Flags |
 |---|---|---|---|
@@ -839,7 +839,7 @@ Objects: Scorpion2 10, PigDrummer3 7, Type1F 2, ArmoredGiant 2, GiantSkeleton 2,
 
 | Person | Cell | Begins with | Does | Flags |
 |---|---|---|---|---|
-| 143 | $6040 | This is the basement of the weapon shop. Who would have … | sells weapons (`[F6:17]`) | sets 3 117 |
+| 143 | $6040 | This is the basement of the weapon shop. Who would have … | sells weapons (`[ShopWeapons3]`) | sets 3 117 |
 | 144 | $603C | Ramus is an idiot! He plays tricks on people in town. … | – | – |
 | 161 | $68B0 | Ferris: Somewhere in this Castle is a sword called the … | – | tests 89; clears 89 |
 | 188 | $3E90 | Rein: No!! Vanessa 's not here! | – | tests 115; sets 115 |
@@ -941,7 +941,7 @@ Objects: PigDrummer3 5, MaceSwinger3 4, Scorpion2 3.
 
 | Person | Cell | Begins with | Does | Flags |
 |---|---|---|---|---|
-| 104 | $2874 | Ferris ! | scene change | tests 0 104 105 118 |
+| 104 | $2874 | Ferris ! | – | – |
 
 ### castle_boss
 
@@ -1115,7 +1115,7 @@ Objects: Type5DFallingObject 23, Type5ATileChange 13, GhostWarrior 12, Type01 6,
 
 | Person | Cell | Begins with | Does | Flags |
 |---|---|---|---|---|
-| 198 | $26A0 | Barness: Cough! Cough! ....I should have known … | gives Phaser | tests 85 198 199; sets 85 118 135 |
+| 198 | $26A0 | Barness: Cough! Cough! ....I should have known … | gives Phaser | tests 85; sets 85 118 135 |
 | 199 | $24A0 | Kashian: ! Barness has been injured. | – | tests 85; sets 118 135 |
 
 | Text at cell | Begins with | Does | Flags |

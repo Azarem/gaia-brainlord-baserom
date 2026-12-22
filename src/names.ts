@@ -22,6 +22,8 @@ import bank04 from '../us/names/bank04.json' with { type: 'json' };
 import bank05 from '../us/names/bank05.json' with { type: 'json' };
 import bank08 from '../us/names/bank08.json' with { type: 'json' };
 import bank10 from '../us/names/bank10.json' with { type: 'json' };
+import bank06 from '../us/names/bank06.json' with { type: 'json' };
+import bank12 from '../us/names/bank12.json' with { type: 'json' };
 
 const bankNames: Record<string, string>[] = [
     bank00,
@@ -33,6 +35,8 @@ const bankNames: Record<string, string>[] = [
     bank05,
     bank08,
     bank10,
+    bank06,
+    bank12,
 ];
 
 export const names: Record<string, string> = Object.assign({}, ...bankNames);

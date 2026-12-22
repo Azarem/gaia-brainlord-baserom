@@ -1,6 +1,6 @@
 # Where each item is
 
-Written by `scripts/analysis/place-catalog.mjs` from the ROM: chests ([places.md](places.md)) and shop lists ([shops-and-arena.md](../code/shops-and-arena.md)). The shop number is the text code `[F6:n]` that opens the list; lists that hold only filler goods are included. Gifts from people are in the "Does" column of places.md. Enemy drops are not listed.
+Written by `scripts/analysis/place-catalog.mjs` from the ROM: chests ([places.md](places.md)) and shop lists ([shops-and-arena.md](../code/shops-and-arena.md)). The shop number is the number of the text code (`[ShopWeapons1]` = 15, [text.md](../code/text.md)) that opens the list; lists that hold only filler goods are included. Gifts from people are in the "Does" column of places.md. Enemy drops are not listed.
 
 ## Item
 

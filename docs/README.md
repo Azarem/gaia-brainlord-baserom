@@ -15,6 +15,7 @@ What the mapping of the US ROM found out. Everything here was read from the code
 | [shops-and-arena.md](code/shops-and-arena.md) | shop lists, the arena |
 | [menus.md](code/menus.md) | windows, menus, the field menu |
 | [text.md](code/text.md) | text codes, dictionary, where the texts are |
+| [unknown-data.md](code/unknown-data.md) | free space, and data nobody reads |
 | [saving.md](code/saving.md) | save files, checks, return points |
 | [sound.md](code/sound.md) | the sound package, replacing samples and songs |
 | [blocks.md](code/blocks.md) | list of all code and data blocks (generated) |

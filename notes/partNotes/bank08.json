@@ -1,4 +1,5 @@
 {
+    "Bg2ParallaxHalf": "Room routine: layer 2 moves half as fast as the camera.",
     "CameraScrollBg2": "Layer 2 follows the camera at the same speed.",
     "CameraScrollX": "Moves the background and marks new columns.",
     "CameraScrollY": "Moves the background and marks new rows.",

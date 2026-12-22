@@ -2,7 +2,7 @@
 
 ## Shop lists
 
-25 lists at `$C1:83C2`, 64 bytes each: 16 entries (`shop_entry`) of an item word (category and id, see [items.md](items.md)) and a flag number. A text opens a list with the code `[F6:n]` ([text.md](text.md)). `scripts/analysis/shop-lists.mjs` prints them (`25 0183C2` for all).
+25 lists at `$C1:83C2`, 64 bytes each: 16 entries (`shop_entry`) of an item word (category and id, see [items.md](items.md)) and a flag number. A text opens a list with a code such as `[ShopWeapons1]` ([text.md](text.md)). `scripts/analysis/shop-lists.mjs` prints them (`25 0183C2` for all).
 
 | Kind | Text codes | Lists | In use |
 |---|---|---|---|
@@ -20,15 +20,15 @@ Paying is `GoldPay` (`$72` from the gold at `$0374`, carry set if there is not e
 
 Checks against the walkthrough:
 
-- `[F6:24]` sells Magic Shield 6000, Impulse 8000, Bound 7000 and Slow 5000: the magic shop of Arcs.
-- `[F6:25]` adds Flame Ring, Fire Ball, Lightning and Ghost: the magic shop of Toronto.
-- `[F6:29]` has the five jades of the jade merchant and their prices.
+- `[ShopMagic1]` sells Magic Shield 6000, Impulse 8000, Bound 7000 and Slow 5000: the magic shop of Arcs.
+- `[ShopMagic2]` adds Flame Ring, Fire Ball, Lightning and Ghost: the magic shop of Toronto.
+- `[ShopJades1]` has the five jades of the jade merchant and their prices.
 
 The Arcs and Toronto inns: see Return points in [room-loading.md](room-loading.md).
 
 Which room each other list belongs to needs the dialogue text.
 
-## The `[F6:n]` table
+## The table of text routines
 
 `text_routines_02C49B`: 140 long code pointers. Unused numbers point to the shared empty routine `$C2:C63F`. The routines from `$C2:1BDA` to `$C2:77..` are inns, shops, the arena and events; most were never run in a logged play and are decoded from this table and the menu tables (`JSL $C0:153C`, handler list in `$88`).
 
