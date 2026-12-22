@@ -233,6 +233,8 @@
     "111426": "Event3AStaffRollObject2",
     "111561": "Event3AStep3",
     "111721": "Event3AStep4",
+    "111832": "Event3AStep4Vram",
+    "111860": "Event3AStep3Vram",
     "111922": "SpawnType5ATileChange",
     "111951": "Type5ATileChangeObject",
     "111980": "FallingObjectsStep1",
