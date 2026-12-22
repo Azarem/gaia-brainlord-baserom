@@ -279,7 +279,7 @@
             "index": 1152,
             "parts": {
                 "bytes_140000": { "start": 1310720, "end": 1310728, "type": "Byte" },
-                "code_140008": { "start": 1310728, "end": 1311532, "type": "Code" },
+                "TitleSeqMenuObject": { "start": 1310728, "end": 1311532, "type": "Code" },
                 "words_14032C": { "start": 1311532, "end": 1311544, "type": "Word" },
                 "SaveSlotsUsed": { "start": 1311544, "end": 1311835, "type": "Code" },
                 "words_14045B": { "start": 1311835, "end": 1311837, "type": "Word" },
@@ -389,7 +389,7 @@
                 "code_table_01ED54": { "start": 126292, "end": 126298, "type": "@Code" },
                 "DebugSetOn": { "start": 126298, "end": 126621, "type": "Code" },
                 "menu_01EE9D": { "start": 126621, "end": 126628, "type": "menu_1" },
-                "code_01EEA4": { "start": 126628, "end": 127009, "type": "Code" },
+                "DebugMenuMemoryObject": { "start": 126628, "end": 127009, "type": "Code" },
                 "warp_list_01F021": { "start": 127009, "end": 129280, "type": "@map_entry" }
             }
         },
@@ -686,7 +686,7 @@
                 "anim_def_020527": { "start": 132391, "end": 132396, "type": "anim_def" },
                 "frame_def_02052C": { "start": 132396, "end": 132402, "type": "frame_def" },
                 "anim_def_020532": { "start": 132402, "end": 132407, "type": "anim_def" },
-                "code_020537": { "start": 132407, "end": 132731, "type": "Code" },
+                "AttackBowObject": { "start": 132407, "end": 132731, "type": "Code" },
                 "words_02067B": { "start": 132731, "end": 132747, "type": "Word" },
                 "pointer_table_02068B": { "start": 132747, "end": 132759, "type": "@anim_def" },
                 "words_020697": { "start": 132759, "end": 132775, "type": "Word" },
@@ -698,11 +698,11 @@
                 "move_scripts_table_02072E": { "start": 132910, "end": 132958, "type": "@move_script" },
                 "move_script_02075E": { "start": 132958, "end": 132986, "type": "move_script" },
                 "words_02077A": { "start": 132986, "end": 133002, "type": "Word" },
-                "code_02078A": { "start": 133002, "end": 133678, "type": "Code" },
+                "AttackBoomerangObject": { "start": 133002, "end": 133678, "type": "Code" },
                 "words_020A2E": { "start": 133678, "end": 133694, "type": "Word" },
                 "words_020A3E": { "start": 133694, "end": 133714, "type": "Word" },
                 "box_020A52": { "start": 133714, "end": 133722, "type": "box" },
-                "code_020A5A": { "start": 133722, "end": 133780, "type": "Code" }
+                "Event18ObjectChildObject": { "start": 133722, "end": 133780, "type": "Code" }
             }
         },
         "jade_objects": {
