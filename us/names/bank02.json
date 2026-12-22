@@ -1,7 +1,8 @@
 {
     "131073": "HdmaTableSwap",
-    "131139": "HdmaTableAdd",
-    "131211": "HdmaTableAppend",
+    "131139": "HdmaTable0Add",
+    "131211": "HdmaTable1Add",
+    "131278": "HdmaTable2Add",
     "131345": "ScrollEffectsHdmaChannels",
     "131618": "ScrollEffectsStep1",
     "131841": "ScrollEffectsStep2",

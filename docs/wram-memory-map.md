@@ -90,8 +90,12 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$01A5` | `m7d_split` | 2 |  | `native_irq_00F701` |
 | `$01A7` | `m7x_offset` | 2 | added to the scroll value for `M7X` | `WriteScrollRegisters` |
 | `$01A9` | `m7y_offset` | 2 | added to the scroll value for `M7Y` | `WriteScrollRegisters` |
+| `$01AB` | `hdma_table0_end` | 2 | where the next entry of the HDMA table of channel 0 goes, in `$7E` (`$8C00` or `$9200` at the start of a frame) | `HdmaTableSwap`, `HdmaTable0Add` |
+| `$01AD` | `hdma_table1_end` | 2 | the same for channel 1 (`$8E00` or `$9400`) | `HdmaTable1Add` |
+| `$01AF` | `hdma_table2_end` | 2 | the same for channel 2 (`$9000` or `$9600`) | `HdmaTable2Add` |
 | `$01B1` | `hdma_enable_next` | 1 | channels for the next frame, cleared when taken | `HdmaTableSwap` |
 | `$01B4` | `hdma_enable` | 1 | value written to `HDMAEN` | `HdmaTableSwap` |
+| `$01B5` | `hdma_tables_fixed` | 1 | not 0: the tables are not swapped each frame and `HdmaTable0Add` does not end the table | `HdmaTableSwap`, `ScrollEffectsHdmaChannels` |
 | `$01B8` | `debug_unlocked` | 1 | `$56` = the debug menu can be opened | `code_01DC54` |
 | `$01B9` | `debug_time` | 1 | switched by the debug page Time | `DebugTimeOn`, `DebugTimeOff` |
 | `$01BC` | `debug_slow` | 1 | switched by the debug page Slow | `DebugSlowOn`, `DebugSlowOff` |
@@ -132,6 +136,7 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$037B` | `after_fade_in` | 1 | number of the thing to do after the fade-in (texts, the end of an arena match), 0 = nothing; the main menu stays closed until then | `code_00C15B`, `MenuMainStep1` |
 | `$037C` | `save_slot` | 2 | file in use, 0 or 1 | `SaveLoad`, `SaveGame` |
 | `$037E` | `return_point` | 1 | number of the return point used after a defeat | `PlayerReturn` |
+| `$037F` | `return_fade_in_text` | 1 | copied to `after_fade_in` when the player is brought back to a return point | `PlayerReturn` |
 | `$0382` | `gold_to_add` | 2 | gold that is still counted up in the status display | `ItemMagicWalletObject` |
 | `$0384` | `object_free_read` | 2 | ring `$7E:8000` of free object slots | `ObjectSpawn` |
 | `$0386` | `object_free_write` | 2 | | `ObjectUnlink` |
@@ -140,6 +145,7 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$038C` | `music_current` | 2 | music word that plays, `$FFFF` = none | `Event30MusicIfFlag`, `RoomLoad` |
 | `$038F` | `music_next` | 2 | music word that was asked for | `MusicStopIfChanged`, `RoomLoad` |
 | `$0392` | `demo_number` | 1 | which of the three title demos comes next | `code_000B66` |
+| `$0393` | `title_start_allowed` | 1 | set once the Push Start screen has run its time; then Start also works during the demo | `TitleSeqPushStartTest`, `TitleStartPressed` |
 | `$0394` | `pause_a` | 1 | pause counters. While one is set most objects stand still; `pause_a` also stops the display queue | `MainLoopObjects` |
 | `$0395` | `pause_a_change` | 1 | added to it at the end of the frame | `MainLoopObjects` |
 | `$0396` | `pause_b` | 1 | | `MainLoopObjects` |
@@ -197,6 +203,7 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$03DF` | `text_wait` | 1 | steps left while the box scrolls or closes; bit 0 = the Yes / No box is open | `TextJump`, `TextYesNo` |
 | `$03E0` | `text_highlight` | 1 | switched by character `$82` | `TextHighlight` |
 | `$03E1` | `text_routine_state` | 1 | 1 = the routine called with `$F6` runs, 2 = the text ends with it | `TextCallRoutine` |
+| `$03E2` | `typing_sound_on` | 1 | not 0 while the typing sound plays | `TypingSoundStart`, `TypingSoundStop` |
 | `$0460` | `status_display_off` | 1 | not 0: HP, gold and jades are not drawn | `Event37`, `PlayerAndCompanionsRun` |
 | `$046A` | `camera_lock` | 2 | not 0: the camera does not follow the player | `PlayerCameraFollow` |
 | `$0474` | `player_step_x` | 2 | added once to the position of the player | `code_005CB8` |
