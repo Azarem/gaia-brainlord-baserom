@@ -39,6 +39,9 @@
     "139": "arg_ptr4",
     "140": "arg_ptr4+1",
     "141": "arg_ptr4+2",
+    "148": "jade_stats_ptr",
+    "149": "jade_stats_ptr+1",
+    "150": "jade_stats_ptr+2",
     "151": "record_ptr",
     "152": "record_ptr+1",
     "153": "record_ptr+2",
@@ -403,5 +406,13 @@
     "3964": "obj_speed_table+2",
     "3965": "obj_tile_box",
     "3966": "obj_tile_box+1",
-    "3967": "obj_tile_box+2"
+    "3967": "obj_tile_box+2",
+    "8279360": "sound_queue_ring",
+    "8290648": "event_flags",
+    "8290776": "spawn_list_copy",
+    "8322432": "sound_set_song_places",
+    "8322560": "sound_set_effect_places",
+    "8322688": "sound_set_instrument_places",
+    "8322816": "sound_set_sample_places",
+    "8322944": "sound_sample_list"
 }

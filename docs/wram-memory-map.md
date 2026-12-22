@@ -31,6 +31,7 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$0088` | `arg_ptr3` | 3 | third long pointer | everywhere |
 | `$008B` | `arg_ptr4` | 3 | fourth long pointer | everywhere |
 | `$0097` | `record_ptr` | 3 | record found by `ItemRecordFind`, `JadeRecordFind`, `ArenaMatchFind` | `item_functions` |
+| `$0094` | `jade_stats_ptr` | 3 | record of a jade in the ROM, found by `JadeStatsFind` | `JadeStatsFind`, `EnemyDropsJadeAdd50` |
 | `$009E` | `anim_ended` | 1 | `$FF` when the animation went back to its first frame in this call, else 0 | `sprite_animation` |
 | `$009F` | `anim_new_frame` | 1 | `$FF` when a new frame was set up in this call, else 0 | `sprite_animation` |
 | `$00A1` | `random_seed` | 2 | seed of `RandomNext` | `RandomNext`, `emulation_reset_00F7FA` |
@@ -259,6 +260,14 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$0F71` | `obj_cell_stop` | 1 | object +`$71`: which cell properties stop it | `ObjectMoveCollide` |
 | `$0F7A` | `obj_speed_table` | 3 | object +`$7A`: speed table, bank `$D4` | `ObjectSetSpeed4` |
 | `$0F7D` | `obj_tile_box` | 3 | object +`$7D`: tile box | `ObjectMoveCollide` |
+| `$7E5540` | `sound_queue_ring` | 1 | ring of 64 sound numbers (`SoundQueuePush`, `SoundQueueRun`) | `SoundQueuePush` |
+| `$7E8158` | `event_flags` | 1 | event flags, bit array ([event-flags.md](event-flags.md)) | `FlagSet` |
+| `$7E81D8` | `spawn_list_copy` | 1 | copy of the room's spawn list, 7 bytes per record | `ListLoadRecords` |
+| `$7EFD80` | `sound_set_song_places` | 1 | 128 bytes: place in the sound set by song number, `$FF` = not in the set | `SoundSetTablesClear` |
+| `$7EFE00` | `sound_set_effect_places` | 1 | 128 bytes: place in the sound set by effect number | `SoundSetTablesClear` |
+| `$7EFE80` | `sound_set_instrument_places` | 1 | 128 bytes: place in the sound set by instrument number | `SoundSetTablesClear` |
+| `$7EFF00` | `sound_set_sample_places` | 1 | 128 bytes: place in the sound set by sample number | `SoundSendInstrumentsNext` |
+| `$7EFF80` | `sound_sample_list` | 1 | 128 bytes: the samples to send, in order | `SoundSendSamplesNext` |
 
 ## Objects and items
 
