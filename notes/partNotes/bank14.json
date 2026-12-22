@@ -261,6 +261,8 @@
     "PigDrummer3Frame": "Every frame: far away, jades, drawing, hits.",
     "PigDrummer3Frame1": "Every frame: far away, drawing, hits.",
     "PigDrummer3Frame2": "Every frame: far away, drawing, hits.",
+    "PigDrummer3HitCheck": "Sets its hit box; unless its hit timer runs, the attack, magic and shield checks, and hits the player when none of them hit it.",
+    "PigDrummer3HitCheckAt": "As PigDrummer3HitCheck with the box already in arg_ptr1.",
     "PigDrummer3Object": "Object spawned by PigDrummer3.",
     "PigDrummer3SpriteUpload": "On a new frame lowers sheets_queued (carry clear), otherwise uploads the sprite.",
     "PlayerReturn": "Halves the gold and enters the last return point.",

@@ -211,6 +211,8 @@
     "1345730": "SpawnPigDrummer3",
     "1345773": "PigDrummer3Object",
     "1345824": "PigDrummer3Frame",
+    "1345933": "PigDrummer3HitCheck",
+    "1345946": "PigDrummer3HitCheckAt",
     "1345993": "PigDrummer3Frame1",
     "1346053": "PigDrummer3SpriteUpload",
     "1346068": "PigDrummer3AnimByDirection",
