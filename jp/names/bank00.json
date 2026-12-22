@@ -299,6 +299,7 @@
   "48148": "VBlankQueueReset",
   "48163": "VBlankQueuePush",
   "48278": "emulation_reset_00F7FASub4",
+  "48403": "VblankQueueFull",
   "48422": "VramWordQueueReset",
   "48431": "VramWordQueueRun",
   "48546": "emulation_reset_00F7FASub6",

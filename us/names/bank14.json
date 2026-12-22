@@ -186,6 +186,8 @@
     "1344271": "SpawnLaserTurretA",
     "1344314": "LaserTurretBObject",
     "1344432": "LaserTurretStep1",
+    "1344724": "LaserTurretSpawnMoving",
+    "1344747": "LaserTurretSpawn",
     "1344986": "LaserTurretStep2",
     "1345095": "LaserTurretStep3",
     "1345113": "LaserTurretStep4",
