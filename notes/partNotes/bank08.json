@@ -34,7 +34,7 @@
     "MapUnpackLayer1": "Unpacks the map of layer 1 into 128 x 128 cells in work RAM, through the metatiles of the room.",
     "MapUnpackLayer2": "Unpacks the map of layer 2 the same way.",
     "Mode7ScreenLoad": "Loads a Mode 7 screen.",
-    "PlayerCameraFollow": "Keeps the player inside the room and moves the camera with it ($046A not 0: does nothing).",
+    "PlayerCameraFollow": "Keeps the player inside the room and moves the camera with it (camera_lock not 0: does nothing).",
     "PlayerFollowObject": "The player gets the position of this object.",
     "RoomColorMathAll": "Color math on, main screen BG1, BG2, BG3 and sprites.",
     "RoomColorMathNoBg2": "Color math on, main screen BG1, BG3 and sprites, and no room handler.",

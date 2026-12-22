@@ -79,7 +79,7 @@
     "183219": "$88 and up are words of the dictionary",
     "183229": "number x 3",
     "183248": "pointer to the word",
-    "183262": "$03DC = place inside the word",
+    "183262": "text_word_pos = place inside the word",
     "183273": "$82 inside a word switches the highlight, too",
     "183666": "character x 32: 16 characters per row of the font",
     "183675": "column part",

@@ -32,9 +32,9 @@
     "SoundSetRead": "Pointers and counts of the three lists of set $1A.",
     "SoundSetReadNext": "Reads the lists of the set when it is the one asked for, otherwise jumps over it.",
     "SoundSetSend": "Sends set $1A: instruments, samples, effects, songs and their number tables.",
-    "SoundSetTablesClear": "Fills the five tables of 128 numbers from $7EFD80 with $FF (not in this set).",
-    "SoundSetTablesSend": "Sends the number tables of songs, effects and others from $7EFD80 to the sound chip.",
+    "SoundSetTablesClear": "Fills the five tables of 128 numbers from sound_set_song_places with $FF (not in this set).",
+    "SoundSetTablesSend": "Sends the number tables of songs, effects and others from sound_set_song_places to the sound chip.",
     "SoundSongSetFind": "Song A: carry clear = the loaded set has it or none has; carry set = set $1A has it and must be sent.",
     "SoundSongSetFindSub": "Called only by SoundSongSetFind.",
-    "SoundUploadReset": "Clears the start of the sound code's direct page (from $1F00) and of $7EFD80, then sets $1A to $FFFF."
+    "SoundUploadReset": "Clears the start of the sound code's direct page (from $1F00) and of sound_set_song_places, then sets $1A to $FFFF."
 }
