@@ -166,7 +166,7 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$03AB` | `return_point_here` | 1 | return point of this place; saving and staying at an inn use it | `SaveGame`, `TextFn08InnArcs` |
 | `$03AC` | `scene_reload` | 1 | not 0: load the room of `map_entry_next` | `GameSceneReload` |
 | `$03AE` | `text_box_low` | 1 | not 0: the dialogue box stands 32 lines lower | `TextFn44BoxPlaceLower`, `MenuMainStep1` |
-| `$03AF` | `scroll_effect_on` | 1 | set by `code_02018F` and load event `$24`; no reader found | `code_02018F` |
+| `$03AF` | `scroll_effect_on` | 1 | set by `Event36Object` and load event `$24`; no reader found | `Event36Object` |
 | `$03B0` | `room_no_cell_timers2` | 1 | room header +51 bit 0: `CellTimersStart2` is not run | `RoomLoad`, `code_08D5F4` |
 | `$03B2` | `room_no_cell_timers1` | 1 | room header +51 bit 2: `CellTimersStart1` is not run | `RoomLoad`, `code_08D35F` |
 | `$03B3` | `room_no_warp_gate` | 1 | room header +20 bit 1: the Warp Gate cannot be used, and the main menu has 4 entries, not 5 | `ItemUse`, `MenuMainStep4` |

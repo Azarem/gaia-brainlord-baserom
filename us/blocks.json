@@ -64,7 +64,7 @@
                 "anim_def_01A68F": { "start": 108175, "end": 108272, "type": "anim_def" },
                 "anim_def_01A6F0": { "start": 108272, "end": 108277, "type": "anim_def" },
                 "anim_def_01A6F5": { "start": 108277, "end": 108282, "type": "anim_def" },
-                "code_01A6FA": { "start": 108282, "end": 108996, "type": "Code" }
+                "TitleSeqStartObject": { "start": 108282, "end": 108996, "type": "Code" }
             }
         },
         "event_3d": {
@@ -104,7 +104,7 @@
                 "frame_def_01B9E5": { "start": 113125, "end": 113567, "type": "frame_def" },
                 "anim_def_01BB9F": { "start": 113567, "end": 113572, "type": "anim_def" },
                 "anim_def_01BBA4": { "start": 113572, "end": 113577, "type": "anim_def" },
-                "code_01BBA9": { "start": 113577, "end": 114132, "type": "Code" },
+                "Event3AStaffRollObject4": { "start": 113577, "end": 114132, "type": "Code" },
                 "frame_def_01BDD4": { "start": 114132, "end": 114213, "type": "frame_def" },
                 "anim_def_01BE25": { "start": 114213, "end": 114218, "type": "anim_def" },
                 "Event3AObjectsGfxShare": { "start": 114218, "end": 114326, "type": "Code" }
@@ -719,7 +719,7 @@
                 "anim_def_03070D": { "start": 198413, "end": 198430, "type": "anim_def" },
                 "anim_def_03071E": { "start": 198430, "end": 198605, "type": "anim_def" },
                 "pointer_table_0307CD": { "start": 198605, "end": 198701, "type": "@anim_def" },
-                "code_03082D": { "start": 198701, "end": 198941, "type": "Code" },
+                "JadeObjectsSpawn82DObject": { "start": 198701, "end": 198941, "type": "Code" },
                 "box_03091D": { "start": 198941, "end": 198949, "type": "box" },
                 "JadeFoundation": { "start": 198949, "end": 199029, "type": "Code" },
                 "frame_def_030975": { "start": 199029, "end": 199361, "type": "frame_def" },
@@ -913,7 +913,7 @@
             "movable": true,
             "index": 3840,
             "parts": {
-                "code_14F72C": { "start": 1373996, "end": 1374164, "type": "Code" },
+                "AttackFireSwordObject": { "start": 1373996, "end": 1374164, "type": "Code" },
                 "words_14F7D4": { "start": 1374164, "end": 1374180, "type": "Word" },
                 "words_14F7E4": { "start": 1374180, "end": 1374182, "type": "Word" },
                 "words_14F7E6": { "start": 1374182, "end": 1374196, "type": "Word" }
@@ -2215,7 +2215,7 @@
                 "Event39": { "start": 1366291, "end": 1367819, "type": "Code" },
                 "tile_frames_14DF0B": { "start": 1367819, "end": 1367898, "type": "tile_frames" },
                 "tile_pieces_14DF5A": { "start": 1367898, "end": 1368220, "type": "tile_pieces" },
-                "code_14E09C": { "start": 1368220, "end": 1368458, "type": "Code" }
+                "DragonStep8Object": { "start": 1368220, "end": 1368458, "type": "Code" }
             }
         }
     },
@@ -2797,7 +2797,7 @@
                 "speeds_14808F": { "start": 1343631, "end": 1343639, "type": "&speed_table$D4" },
                 "code_148097": { "start": 1343639, "end": 1343799, "type": "Code" },
                 "speeds_148137": { "start": 1343799, "end": 1343831, "type": "&speed_table$D4" },
-                "code_148157": { "start": 1343831, "end": 1344176, "type": "Code" }
+                "TornadoObjectChild": { "start": 1343831, "end": 1344176, "type": "Code" }
             }
         }
     },
