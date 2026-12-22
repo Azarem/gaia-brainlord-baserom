@@ -7,7 +7,7 @@ Each block is one file in `extracted/<group>/[<scene>/]<block>.asm`. The list co
 - A block is in an area's group when only rooms of that area use it, and has a scene when only one room does. "Type" is the object type of [object-types.md](object-types.md), "event" and "trigger" are the numbers of [room-loading.md](room-loading.md).
 - Names say what the code was read to do. Numbered names (`event_0c`, `enemy_1f`) are not identified further.
 
-129 of 184 blocks are marked `movable` ("yes" in the tables): a rebuild may place them in another bank, in the same half. The others keep their bank (`?BANK`). `scripts/analysis/find-movable.mjs` decides this from the listing and prints the reason for each pinned block:
+130 of 185 blocks are marked `movable` ("yes" in the tables): a rebuild may place them in another bank, in the same half. The others keep their bank (`?BANK`). `scripts/analysis/find-movable.mjs` decides this from the listing and prints the reason for each pinned block:
 
 - **vectors**, **mirror**: the interrupt code and the two sound blocks need a certain bank;
 - **raw**: bytes no code is known to read;
@@ -49,7 +49,7 @@ Engine: boot, scenes, object lists, palettes, video, sound, text
 | `$C8:C000` | 2141 | `scene_loading` | yes |  | loads a room or a Mode 7 picture |
 | `$C8:C85D` | 2767 | `map_scroll` | yes |  | camera and map drawing |
 | `$C8:D32C` | 2956 | `map_tile_effects` | yes |  | animated tiles and later map changes |
-| `$D0:0000` | 2139 | `staff_roll_texts` | yes | cutscene_house | the staff roll, read by Event3AStaffRollObject2 of load event 3A |
+| `$D0:0000` | 2139 | `staff_roll_texts` | yes | cutscene_house | the staff roll, read by code_01B342 of load event 3A |
 | `$D4:0000` | 1710 | `save_data` | yes |  | save slots, checks, copies |
 | `$D4:1315` | 543 | `return_points` | yes |  | return point after a load, warp |
 
@@ -81,6 +81,7 @@ The player, weapons, magic, jades
 | `$C0:8000` | 7158 | `player_collision` |  |  | tiles and objects around the player, attack boxes, magic charge |
 | `$C0:9BF6` | 2130 | `item_use` | yes |  | animation tables of the player, then the use of an item chosen in the menu |
 | `$C0:A448` | 5935 | `item_effects` | yes |  | effects of used items, started by the menu, and their animations |
+| `$C0:BB77` | 152 | `player_hit_boxes` | yes |  | PlayerBodyBoxSet, PlayerShieldBoxSet (X = the player) |
 | `$C2:050B` | 1417 | `player_shots` |  |  | the two objects at $0B00 and $0B80, which start in front of the player |
 | `$C3:0000` | 7005 | `jade_objects` |  |  | the two objects at $0A00 and $0A80, one per equipped jade, table by jade id in jade_table_0300D1 |
 | `$C3:C851` | 9707 | `spells` |  |  | one spell object per magic id |
@@ -94,7 +95,7 @@ Helpers that many other blocks call
 
 | Start | Bytes | Block | Movable | Scene | What it holds |
 |---|---|---|---|---|---|
-| `$C0:BB77` | 376 | `hit_checks` | yes |  | BoxToWorld, HitPlayer |
+| `$C0:BC0F` | 224 | `hit_checks` | yes |  | BoxToWorld, HitPlayer |
 | `$C2:0A94` | 411 | `object_records` | yes |  | objects described by a record |
 | `$C2:0C2F` | 2515 | `item_functions` | yes |  | item records and list, equipment, experience |
 | `$C2:1602` | 617 | `object_searches` | yes |  | finds objects near another one |

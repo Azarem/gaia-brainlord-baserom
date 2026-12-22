@@ -219,6 +219,7 @@
             }
         },
         "sound_upload": {
+            "direct": 7936,
             "parts": {
                 "SoundCall": { "start": 294912, "end": 294914, "type": "Code" },
                 "binary_048002": { "start": 294914, "end": 294930, "type": "Binary" },
@@ -660,6 +661,13 @@
                 "ItemDrink": { "start": 47632, "end": 47991, "type": "Code" }
             }
         },
+        "player_hit_boxes": {
+            "movable": true,
+            "index": 2176,
+            "parts": {
+                "PlayerBodyBoxSet": { "start": 47991, "end": 48143, "type": "Code" }
+            }
+        },
         "player_shots": {
             "index": 3840,
             "parts": {
@@ -910,7 +918,7 @@
             "movable": true,
             "index": 3840,
             "parts": {
-                "PlayerBodyBoxSet": { "start": 47991, "end": 48367, "type": "Code" }
+                "BoxToWorld": { "start": 48143, "end": 48367, "type": "Code" }
             }
         },
         "object_records": {

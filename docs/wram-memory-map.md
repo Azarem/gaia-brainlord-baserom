@@ -7,12 +7,33 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | Address | Size | Use | Seen in |
 |---|---|---|---|
 | `$72`–`$7F` | | arguments and scratch values | everywhere |
-| `$82`–`$8D` | 3 each | long pointers for arguments (`$82`, `$85`, `$88`, `$8B`) | everywhere |
 
 ## Named addresses
 
 | Address | Name | Size | Use | Seen in |
 |---|---|---|---|---|
+| `$0000` | `body_box_left` | 2 | body box of the player in the room, +`$1000` (`HitPlayer` tests boxes against it) | `PlayerBodyBoxSet`, `HitPlayerSub` |
+| `$0002` | `body_box_right` | 2 |  | `PlayerBodyBoxSet` |
+| `$0004` | `body_box_top` | 2 |  | `PlayerBodyBoxSet` |
+| `$0006` | `body_box_bottom` | 2 |  | `PlayerBodyBoxSet` |
+| `$0008` | `body_box_owner` | 2 | slot that owns the body box; 0 = the player cannot be hit this frame | `PlayerBodyBoxSet`, `MainLoopObjects` |
+| `$0014` | `shield_box_left` | 2 | box of the raised shield in the room, +`$1000` | `PlayerShieldBoxSet`, `BoxTouchesShield` |
+| `$0016` | `shield_box_right` | 2 |  | `PlayerShieldBoxSet` |
+| `$0018` | `shield_box_top` | 2 |  | `PlayerShieldBoxSet` |
+| `$001A` | `shield_box_bottom` | 2 |  | `PlayerShieldBoxSet` |
+| `$001C` | `shield_box_owner` | 2 | slot that owns the shield box | `PlayerShieldBoxSet`, `EnemyHitByShieldQuiet` |
+| `$0064` | `box_left` | 2 | box of the calling object in the room (`BoxToWorld`) | `BoxToWorld`, `BoxTouches` |
+| `$0066` | `box_right` | 2 |  | `BoxToWorld` |
+| `$0068` | `box_top` | 2 |  | `BoxToWorld` |
+| `$006A` | `box_bottom` | 2 |  | `BoxToWorld` |
+| `$0082` | `arg_ptr1` | 3 | first long pointer given to a routine | everywhere |
+| `$0085` | `arg_ptr2` | 3 | second long pointer | everywhere |
+| `$0088` | `arg_ptr3` | 3 | third long pointer | everywhere |
+| `$008B` | `arg_ptr4` | 3 | fourth long pointer | everywhere |
+| `$0097` | `record_ptr` | 3 | record found by `ItemRecordFind`, `JadeRecordFind`, `ArenaMatchFind` | `item_functions` |
+| `$009E` | `anim_ended` | 1 | `$FF` when the animation went back to its first frame in this call, else 0 | `sprite_animation` |
+| `$009F` | `anim_new_frame` | 1 | `$FF` when a new frame was set up in this call, else 0 | `sprite_animation` |
+| `$00A1` | `random_seed` | 2 | seed of `RandomNext` | `RandomNext`, `emulation_reset_00F7FA` |
 | `$00A5` | `nmi_flag` | 1 | bit 0: set by the NMI, the main loop waits for it | `native_nmi_00F74A`, `MainLoop` |
 | `$00A9` | `player_action` | 2 | what the player's action does (number of an entry in a routine table) | [room-loading.md](code/room-loading.md) |
 | `$00AC` | `text_speed` | 1 | text speed | `TextStep` |
@@ -20,6 +41,7 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$00B3` | `cell_props_ptr` | 3 | cell properties of the room | `PlayerPushCell` |
 | `$00BC` | `buffer_7f_ptr` | 3 | bank `$7F` buffer (cell map; also the stack of the flood fill) | `emulation_reset_00F7FA`, `ShowConnectedFill` |
 | `$00C5` | `object_running` | 2 | slot of the object that is running | `MainLoopObjects` |
+| `$00CF` | `sheets_queued` | 1 | sprite sheets queued for upload in this frame, at most 2 | `AnimStart`, `SpriteUploadFull` |
 | `$0120` | `sprite_palette_ids` | 1 | 6 places of 2 bytes: palette id, then its number of users | `SpritePaletteAlloc` |
 | `$0121` | `sprite_palette_users` | 1 |  | `SpritePaletteAlloc`, `SpritePaletteFree` |
 | `$0130` | `sprite_sheet_users` | 1 | 6 places of 5 bytes: number of users, then the pointer to the graphics | `SpriteSheetShare`, `SpriteSheetFree` |
@@ -175,6 +197,8 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$08A1` | `player_x` | 2 | field +`$21` of the player's slot | `PlayerFollowObject` |
 | `$08A4` | `player_y` | 2 | field +`$24` | `PlayerFollowObject` |
 | `$08AB` | `player_jump_y` | 1 | field +`$2B`: height above the ground, negative in the air | `PowerCapsuleEffect`, `code_034C0F` |
+| `$08B2` | `player_body_box` | 3 | field +`$32`: the player's body box | `PlayerBodyBoxSet` |
+| `$08B8` | `player_shield_box` | 3 | field +`$38`: the box of the raised shield | `PlayerShieldBoxSet` |
 | `$08BB` | `player_guard` | 1 | field +`$3B`; raised by the Drop of Protect | `ItemDropOfProtect`, `PlayerDefensePower` |
 | `$08C2` | `player_hp` | 2 | field +`$42` | `HitPlayer`, `HpDraw` |
 | `$08C4` | `player_hp_max` | 2 | field +`$44` | `HpAddOne`, `HpDraw` |
