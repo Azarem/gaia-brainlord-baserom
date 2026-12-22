@@ -11,7 +11,7 @@
     "ArenaFightersStep4": "Handler step; set by code_14EAAA, code_14EC66.",
     "ArenaFightersStep5": "Handler step; set by code_14EDAA, code_14EF66.",
     "ArenaFightersStep6": "Handler step; set by code_14F0A2, ArenaFightersStep7, ArenaFightersStep8.",
-    "ArenaFightersStep7": "Handler step; set by code_14F176.",
+    "ArenaFightersStep7": "Handler step; set by ArenaFightersHitChecks.",
     "ArenaFightersStep8": "Handler step; set by code_14F2EB.",
     "ArenaMatchStartSub": "Called only by ArenaMatchStart.",
     "BlockSpotIsFree": "Tests the four corners of a 32 x 32 spot.",

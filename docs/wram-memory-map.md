@@ -196,7 +196,7 @@ Addresses in bank `$7E` (`$0000`–`$1FFF` is also visible in the banks `$00`–
 | `$089F` | `player_flags` | 1 | field +`$1F`: bits of the player's state; bit 6 is set by things that push the player | `PlayerAndCompanionsRun` |
 | `$08A1` | `player_x` | 2 | field +`$21` of the player's slot | `PlayerFollowObject` |
 | `$08A4` | `player_y` | 2 | field +`$24` | `PlayerFollowObject` |
-| `$08AB` | `player_jump_y` | 1 | field +`$2B`: height above the ground, negative in the air | `PowerCapsuleEffect`, `code_034C0F` |
+| `$08AB` | `player_jump_y` | 1 | field +`$2B`: height above the ground, negative in the air | `PowerCapsuleEffect`, `FireBallPlayerNearGround` |
 | `$08B2` | `player_body_box` | 3 | field +`$32`: the player's body box | `PlayerBodyBoxSet` |
 | `$08B8` | `player_shield_box` | 3 | field +`$38`: the box of the raised shield | `PlayerShieldBoxSet` |
 | `$08BB` | `player_guard` | 1 | field +`$3B`; raised by the Drop of Protect | `ItemDropOfProtect`, `PlayerDefensePower` |

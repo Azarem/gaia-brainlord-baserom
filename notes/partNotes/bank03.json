@@ -11,7 +11,7 @@
     "ArenaOpponentAlive": "Zero flag clear = the opponent (+$6A) has hit points left or is still reacting to a hit (+$5E).",
     "ArenaOpponentFind": "Finds the object with flag $4000; if there is none, the player's slot is used.",
     "ArenaOpponentInReach": "Carry set = the opponent (+$6A) is inside the box at +$50.",
-    "ArmoredGiantStep1": "Handler step; set by code_037852.",
+    "ArmoredGiantStep1": "Handler step; set by ArmoredGiantHitChecks1.",
     "ArmoredGiantStep2": "Handler step; set by code_037984.",
     "AttackBoxAdd": "Adds the box +$35 to the list the enemies are tested against ($70).",
     "AttackBoxAdd2": "Adds the box [$82] to the second list ($6E).",
