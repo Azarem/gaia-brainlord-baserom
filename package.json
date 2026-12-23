@@ -32,13 +32,15 @@
         "extract-jp:lt": "node --env-file-if-exists=.env.local src/index.ts extract-jp --linetracking",
         "rebuild": "node src/index.ts rebuild",
         "rebuild-jp": "node src/index.ts rebuild-jp",
+        "test": "node --env-file-if-exists=.env.local src/index.ts test",
+        "test-jp": "node --env-file-if-exists=.env.local src/index.ts test-jp",
         "merge": "node src/index.ts merge",
         "names": "node src/index.ts names",
         "audit": "node src/index.ts audit",
         "blocks": "node src/index.ts blocks"
     },
     "dependencies": {
-        "@gaialabs/core": "1.0.11"
+        "@gaialabs/core": "1.0.13"
     },
     "devDependencies": {
         "@paralleldrive/cuid2": "^2.2.2",

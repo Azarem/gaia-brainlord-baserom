@@ -177,6 +177,41 @@ export async function rebuildJp(inPath: string, outPath: string, baseRomPath: st
     console.log(`Size: ${outData.romData.length} bytes, checksum: ${outData.header.checksum}`);
 }
 
+/**
+ * Byte-exact test, for automated tests only: rebuilds the extract alone, without the baserom patches, with pinnedLayout
+ * on, and compares the result with the original ROM.
+ */
+export async function testPinned(region: 'us' | 'jp' = 'us', romPath?: string): Promise<boolean> {
+    const isJp = region === 'jp';
+    const romVariable = isJp ? 'ROM_PATH_JP' : 'ROM_PATH';
+    if (!romPath) romPath = process.env[romVariable] ?? (isJp ? './rebuilt/Brain Lord (Japan).sfc' : './rebuilt/Brain Lord (USA).sfc');
+    if (!romPath || !existsSync(romPath)) throw new Error(`Original ROM not found: ${romPath ?? ''} (set ${romVariable} in .env.local)`);
+
+    const treePath = isJp ? './extracted-jp' : './extracted';
+    assertExtractComplete(treePath, isJp ? 'npm run extract-jp' : 'npm run extract');
+
+    const dbRoot = DbRootUtils.fromGameModule(isJp ? jp : db);
+    dbRoot.config.pinnedLayout = true;
+
+    const outPath = isJp ? './rebuilt-jp/pinned-test.smc' : './rebuilt/pinned-test.smc';
+    const outData = await DbRootUtils.rebuildAllContent(dbRoot, [treePath], outPath);
+
+    const original = readFileSync(romPath);
+    const sha1 = createHash('sha1').update(outData.romData).digest('hex');
+    const expected = createHash('sha1').update(original).digest('hex');
+    console.log(`ROM: ${resolve(outPath)}`);
+    console.log(`SHA-1: ${sha1}`);
+    console.log(`Original: ${expected} (${resolve(romPath)})`);
+    if (sha1 === expected) {
+        console.log('PASS: byte-identical to the original ROM');
+        return true;
+    }
+    let differing = Math.abs(original.length - outData.romData.length);
+    for (let i = 0; i < Math.min(original.length, outData.romData.length); i++) if (original[i] !== outData.romData[i]) differing++;
+    console.log(`FAIL: ${differing} bytes differ from the original ROM (size ${outData.romData.length}, original ${original.length})`);
+    return false;
+}
+
 // CLI handler - only execute when run directly (not when imported as a module)
 const isMainModule = resolve(process.argv[1] || '') === fileURLToPath(import.meta.url);
 
@@ -219,6 +254,14 @@ if (isMainModule) {
                     console.log('Output Path:', args[1] || './extracted-jp');
                     await extractJP(args[0], args[1], flags);
                     console.log('ROM extraction completed successfully!');
+                    break;
+                case 'test':
+                    console.log('Starting byte-exact test...');
+                    if (!await testPinned('us', args[0])) process.exit(1);
+                    break;
+                case 'test-jp':
+                    console.log('Starting JP byte-exact test...');
+                    if (!await testPinned('jp', args[0])) process.exit(1);
                     break;
                 case 'rebuild':
                     console.log('Starting ROM rebuild...');
@@ -303,7 +346,7 @@ if (isMainModule) {
                 }
                 default:
                     console.error('Unknown command:', command);
-                    console.log('Available commands: extract, extract-jp, rebuild, rebuild-jp, merge, names, audit, blocks');
+                    console.log('Available commands: extract, extract-jp, rebuild, rebuild-jp, test, test-jp, merge, names, audit, blocks');
                     process.exit(1);
             }
         } catch (error) {
