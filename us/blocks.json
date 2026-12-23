@@ -149,8 +149,7 @@
         },
         "room_music": {
             "parts": {
-                "binary_028000": { "start": 163840, "end": 163842, "type": "Binary" },
-                "code_028002": { "start": 163842, "end": 164060, "type": "Code" }
+                "MusicStopIfChanged": { "start": 163843, "end": 164060, "type": "Code" }
             }
         },
         "status_display": {
@@ -551,17 +550,16 @@
         "player_helpers": {
             "index": 2176,
             "indexY": 3840,
+            "crossPage": true,
             "parts": {
-                "PlayerAttackPower": { "start": 32286, "end": 32767, "type": "Code" },
-                "binary_007FFF": { "start": 32767, "end": 32768, "type": "Binary" }
+                "PlayerAttackPower": { "start": 32286, "end": 32783, "type": "Code" }
             }
         },
         "player_collision": {
             "index": 2176,
             "indexY": 3840,
             "parts": {
-                "binary_008000": { "start": 32768, "end": 32769, "type": "Binary" },
-                "code_008001": { "start": 32769, "end": 33372, "type": "Code" },
+                "PlayerCellUnderTest": { "start": 32783, "end": 33372, "type": "Code" },
                 "bytes_00825C": { "start": 33372, "end": 33388, "type": "Byte" },
                 "kind_rows_00826C": { "start": 33388, "end": 33532, "type": "kind_row" },
                 "PlayerCellsTest": { "start": 33532, "end": 38618, "type": "Code" },
@@ -1737,14 +1735,14 @@
         },
         "triggers": {
             "index": 3840,
+            "crossPage": true,
             "parts": {
                 "TriggerFindAt": { "start": 161683, "end": 162116, "type": "Code" },
                 "frame_def_027944": { "start": 162116, "end": 162319, "type": "frame_def" },
                 "anim_def_027A0F": { "start": 162319, "end": 162352, "type": "anim_def" },
                 "DoorCheckObject": { "start": 162352, "end": 162752, "type": "Code" },
                 "bytes_027BC0": { "start": 162752, "end": 162756, "type": "Byte" },
-                "Trigger02Text": { "start": 162756, "end": 163839, "type": "Code" },
-                "binary_027FFF": { "start": 163839, "end": 163840, "type": "Binary" }
+                "Trigger02Text": { "start": 162756, "end": 163843, "type": "Code" }
             }
         },
         "events_0a_0b_22_23": {
@@ -2738,19 +2736,11 @@
         "harpy": {
             "scene": "field_5",
             "index": 3840,
+            "crossPage": true,
             "parts": {
                 "frame_def_037F30": { "start": 229168, "end": 229298, "type": "frame_def" },
                 "anim_def_037FB2": { "start": 229298, "end": 229319, "type": "anim_def" },
-                "SpawnHarpy": { "start": 229319, "end": 229375, "type": "Code" },
-                "binary_037FFF": { "start": 229375, "end": 229376, "type": "Binary" }
-            }
-        },
-        "harpy_b": {
-            "scene": "field_5",
-            "index": 3840,
-            "parts": {
-                "jsl_target_038000": { "start": 229376, "end": 229379, "type": "@Code" },
-                "code_038003": { "start": 229379, "end": 229977, "type": "Code" },
+                "SpawnHarpy": { "start": 229319, "end": 229977, "type": "Code" },
                 "box_038259": { "start": 229977, "end": 229985, "type": "box" },
                 "box_038261": { "start": 229985, "end": 229993, "type": "box" },
                 "box_038269": { "start": 229993, "end": 230001, "type": "box" },

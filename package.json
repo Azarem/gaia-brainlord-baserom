@@ -34,19 +34,17 @@
         "rebuild-jp": "node src/index.ts rebuild-jp",
         "test": "node --env-file-if-exists=.env.local src/index.ts test",
         "test-jp": "node --env-file-if-exists=.env.local src/index.ts test-jp",
-        "merge": "node src/index.ts merge",
-        "names": "node src/index.ts names",
-        "audit": "node src/index.ts audit",
-        "blocks": "node src/index.ts blocks"
+        "merge": "gaia-analysis merge",
+        "names": "gaia-analysis names",
+        "audit": "gaia-analysis audit",
+        "blocks": "gaia-analysis blocks"
     },
     "dependencies": {
         "@gaialabs/core": "1.0.14"
     },
     "devDependencies": {
-        "@paralleldrive/cuid2": "^2.2.2",
-        "@prisma/adapter-pg": "^7.6.0",
+        "@gaialabs/analysis": "file:../gaia-analysis",
         "@types/node": "^24.0.0",
-        "dotenv": "^17.4.0",
         "tsdown": "^0.23.0",
         "typescript": "^6.0.3"
     },

@@ -3,11 +3,11 @@
 Each block is one file in `extracted/<group>/[<scene>/]<block>.asm`. The list comes from `plans/mapping/specs/p9-blocks.json`; `regenerate-blocks.sh` cuts the ROM at these addresses. This page is printed by `scripts/analysis/blocks-doc.mjs`.
 
 - The borders are places that no private reference crosses (`scripts/analysis/module-borders.mjs --fan=2 --reach=1500`), with a few set by hand between two handlers.
-- Blocks are contiguous and stay at their original address, so the split does not change the ROM. A block cannot cross a 32 KB page; that is why some come in two halves.
+- Blocks are contiguous and stay at their original address, so the split does not change the ROM. Three blocks run over the end of a 32 KB page (`player_helpers`, `triggers`, `harpy`): they are marked `crossPage` and keep their place when the rest moves.
 - A block is in an area's group when only rooms of that area use it, and has a scene when only one room does. "Type" is the object type of [object-types.md](object-types.md), "event" and "trigger" are the numbers of [room-loading.md](room-loading.md).
 - Names say what the code was read to do. Numbered names (`event_0c`, `enemy_1f`) are not identified further.
 
-130 of 185 blocks are marked `movable` ("yes" in the tables): a rebuild may place them in another bank, in the same half. The others keep their bank (`?BANK`). `scripts/analysis/find-movable.mjs` decides this from the listing and prints the reason for each pinned block:
+130 of 184 blocks are marked `movable` ("yes" in the tables): a rebuild may place them in another bank, in the same half. The others keep their bank (`?BANK`). `scripts/analysis/find-movable.mjs` decides this from the listing and prints the reason for each pinned block:
 
 - **vectors**, **mirror**: the interrupt code and the two sound blocks need a certain bank;
 - **raw**: bytes no code is known to read;
@@ -37,7 +37,7 @@ Engine: boot, scenes, object lists, palettes, video, sound, text
 | `$C1:C453` | 4854 | `sprite_animation` |  |  | animation steps, sprite graphics, OAM |
 | `$C1:D749` | 1271 | `vram_dma` | yes |  | VRAM upload queue, animated tiles |
 | `$C2:0000` | 1291 | `scroll_effects` | yes |  | HDMA and line scroll effects (events 32 and 36) |
-| `$C2:8000` | 220 | `room_music` |  |  | music change of a room |
+| `$C2:8003` | 217 | `room_music` |  |  | music change of a room |
 | `$C2:982F` | 2128 | `status_display` | yes |  | HP and MP display, arena names |
 | `$C2:A07F` | 5782 | `windows` | yes |  | window records, window drawing, cursor, dialogue box |
 | `$C2:C49B` | 6972 | `text_engine` |  |  | text routine table, text commands, letters to VRAM |
@@ -77,8 +77,8 @@ The player, weapons, magic, jades
 | `$C0:5AB5` | 4401 | `player_actions` | yes |  | handlers of the player object |
 | `$C0:6BE6` | 1120 | `player_magic` | yes |  | starts the spell object; table by magic id in spell_table_006D06 |
 | `$C0:7046` | 3544 | `player_weapons` | yes |  | attack routine per weapon id, table weapon_attack_table_0072EB |
-| `$C0:7E1E` | 482 | `player_helpers` |  |  | called every frame by most player handlers |
-| `$C0:8000` | 7158 | `player_collision` |  |  | tiles and objects around the player, attack boxes, magic charge |
+| `$C0:7E1E` | 497 | `player_helpers` |  |  | called every frame by most player handlers; runs on over the page end into $C0:800E |
+| `$C0:800F` | 7143 | `player_collision` |  |  | tiles and objects around the player, attack boxes, magic charge |
 | `$C0:9BF6` | 2130 | `item_use` | yes |  | animation tables of the player, then the use of an item chosen in the menu |
 | `$C0:A448` | 5935 | `item_effects` | yes |  | effects of used items, started by the menu, and their animations |
 | `$C0:BB77` | 152 | `player_hit_boxes` | yes |  | PlayerBodyBoxSet, PlayerShieldBoxSet (X = the player) |
@@ -178,7 +178,7 @@ Load events, tile triggers and text routines used in several areas
 | `$C2:3CB1` | 1458 | `shop_buy` | yes |  | text routines 24 to 28, menu Buy, Quit |
 | `$C2:4263` | 2539 | `shop_jades` | yes |  | text routines 29 to 2D |
 | `$C2:61D3` | 5568 | `text_events` | yes |  | text routines 4D to 79 |
-| `$C2:7793` | 2157 | `triggers` |  |  | doors, tile changes, scene change, tile triggers 02 to 05 and 19 |
+| `$C2:7793` | 2160 | `triggers` |  |  | doors, tile changes, scene change, tile triggers 02 to 05 and 19 |
 | `$C2:8490` | 1214 | `events_0a_0b_22_23` | yes |  | load events 0A, 0B, 22, 23 and triggers 0B, 23 |
 | `$C2:894E` | 447 | `event_0c` | yes |  | load event 0C |
 | `$C2:8B0D` | 557 | `events_0d_0f_1a` | yes |  | load events 0D, 0F, 1A |
@@ -301,8 +301,7 @@ Used only in this area
 
 | Start | Bytes | Block | Movable | Scene | What it holds |
 |---|---|---|---|---|---|
-| `$C3:7F30` | 208 | `harpy` |  | field_5 | type 1B |
-| `$C3:8000` | 641 | `harpy_b` |  | field_5 | type 1B, second half (a block cannot cross a 32 KB page) |
+| `$C3:7F30` | 849 | `harpy` |  | field_5 | type 1B |
 | `$D4:702E` | 1665 | `sand_worm` | yes | desert | type 04 |
 | `$D4:7EEF` | 273 | `tornado` |  | desert | type 0D |
 | `$D4:8000` | 688 | `tornado_b` |  | desert | type 0D, second half |

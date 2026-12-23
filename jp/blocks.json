@@ -156,7 +156,7 @@
         },
         "room_music": {
             "parts": {
-                "code_027F76": { "start": 163702, "end": 163838, "type": "Code" },
+                "MusicStopIfChanged": { "start": 163703, "end": 163838, "type": "Code" },
                 "binary_027F72": { "start": 163838, "end": 163840, "type": "Binary" }
             }
         },
@@ -558,14 +558,14 @@
             "index": 2176,
             "indexY": 3840,
             "parts": {
-                "PlayerAttackPower": { "start": 31991, "end": 32474, "type": "Code" }
+                "PlayerAttackPower": { "start": 31991, "end": 32488, "type": "Code" }
             }
         },
         "player_collision": {
             "index": 2176,
             "indexY": 3840,
             "parts": {
-                "code_007EDA": { "start": 32474, "end": 32768, "type": "Code" }
+                "PlayerCellUnderTest": { "start": 32488, "end": 32768, "type": "Code" }
             }
         },
         "player_collision_008000": {
@@ -1764,7 +1764,7 @@
                 "anim_def_027983": { "start": 162179, "end": 162212, "type": "anim_def" },
                 "DoorCheckObject": { "start": 162212, "end": 162612, "type": "Code" },
                 "bytes_027B34": { "start": 162612, "end": 162616, "type": "Byte" },
-                "Trigger02Text": { "start": 162616, "end": 163702, "type": "Code" }
+                "Trigger02Text": { "start": 162616, "end": 163703, "type": "Code" }
             }
         },
         "events_0a_0b_22_23": {
@@ -2765,7 +2765,7 @@
                 "binary_037FFF": { "start": 229375, "end": 229376, "type": "Binary" }
             }
         },
-        "harpy_b": {
+        "harpy_038000": {
             "scene": "field_5",
             "index": 3840,
             "parts": {
