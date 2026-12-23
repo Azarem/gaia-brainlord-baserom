@@ -1,9 +1,10 @@
 {
   "compression": null,
   "pinnedLayout": true,
+  "keepPacked": true,
   "directPage": 0,
   "bankMirror": "C0",
-  "uncompress": true,
+  "uncompress": false,
   "memoryMode": "Hi",
   "cpuMode": "Fast",
   "chipset": 2,
