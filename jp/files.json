@@ -885,13 +885,14 @@
       },
       "shared_gfx_0D0000": {
         "start": 851968,
-        "end": 884736,
+        "end": 880640,
         "type": "BitmapRaw"
       },
-      "mode7gfx_0D8000": {
-        "start": 884736,
+      "mode7gfx_0D7000": {
+        "start": 880640,
         "end": 897024,
-        "type": "BitmapRaw"
+        "type": "BitmapRaw",
+        "crossPage": true
       },
       "spritegfx_0DB000": {
         "start": 897024,
