@@ -227,6 +227,31 @@
                 "code_048067": { "start": 295015, "end": 297380, "type": "Code" }
             }
         },
+        "sound_tables": {
+            "movable": true,
+            "upper": true,
+            "parts": {
+                "sound_header": { "start": 297380, "end": 297404, "type": "sound_header" },
+                "sound_sets": { "start": 297404, "end": 300096, "type": "sound_set_table" },
+                "sound_instruments": { "start": 300096, "end": 300382, "type": "instrument_table" },
+                "instrument_zone_04955E": { "start": 300382, "end": 301582, "type": "instrument_zone" },
+                "sound_sample_table": { "start": 301582, "end": 302014, "type": "sample_entry" }
+            }
+        },
+        "sound_effects": {
+            "movable": true,
+            "upper": true,
+            "parts": {
+                "sound_effect_table": { "start": 441852, "end": 442470, "type": "sound_table" }
+            }
+        },
+        "sound_songs": {
+            "movable": true,
+            "upper": true,
+            "parts": {
+                "sound_song_table": { "start": 447414, "end": 447672, "type": "sound_table" }
+            }
+        },
         "sound_manager": {
             "parts": {
                 "SoundDriverInit": { "start": 571392, "end": 571464, "type": "Code" },

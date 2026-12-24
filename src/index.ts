@@ -24,6 +24,7 @@ import transforms from '../us/transforms.json' with { type: 'json' };
 import fileTypes from '../us/fileTypes.json' with { type: 'json' };
 import types from '../us/types.json' with { type: 'json' };
 import { names } from './names.ts';
+import { soundTypes } from './sound-types.ts';
 
 import configJP from '../jp/config.json' with { type: 'json' };
 import blocksJP from '../jp/blocks.json' with { type: 'json' };
@@ -79,7 +80,8 @@ export const db : DbGameRomModule = {
     types,
     comments: localNotes.comments,
     blockNotes: localNotes.blockNotes,
-    partNotes: localNotes.partNotes
+    partNotes: localNotes.partNotes,
+    memberTypes: soundTypes
 };
 
 // What both versions share comes from us/ (same WRAM, structs, file types, groups); jp/ holds what differs.
@@ -100,7 +102,8 @@ export const jp : DbGameRomModule = {
     fileTypes: { ...fileTypes, ...fileTypesJP } as unknown as Record<string, Partial<DbFileType>>,
     addrModes: snes.addressingModes as unknown as Record<string, Partial<DbAddressingMode>>,
     headers: snes.headers,
-    names: namesJP
+    names: namesJP,
+    memberTypes: soundTypes
 };
 
 export async function extract(romPath: string, outPath: string, options?: string[]) {

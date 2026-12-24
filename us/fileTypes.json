@@ -75,8 +75,8 @@
         "extension": "spc.bin",
         "type": "Binary"
     },
-    "SoundData": {
-        "extension": "snd",
+    "SoundEffect": {
+        "extension": "effect",
         "type": "Binary"
     },
     "RoomMap": {

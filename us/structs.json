@@ -975,5 +975,84 @@
             "Word",
             "Word"
         ]
+    },
+    "sound_header": {
+        "types": [
+            "SoundOffset32",
+            "SoundOffset32",
+            "SoundOffset32",
+            "SoundOffset32",
+            "SoundOffset32",
+            "SoundOffset32"
+        ]
+    },
+    "sound_set_table": {
+        "types": [
+            "BigWord",
+            "sound_set[@0]"
+        ]
+    },
+    "sound_set": {
+        "types": [
+            "Word",
+            "Byte",
+            "Byte[@1]",
+            "Byte",
+            "Byte[@3]",
+            "Byte",
+            "Byte[@5]"
+        ]
+    },
+    "instrument_table": {
+        "types": [
+            "BigWord",
+            "instrument_entry[@0]"
+        ]
+    },
+    "instrument_entry": {
+        "types": [
+            "SoundOffset16",
+            "BigWord"
+        ]
+    },
+    "instrument_zone": {
+        "types": [
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte",
+            "Byte"
+        ]
+    },
+    "sample_entry": {
+        "types": [
+            "SoundOffset32",
+            "SoundSize",
+            "BigWord"
+        ]
+    },
+    "sound_table": {
+        "types": [
+            "BigWord",
+            "sound_entry[@0]"
+        ]
+    },
+    "sound_entry": {
+        "types": [
+            "SoundOffset32",
+            "BigWord",
+            "SoundSize"
+        ]
     }
 }

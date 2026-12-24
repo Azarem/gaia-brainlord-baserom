@@ -4,7 +4,7 @@ Code: the driver interface at `$C4:8000`–`$C4:89A3` (it calls itself "dboot ve
 
 ## The sound package
 
-All sound data is one package from `$C4:89A4` to `$C8:AB71`. It uses only the upper half of each bank (`$8000`–`$FFFF`): after `$C4:FFFF` it goes on at `$C5:8000`. Numbers in it are big-endian unless noted. The header holds six 32-bit offsets, counted from the start of the package (`SoundPackageFind`):
+In the original ROM all sound data is one package from `$C4:89A4` to `$C8:AB71`. It uses only the upper half of each bank (`$8000`–`$FFFF`): after `$C4:FFFF` it goes on at `$C5:8000`. Numbers in it are big-endian unless noted. The header holds six 32-bit offsets, counted from the start of the header (`SoundPackageFind`, which takes the header's address as `#$&sound_header` and `#$*sound_header`):
 
 | Section | Starts at | Content | Read by |
 |---|---|---|---|
@@ -23,26 +23,36 @@ To play a song, `SoundSongSetFind` looks for a set (of 31) that has the song in 
 
 | Files | Content |
 |---|---|
-| `sound_sets` | header and sets |
-| `sound_instruments`, `sound_sample_table`, `sound_song_table` | the tables |
+| `system/sound_tables.asm` | `sound_header` (the six section offsets), `sound_sets`, `sound_instruments` with the instrument zones, `sound_sample_table` |
+| `system/sound_effects.asm`, `system/sound_songs.asm` | `sound_effect_table`, `sound_song_table` |
 | `sample_00`–`sample_53` | BRR samples |
 | `sound_driver` | the sound chip program |
-| `sound_effects` | table and data of the 77 effects |
+| `effect_00`–`effect_76` | sound effects |
 | `song_00`–`song_31` | songs |
 
-Samples 16 and 47 and songs 3 and 21 run over the end of a bank half. Each is one file; the rebuild cuts it (`split` in `us/files.json`).
+The tables are structs (`us/structs.json`) with four member types of the baserom (`src/sound-types.ts`), written `!label` where they name a file or part:
 
-## Replacing a sample or song
+| Type | Value |
+|---|---|
+| `SoundOffset32` | 32-bit offset from the start of the table that holds it (the header: from the header), counted over upper halves of banks |
+| `SoundOffset16` | 16-bit offset of an instrument's zones from the start of the instrument table, added as it is: the zones follow the table in the same half bank |
+| `SoundSize` | 16-bit size of the file the offset before it names |
+| `BigWord` | a 16-bit number, high byte first: counts, loop points |
 
-Replace the file; it may have another size. The rebuild keeps the order of the package, moves what follows and writes the new offsets and sizes (`package` and `offsetTable` in `us/files.json`).
+`sample_entry < !sample_05, !sample_05, #$06C0 >` is offset, size and loop point of a sample. A set reads `sound_set < #$0068, #1C, [ instruments ], #47, [ effects ], #02, [ songs ] >`: its size word (little-endian, the bytes after it) and three counted lists.
 
-- All files together can grow by 3,214 bytes: the zero bytes up to the sound manager at `$C8:B800`, which is why that padding is in no block. Beyond that the rebuild stops with "Unable to match" and `chunk_08B800`.
+Every sound file has `upper: true` and `split` in `us/files.json`: it goes only into upper halves and may run on into the next bank. The table blocks stay in the upper half they were found in. Samples 16 and 47 and songs 3 and 21 run over the end of a bank half in the original ROM.
+
+## Replacing a sample, song or effect
+
+Replace the file; it may have another size. The rebuild places it anywhere in an upper half and writes its offset and size into the table.
+
 - One file can have 65,535 bytes at most, and a set has to fit into the memory of the sound chip.
-- The loop point of a sample (word at +6 of its entry in `sound_sample_table`) is not changed. Set it by hand.
-- The offsets of the effects are all inside `sound_effects`, and those of the instruments inside `sound_instruments`: whoever edits these files keeps them right.
-- `sound_sets`, `sound_instruments` and `sound_sample_table` are read without a bank change, so none of them may run over the end of a bank half. They are not marked `split`.
+- The loop point of a sample (the last value of its `sample_entry`) is not changed. Set it by hand.
+- A set's size word counts the bytes after it: change it with the lists.
+- Adding an entry means adding it to its table and raising the table's count.
 
-Checked with a longer sample 5 and a longer song 3: the game starts, and the sound chip's memory holds the same samples and title song as with the original ROM, sample 5 in its new length.
+Checked: the free build (`pinnedLayout` off) moves every table and file, and the sound chip's memory after the title song is loaded matches the pinned build in every byte that does not change from run to run.
 
 ## Who asks for a song
 
